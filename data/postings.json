@@ -1903,7 +1903,7 @@
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-11-25",
+   "detail_at": null,
    "first_seen": "2026-10-08",
    "function": "Investments",
    "gpa": null,
@@ -1911,19 +1911,19 @@
    "group_title": "Investment Analyst Intern",
    "hide": null,
    "id": "wd:cir:R-2025-238",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "level": "Undergraduate",
    "location": "Phoenix, AZ",
    "misses": 0,
    "note": "Open to current undergraduate or graduate students. 11-week paid summer program, May 17 – July 30.",
-   "pay": "$17–$26/hr",
-   "posted": "2026-10-26",
+   "pay": null,
+   "posted": "2026-10-29",
    "region": "US",
    "regions": [
     "Southwest"
    ],
-   "season": "Summer 2027",
-   "season_inferred": true,
+   "season": null,
+   "season_inferred": false,
    "source": "workday",
    "sponsorship": null,
    "states": [
@@ -1938,8 +1938,8 @@
    "v": 11,
    "verified": "2026-10-28",
    "verified_source": "Posting text, checked by hand 2026-10-28",
-   "weeks": 11,
-   "work_mode": "On-site"
+   "weeks": null,
+   "work_mode": null
   },
   {
    "class_evidence": null,
