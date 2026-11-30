@@ -2394,7 +2394,7 @@
    "last_seen": "2026-11-30",
    "level": "Undergraduate",
    "location": "Minneapolis, Minnesota, United States of America",
-   "misses": 0,
+   "misses": 1,
    "pay": "$20/hr",
    "posted": "2026-11-16",
    "region": "US",
@@ -2950,7 +2950,7 @@
    "last_seen": "2026-11-30",
    "level": "Undergraduate",
    "location": "Client Site - USA - MO - St. Louis - 575 Maryville Centre Drive",
-   "misses": 0,
+   "misses": 1,
    "pay": "$18–$21/hr",
    "posted": "2026-11-23",
    "region": "US",
@@ -3050,6 +3050,48 @@
     "real_estate"
    ],
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Mumbai-India/EIC-Intern_R339198",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Cushman & Wakefield|eic intern",
+   "group_title": "EIC Intern",
+   "hide": null,
+   "id": "wd:cw:R342021",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "Indianapolis, Indiana, USA",
+   "misses": 0,
+   "pay": "$17–$20/hr",
+   "posted": "2026-11-30",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "IN"
+   ],
+   "status": "open",
+   "title": "EIC Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Indianapolis-Indiana-USA/EIC-Intern_R342021",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -9359,6 +9401,50 @@
    "url": "https://careers-stifel.icims.com/jobs/10038/2027-stifel-capital-structure-advisory-mba-summer-associate-%e2%80%93-new-york/job",
    "v": 11,
    "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Education: Be pursuing an undergraduate degree with an anticipated graduation date between December 2028 and May 2029 .",
+   "classes": [
+    2029
+   ],
+   "company": "Stifel",
+   "company_type": "Brokerage & Platform",
+   "deadline": "2026-12-27",
+   "deadline_evidence": "Application Deadline: December 27, 2026, at 11:59 p.m.",
+   "detail_at": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "function": "Advisory / Client Service",
+   "gpa": "3.5+",
+   "group": "Stifel|2028 eaton partners private capital advisory summer analyst",
+   "group_title": "2028 Eaton Partners Private Capital Advisory Summer Analyst",
+   "hide": null,
+   "id": "ic:careers-stifel:11906",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "US-NY-New York",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-11-30",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "icims",
+   "sponsorship": null,
+   "states": [
+    "NY"
+   ],
+   "status": "open",
+   "title": "2028 Eaton Partners Private Capital Advisory Summer Analyst - New York",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://careers-stifel.icims.com/jobs/11906/2028-eaton-partners-private-capital-advisory-summer-analyst---new-york/job",
+   "v": 11,
+   "weeks": 10,
    "work_mode": "On-site"
   },
   {
