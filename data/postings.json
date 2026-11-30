@@ -7891,48 +7891,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- You are pursuing an undergraduate or master’s degree, minimum 2.1 with an expected graduation date between December 2027 and July 2028",
-   "classes": [
-    2028
-   ],
-   "company": "Morgan Stanley",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-27",
-   "first_seen": "2026-10-28",
-   "function": "Acquisitions / Investments",
-   "gpa": null,
-   "group": "Morgan Stanley|2027 investment management summer analyst programme real assets",
-   "group_title": "2027 Investment Management Summer Analyst Programme - Real Assets",
-   "hide": "Outside the US",
-   "id": "oleeo:ms:22304",
-   "last_seen": "2026-11-29",
-   "level": "Undergraduate",
-   "location": "London",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-28",
-   "region": "International",
-   "regions": [
-    "International"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "oleeo",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "2027 Investment Management Summer Analyst Programme - Real Assets (London)",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22304-2027-Investment-Management-Summer-Analyst-Programme-Real-Assets-London/en-GB",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "Morgan Stanley",
@@ -23494,6 +23452,49 @@
    "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22231-2027-Investment-Management-Off-cycle-Internship-Real-Estate-Investing-Madrid/en-GB",
    "v": 11,
    "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- You are pursuing an undergraduate or master’s degree, minimum 2.1 with an expected graduation date between December 2027 and July 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-11-29",
+   "company": "Morgan Stanley",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-27",
+   "first_seen": "2026-10-28",
+   "function": "Acquisitions / Investments",
+   "gpa": null,
+   "group": "Morgan Stanley|2027 investment management summer analyst programme real assets",
+   "group_title": "2027 Investment Management Summer Analyst Programme - Real Assets",
+   "hide": "Outside the US",
+   "id": "oleeo:ms:22304",
+   "last_seen": "2026-11-29",
+   "level": "Undergraduate",
+   "location": "London",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-28",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "oleeo",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "2027 Investment Management Summer Analyst Programme - Real Assets (London)",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22304-2027-Investment-Management-Summer-Analyst-Programme-Real-Assets-London/en-GB",
+   "v": 11,
+   "weeks": 10,
    "work_mode": null
   },
   {
