@@ -81,50 +81,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- May or June 2028 Bachelor’s degree candidates in business, finance, economics, math, computer science, engineering, or liberal arts",
-   "classes": [
-    2028
-   ],
-   "company": "AllianceBernstein (Bernstein Private Wealth)",
-   "company_type": "Asset Manager",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-28",
-   "first_seen": "2026-10-08",
-   "function": "Investments",
-   "gpa": "3.0+",
-   "group": "AllianceBernstein (Bernstein Private Wealth)|portfolio implementation intern",
-   "group_title": "Portfolio Implementation Intern",
-   "hide": null,
-   "id": "wd:abglobal:R0019738",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "Nashville, Tennessee",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-29",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "TN"
-   ],
-   "status": "open",
-   "title": "Portfolio Implementation Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Nashville-Tennessee/Portfolio-Implementation-Intern_R0019738",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
    "class_evidence": "- Bachelor’s degree candidates graduating between December 2027 and June 2028",
    "classes": [
     2028
@@ -296,50 +252,6 @@
     "wealth"
    ],
    "url": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Houston-Texas/Private-Wealth-Summer-Intern_R0019817",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "- Bachelor’s degree candidates graduating between December 2027 and June 2028",
-   "classes": [
-    2028
-   ],
-   "company": "AllianceBernstein (Bernstein Private Wealth)",
-   "company_type": "Asset Manager",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-29",
-   "first_seen": "2026-10-08",
-   "function": "Wealth Management",
-   "gpa": "3.0+",
-   "group": "AllianceBernstein (Bernstein Private Wealth)|private wealth summer intern",
-   "group_title": "Private Wealth Summer Intern",
-   "hide": null,
-   "id": "wd:abglobal:R0019816",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "Philadelphia, Pennsylvania",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-31",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "PA"
-   ],
-   "status": "open",
-   "title": "Private Wealth Summer Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Philadelphia-Pennsylvania/Private-Wealth-Summer-Intern_R0019816",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -3660,46 +3572,6 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-11-30",
-   "first_seen": "2026-11-27",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "Deutsche Bank|internship international private bank nordics",
-   "group_title": "Internship International Private Bank - Nordics",
-   "hide": "Outside the US",
-   "id": "wd:db:R0456390",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "Luxembourg 2 Blvd K. Adenauer",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-28",
-   "region": "International",
-   "regions": [
-    "International"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Internship International Private Bank - Nordics",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Luxembourg-2-Blvd-K-Adenauer/Internship-International-Private-Bank---Nordics_R0456390",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Deutsche Bank",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-11-28",
    "first_seen": "2026-10-14",
    "function": "Advisory / Client Service",
@@ -3914,53 +3786,6 @@
    "first_seen": "2026-10-28",
    "function": "Investments",
    "gpa": null,
-   "group": "Fidelity Investments|intern investor center bridgewater",
-   "group_title": "Intern, Investor Center - Bridgewater",
-   "hide": null,
-   "id": "wd:fmr:2135884-1",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "Bridgewater, NJ",
-   "misses": 1,
-   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
-   "pay": "$20–$32/hr",
-   "posted": "2026-10-29",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "NJ"
-   ],
-   "status": "open",
-   "title": "Intern, Investor Center - Bridgewater, NJ",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Bridgewater-NJ/Intern--Investor-Center---Bridgewater--NJ_2135884-1",
-   "v": 11,
-   "verified": "2026-10-28",
-   "verified_source": "Posting text, checked by hand 2026-10-28",
-   "weeks": 10,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
-   "classes": [
-    2028
-   ],
-   "company": "Fidelity Investments",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-28",
-   "first_seen": "2026-10-28",
-   "function": "Investments",
-   "gpa": null,
    "group": "Fidelity Investments|intern investor center",
    "group_title": "Intern, Investor Center",
    "hide": null,
@@ -4057,53 +3882,6 @@
    "first_seen": "2026-10-28",
    "function": "Investments",
    "gpa": null,
-   "group": "Fidelity Investments|intern investor center manalapan",
-   "group_title": "Intern, Investor Center - Manalapan",
-   "hide": null,
-   "id": "wd:fmr:2135887-1",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "Manalapan, NJ",
-   "misses": 1,
-   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
-   "pay": "$20–$32/hr",
-   "posted": "2026-10-29",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "NJ"
-   ],
-   "status": "open",
-   "title": "Intern, Investor Center - Manalapan, NJ",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Manalapan-NJ/Intern--Investor-Center---Manalapan--NJ_2135887-1",
-   "v": 11,
-   "verified": "2026-10-28",
-   "verified_source": "Posting text, checked by hand 2026-10-28",
-   "weeks": 10,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
-   "classes": [
-    2028
-   ],
-   "company": "Fidelity Investments",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-28",
-   "first_seen": "2026-10-28",
-   "function": "Investments",
-   "gpa": null,
    "group": "Fidelity Investments|intern investor center millburn",
    "group_title": "Intern, Investor Center - Millburn",
    "hide": null,
@@ -4179,53 +3957,6 @@
     "wealth"
    ],
    "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Paramus-NJ/Intern--Investor-Center---Paramus--NJ_2135873-1",
-   "v": 11,
-   "verified": "2026-10-28",
-   "verified_source": "Posting text, checked by hand 2026-10-28",
-   "weeks": 10,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
-   "classes": [
-    2028
-   ],
-   "company": "Fidelity Investments",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-28",
-   "first_seen": "2026-10-28",
-   "function": "Investments",
-   "gpa": null,
-   "group": "Fidelity Investments|intern investor center rochester",
-   "group_title": "Intern, Investor Center - Rochester",
-   "hide": null,
-   "id": "wd:fmr:2135880-1",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "2780 MONROE AVE SUITE 201, ROCHESTER, NY",
-   "misses": 1,
-   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
-   "pay": "$20–$32/hr",
-   "posted": "2026-10-29",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "NY"
-   ],
-   "status": "open",
-   "title": "Intern, Investor Center - Rochester, NY",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/2780-MONROE-AVE-SUITE-201-ROCHESTER-NY/Intern--Investor-Center---Rochester--NY_2135880-1",
    "v": 11,
    "verified": "2026-10-28",
    "verified_source": "Posting text, checked by hand 2026-10-28",
@@ -6635,48 +6366,6 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Salt-Lake-City-UT/Leasing-Summer-2027-Internship---Salt-Lake-City--UT_REQ540042",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-29",
-   "first_seen": "2026-10-12",
-   "function": "Leasing / Brokerage",
-   "gpa": null,
-   "group": "JLL|leasing summer 2027 internship",
-   "group_title": "Leasing Summer 2027 Internship",
-   "hide": null,
-   "id": "wd:jll:REQ539568",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "SAN ANTONIO, TX",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-31",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "Leasing Summer 2027 Internship - San Antonio, TX",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/SAN-ANTONIO-TX/Leasing-Summer-2027-Internship---San-Antonio--TX_REQ539568",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -9863,6 +9552,96 @@
     "wealth"
    ],
    "url": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Nashville-Tennessee/Business-Analyst-Summer-Intern_R0019767",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- May or June 2028 Bachelor’s degree candidates in business, finance, economics, math, computer science, engineering, or liberal arts",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-11-30",
+   "company": "AllianceBernstein (Bernstein Private Wealth)",
+   "company_type": "Asset Manager",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-28",
+   "first_seen": "2026-10-08",
+   "function": "Investments",
+   "gpa": "3.0+",
+   "group": "AllianceBernstein (Bernstein Private Wealth)|portfolio implementation intern",
+   "group_title": "Portfolio Implementation Intern",
+   "hide": null,
+   "id": "wd:abglobal:R0019738",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "Nashville, Tennessee",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-29",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "TN"
+   ],
+   "status": "closed",
+   "title": "Portfolio Implementation Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Nashville-Tennessee/Portfolio-Implementation-Intern_R0019738",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Bachelor’s degree candidates graduating between December 2027 and June 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-11-30",
+   "company": "AllianceBernstein (Bernstein Private Wealth)",
+   "company_type": "Asset Manager",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-29",
+   "first_seen": "2026-10-08",
+   "function": "Wealth Management",
+   "gpa": "3.0+",
+   "group": "AllianceBernstein (Bernstein Private Wealth)|private wealth summer intern",
+   "group_title": "Private Wealth Summer Intern",
+   "hide": null,
+   "id": "wd:abglobal:R0019816",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "Philadelphia, Pennsylvania",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-31",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "PA"
+   ],
+   "status": "closed",
+   "title": "Private Wealth Summer Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Philadelphia-Pennsylvania/Private-Wealth-Summer-Intern_R0019816",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -16142,6 +15921,47 @@
   {
    "class_evidence": null,
    "classes": [],
+   "closed_on": "2026-11-30",
+   "company": "Deutsche Bank",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-30",
+   "first_seen": "2026-11-27",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "Deutsche Bank|internship international private bank nordics",
+   "group_title": "Internship International Private Bank - Nordics",
+   "hide": "Outside the US",
+   "id": "wd:db:R0456390",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "Luxembourg 2 Blvd K. Adenauer",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-28",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "Internship International Private Bank - Nordics",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Luxembourg-2-Blvd-K-Adenauer/Internship-International-Private-Bank---Nordics_R0456390",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "closed_on": "2026-11-14",
    "company": "Deutsche Bank",
    "company_type": "Global Bank",
@@ -16450,6 +16270,54 @@
    "classes": [
     2028
    ],
+   "closed_on": "2026-11-30",
+   "company": "Fidelity Investments",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-28",
+   "first_seen": "2026-10-28",
+   "function": "Investments",
+   "gpa": null,
+   "group": "Fidelity Investments|intern investor center bridgewater",
+   "group_title": "Intern, Investor Center - Bridgewater",
+   "hide": null,
+   "id": "wd:fmr:2135884-1",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "Bridgewater, NJ",
+   "misses": 2,
+   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
+   "pay": "$20–$32/hr",
+   "posted": "2026-10-29",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "NJ"
+   ],
+   "status": "closed",
+   "title": "Intern, Investor Center - Bridgewater, NJ",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Bridgewater-NJ/Intern--Investor-Center---Bridgewater--NJ_2135884-1",
+   "v": 11,
+   "verified": "2026-10-28",
+   "verified_source": "Posting text, checked by hand 2026-10-28",
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
+   "classes": [
+    2028
+   ],
    "closed_on": "2026-11-02",
    "company": "Fidelity Investments",
    "company_type": "Brokerage & Platform",
@@ -16690,6 +16558,54 @@
    "classes": [
     2028
    ],
+   "closed_on": "2026-11-30",
+   "company": "Fidelity Investments",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-28",
+   "first_seen": "2026-10-28",
+   "function": "Investments",
+   "gpa": null,
+   "group": "Fidelity Investments|intern investor center manalapan",
+   "group_title": "Intern, Investor Center - Manalapan",
+   "hide": null,
+   "id": "wd:fmr:2135887-1",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "Manalapan, NJ",
+   "misses": 2,
+   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
+   "pay": "$20–$32/hr",
+   "posted": "2026-10-29",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "NJ"
+   ],
+   "status": "closed",
+   "title": "Intern, Investor Center - Manalapan, NJ",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Manalapan-NJ/Intern--Investor-Center---Manalapan--NJ_2135887-1",
+   "v": 11,
+   "verified": "2026-10-28",
+   "verified_source": "Posting text, checked by hand 2026-10-28",
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
+   "classes": [
+    2028
+   ],
    "closed_on": "2026-11-19",
    "company": "Fidelity Investments",
    "company_type": "Brokerage & Platform",
@@ -16876,6 +16792,54 @@
    "verified_source": "Posting text, checked by hand 2026-10-28",
    "weeks": 10,
    "work_mode": "Remote"
+  },
+  {
+   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-11-30",
+   "company": "Fidelity Investments",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-28",
+   "first_seen": "2026-10-28",
+   "function": "Investments",
+   "gpa": null,
+   "group": "Fidelity Investments|intern investor center rochester",
+   "group_title": "Intern, Investor Center - Rochester",
+   "hide": null,
+   "id": "wd:fmr:2135880-1",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "2780 MONROE AVE SUITE 201, ROCHESTER, NY",
+   "misses": 2,
+   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
+   "pay": "$20–$32/hr",
+   "posted": "2026-10-29",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "NY"
+   ],
+   "status": "closed",
+   "title": "Intern, Investor Center - Rochester, NY",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/2780-MONROE-AVE-SUITE-201-ROCHESTER-NY/Intern--Investor-Center---Rochester--NY_2135880-1",
+   "v": 11,
+   "verified": "2026-10-28",
+   "verified_source": "Posting text, checked by hand 2026-10-28",
+   "weeks": 10,
+   "work_mode": "On-site"
   },
   {
    "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
@@ -21221,6 +21185,49 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Richmond-VA/Leasing-Summer-2027-Internship---Richmond--VA_REQ546397",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-11-30",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-29",
+   "first_seen": "2026-10-12",
+   "function": "Leasing / Brokerage",
+   "gpa": null,
+   "group": "JLL|leasing summer 2027 internship",
+   "group_title": "Leasing Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ539568",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "SAN ANTONIO, TX",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-31",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "Leasing Summer 2027 Internship - San Antonio, TX",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/SAN-ANTONIO-TX/Leasing-Summer-2027-Internship---San-Antonio--TX_REQ539568",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
