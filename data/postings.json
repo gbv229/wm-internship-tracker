@@ -477,52 +477,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Anticipated graduation date of May 2028 or later",
-   "classes": [
-    2028,
-    2029,
-    2030
-   ],
-   "company": "Baird",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-29",
-   "first_seen": "2026-10-13",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Baird|internship private wealth management",
-   "group_title": "Internship - Private Wealth Management",
-   "hide": null,
-   "id": "wd:baird:R20261159-1",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "WI-Waukesha",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-30",
-   "region": "",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "WI"
-   ],
-   "status": "open",
-   "title": "Internship - Private Wealth Management (Waukesha, WI Summer 2027)",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Waukesha/Internship---Private-Wealth-Management--Waukesha--WI-Summer-2027-_R20261159-1",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
    "class_evidence": "- Anticipated graduation date of December 2027 or later",
    "classes": [
     2028,
@@ -8203,6 +8157,46 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
+   "detail_at": "2026-11-28",
+   "first_seen": "2026-11-19",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial advisor intern",
+   "group_title": "Financial Advisor Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193009",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "HAMILTON, Ontario, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-11-19",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Advisor Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193009",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
    "detail_at": "2026-11-29",
    "first_seen": "2026-11-23",
    "function": "Advisory / Client Service",
@@ -8247,46 +8241,6 @@
    "first_seen": "2026-11-19",
    "function": "Advisory / Client Service",
    "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial advisor intern",
-   "group_title": "Financial Advisor Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193009",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "HAMILTON, Ontario, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-11-19",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Advisor Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193009",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-28",
-   "first_seen": "2026-11-19",
-   "function": "Advisory / Client Service",
-   "gpa": null,
    "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
    "group_title": "Financial Planner Relationship Intern",
    "hide": "Outside the US",
@@ -8312,46 +8266,6 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-29",
-   "first_seen": "2026-11-23",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193376",
-   "last_seen": "2026-11-30",
-   "level": "Undergraduate",
-   "location": "KIRKLAND, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-11-23",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193376",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -8475,6 +8389,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193431",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-29",
+   "first_seen": "2026-11-23",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193376",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "KIRKLAND, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-11-23",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193376",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -10413,6 +10367,53 @@
     "wealth"
    ],
    "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Private-Wealth-Management--Milwaukee--WI-Summer-2027-_R20261018-1",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Anticipated graduation date of May 2028 or later",
+   "classes": [
+    2028,
+    2029,
+    2030
+   ],
+   "closed_on": "2026-11-30",
+   "company": "Baird",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-29",
+   "first_seen": "2026-10-13",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Baird|internship private wealth management",
+   "group_title": "Internship - Private Wealth Management",
+   "hide": null,
+   "id": "wd:baird:R20261159-1",
+   "last_seen": "2026-11-30",
+   "level": "Undergraduate",
+   "location": "WI-Waukesha",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-30",
+   "region": "",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "WI"
+   ],
+   "status": "closed",
+   "title": "Internship - Private Wealth Management (Waukesha, WI Summer 2027)",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Waukesha/Internship---Private-Wealth-Management--Waukesha--WI-Summer-2027-_R20261159-1",
    "v": 11,
    "weeks": null,
    "work_mode": null
