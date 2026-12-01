@@ -4135,7 +4135,7 @@
    "last_seen": "2026-12-01",
    "level": "Undergraduate",
    "location": "Amsterdam, Noord-Holland, Netherlands",
-   "misses": 1,
+   "misses": 0,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -4757,6 +4757,58 @@
    "url": "https://us63.dayforcehcm.com/CandidatePortal/en-US/hightower?q=internship",
    "v": 11,
    "weeks": 16,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Capstone Partners welcomes college students who will be rising seniors (class of 2029) to apply to its Summer 2028 Sell-Side Investment Banking Internship Program.",
+   "classes": [
+    2029
+   ],
+   "company": "Huntington (Private Bank)",
+   "company_type": "Regional Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Huntington (Private Bank)|capstone partners summer internship 2028",
+   "group_title": "Capstone Partners - Summer Internship 2028",
+   "hide": null,
+   "id": "wd:huntington:R0078049",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "Boston, MA; New York, NY; Atlanta, GA; Chicago, IL; Denver, CO; Philadelphia, PA",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "Northeast",
+    "Southeast",
+    "Midwest",
+    "West"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "CO",
+    "GA",
+    "IL",
+    "MA",
+    "NY",
+    "PA"
+   ],
+   "status": "open",
+   "title": "Capstone Partners - Summer Internship 2028",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049",
+   "v": 11,
+   "weeks": null,
    "work_mode": null
   },
   {
