@@ -3365,7 +3365,7 @@
    "last_seen": "2026-12-01",
    "level": "Undergraduate",
    "location": "Milano Bicocca Calendario 3",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -5793,48 +5793,6 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Boston-MA/Leasing-Summer-2027-Internship--_REQ539614",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-29",
-   "first_seen": "2026-10-12",
-   "function": "Leasing / Brokerage",
-   "gpa": null,
-   "group": "JLL|leasing summer 2027 internship",
-   "group_title": "Leasing Summer 2027 Internship",
-   "hide": null,
-   "id": "wd:jll:REQ539576",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "Minneapolis, MN",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-30",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "MN"
-   ],
-   "status": "open",
-   "title": "Leasing Summer 2027 Internship -  Minneapolis, MN",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Minneapolis-MN/Leasing-Summer-2027-Internship----Minneapolis--MN_REQ539576",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -21095,6 +21053,49 @@
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Leasing-Summer-2027-Internship----Atlanta--GA_REQ539936",
    "v": 6,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-01",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-29",
+   "first_seen": "2026-10-12",
+   "function": "Leasing / Brokerage",
+   "gpa": null,
+   "group": "JLL|leasing summer 2027 internship",
+   "group_title": "Leasing Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ539576",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "Minneapolis, MN",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-30",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "MN"
+   ],
+   "status": "closed",
+   "title": "Leasing Summer 2027 Internship -  Minneapolis, MN",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Minneapolis-MN/Leasing-Summer-2027-Internship----Minneapolis--MN_REQ539576",
+   "v": 11,
    "weeks": null,
    "work_mode": "On-site"
   },
