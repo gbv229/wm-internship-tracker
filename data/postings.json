@@ -7091,48 +7091,6 @@
   {
    "class_evidence": null,
    "classes": [],
-   "company": "Morgan Stanley",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Morgan Stanley|intern",
-   "group_title": "Intern",
-   "hide": null,
-   "id": "wd:ms:JR046819-1",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "La Jolla, California, United States of America",
-   "misses": 1,
-   "pay": "$20/hr",
-   "posted": "2026-12-01",
-   "region": "US",
-   "regions": [
-    "West"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "CA"
-   ],
-   "status": "open",
-   "title": "Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://ms.wd5.myworkdayjobs.com/External/job/La-Jolla-California-United-States-of-America/Intern_JR046819-1",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
    "company": "Newmark",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
@@ -24797,6 +24755,49 @@
    "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-b3912077e44f/candidate/so/pm/1/pl/1/opp/20895-2027-Sustainable-Finance-Fellowship-Program/en-GB",
    "v": 11,
    "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-01",
+   "company": "Morgan Stanley",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Morgan Stanley|intern",
+   "group_title": "Intern",
+   "hide": null,
+   "id": "wd:ms:JR046819-1",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "La Jolla, California, United States of America",
+   "misses": 2,
+   "pay": "$20/hr",
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "closed",
+   "title": "Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://ms.wd5.myworkdayjobs.com/External/job/La-Jolla-California-United-States-of-America/Intern_JR046819-1",
+   "v": 11,
+   "weeks": null,
    "work_mode": null
   },
   {
