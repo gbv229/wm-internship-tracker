@@ -3261,6 +3261,48 @@
    "work_mode": null
   },
   {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-01",
+   "first_seen": "2026-11-25",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Cushman & Wakefield|summer intern",
+   "group_title": "Summer Intern",
+   "hide": null,
+   "id": "wd:cw:R336958",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "New York, New York, USA",
+   "misses": 0,
+   "pay": "$21–$25/hr",
+   "posted": "2026-12-02",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "NY"
+   ],
+   "status": "open",
+   "title": "Summer Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/New-York-New-York-USA/Summer-Intern_R336958",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
    "class_evidence": "- You must be enrolled and on track to graduate from a bachelor’s or master’s degree between December 2027 - July 2028.",
    "classes": [
     2028
@@ -7012,48 +7054,6 @@
    "deadline": null,
    "deadline_evidence": null,
    "detail_at": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Morgan Stanley|intern",
-   "group_title": "Intern",
-   "hide": null,
-   "id": "wd:ms:JR046819-1",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "La Jolla, California, United States of America",
-   "misses": 0,
-   "pay": "$20/hr",
-   "posted": "2026-12-01",
-   "region": "US",
-   "regions": [
-    "West"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "CA"
-   ],
-   "status": "open",
-   "title": "Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://ms.wd5.myworkdayjobs.com/External/job/La-Jolla-California-United-States-of-America/Intern_JR046819-1",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Morgan Stanley",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-01",
    "first_seen": "2026-10-19",
    "function": "Wealth Management",
    "gpa": null,
@@ -7084,6 +7084,48 @@
     "wealth"
    ],
    "url": "https://ms.wd5.myworkdayjobs.com/External/job/Winter-Park-Florida-United-States-of-America/Intern_JR045797",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Morgan Stanley",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Morgan Stanley|intern",
+   "group_title": "Intern",
+   "hide": null,
+   "id": "wd:ms:JR046819-1",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "La Jolla, California, United States of America",
+   "misses": 1,
+   "pay": "$20/hr",
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "open",
+   "title": "Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://ms.wd5.myworkdayjobs.com/External/job/La-Jolla-California-United-States-of-America/Intern_JR046819-1",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -7356,46 +7398,6 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-01",
-   "first_seen": "2026-11-19",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial advisor intern",
-   "group_title": "Financial Advisor Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193009",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "HAMILTON, Ontario, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-11-19",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Advisor Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193009",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-11-29",
    "first_seen": "2026-11-23",
    "function": "Advisory / Client Service",
@@ -7425,6 +7427,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193289",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-01",
+   "first_seen": "2026-11-19",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial advisor intern",
+   "group_title": "Financial Advisor Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193009",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "HAMILTON, Ontario, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-11-19",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Advisor Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193009",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -7505,6 +7547,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-29",
+   "first_seen": "2026-11-23",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193376",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "KIRKLAND, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-11-23",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193376",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -7628,46 +7710,6 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193431",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-29",
-   "first_seen": "2026-11-23",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193376",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "KIRKLAND, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-11-23",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193376",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -15792,49 +15834,6 @@
     "real_estate"
    ],
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/CW-Site---ESP---Barcelona---Av-Diagonal-545-Floor-7th/Intern_R341601",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "closed_on": "2026-11-27",
-   "company": "Cushman & Wakefield",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-11-25",
-   "first_seen": "2026-11-25",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Cushman & Wakefield|summer intern",
-   "group_title": "Summer Intern",
-   "hide": null,
-   "id": "wd:cw:R336958",
-   "last_seen": "2026-11-26",
-   "level": "Undergraduate",
-   "location": "New York, New York, USA",
-   "misses": 2,
-   "pay": "$21–$25/hr",
-   "posted": "2026-11-24",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "NY"
-   ],
-   "status": "closed",
-   "title": "Summer Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://cw.wd1.myworkdayjobs.com/external/job/New-York-New-York-USA/Summer-Intern_R336958",
    "v": 11,
    "weeks": null,
    "work_mode": null
