@@ -6923,226 +6923,6 @@
    "work_mode": "Hybrid"
   },
   {
-   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
-   "classes": [
-    2029
-   ],
-   "company": "Lazard (Lazard Wealth Management)",
-   "company_type": "Investment Bank",
-   "deadline": "2027-01-15",
-   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
-   "detail_at": "2026-11-30",
-   "first_seen": "2026-10-23",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst",
-   "group_title": "2028 Summer Analyst",
-   "hide": "Not a wealth / real estate role",
-   "id": "or:icbpjb:6766",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "Chicago, United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-23",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2028",
-   "season_inferred": false,
-   "source": "oracle",
-   "sponsorship": null,
-   "states": [
-    "IL"
-   ],
-   "status": "open",
-   "title": "2028 Summer Analyst - Chicago Healthcare",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6766",
-   "v": 11,
-   "weeks": 9,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
-   "classes": [
-    2029
-   ],
-   "company": "Lazard (Lazard Wealth Management)",
-   "company_type": "Investment Bank",
-   "deadline": "2027-01-15",
-   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
-   "detail_at": "2026-11-30",
-   "first_seen": "2026-10-23",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst houston power energy infrastructure",
-   "group_title": "2028 Summer Analyst - Houston Power, Energy & Infrastructure",
-   "hide": "Not a wealth / real estate role",
-   "id": "or:icbpjb:6730",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "Houston, United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-23",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Summer 2028",
-   "season_inferred": false,
-   "source": "oracle",
-   "sponsorship": null,
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "2028 Summer Analyst - Houston Power, Energy & Infrastructure",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6730",
-   "v": 11,
-   "weeks": 9,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor's degree with an expected graduation date in December 2028 or May/June 2029",
-   "classes": [
-    2029
-   ],
-   "company": "Lazard (Lazard Wealth Management)",
-   "company_type": "Investment Bank",
-   "deadline": "2027-01-15",
-   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
-   "detail_at": "2026-11-30",
-   "first_seen": "2026-10-23",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst new york capital solutions",
-   "group_title": "2028 Summer Analyst - New York Capital Solutions",
-   "hide": "Not a wealth / real estate role",
-   "id": "or:icbpjb:6765",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "New York, United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-23",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2028",
-   "season_inferred": false,
-   "source": "oracle",
-   "sponsorship": null,
-   "states": [
-    "NY"
-   ],
-   "status": "open",
-   "title": "2028 Summer Analyst - New York Capital Solutions",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6765",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
-   "classes": [
-    2029
-   ],
-   "company": "Lazard (Lazard Wealth Management)",
-   "company_type": "Investment Bank",
-   "deadline": "2027-01-15",
-   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
-   "detail_at": "2026-11-30",
-   "first_seen": "2026-10-23",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst",
-   "group_title": "2028 Summer Analyst",
-   "hide": "Not a wealth / real estate role",
-   "id": "or:icbpjb:6764",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "New York, United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-23",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2028",
-   "season_inferred": false,
-   "source": "oracle",
-   "sponsorship": null,
-   "states": [
-    "NY"
-   ],
-   "status": "open",
-   "title": "2028 Summer Analyst - New York Shareholder Advisory & Activism Defense",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6764",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
-   "classes": [
-    2029
-   ],
-   "company": "Lazard (Lazard Wealth Management)",
-   "company_type": "Investment Bank",
-   "deadline": "2027-01-15",
-   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
-   "detail_at": "2026-11-30",
-   "first_seen": "2026-10-23",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst",
-   "group_title": "2028 Summer Analyst",
-   "hide": "Not a wealth / real estate role",
-   "id": "or:icbpjb:6762",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "San Francisco, United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-23",
-   "region": "US",
-   "regions": [
-    "West"
-   ],
-   "season": "Summer 2028",
-   "season_inferred": false,
-   "source": "oracle",
-   "sponsorship": null,
-   "states": [
-    "CA"
-   ],
-   "status": "open",
-   "title": "2028 Summer Analyst - San Francisco Healthcare",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6762",
-   "v": 11,
-   "weeks": 9,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": "- You have graduated from university or able to take the time off to commit for a full-time internship role for 6 months from January 2027 if you are currently in study",
    "classes": [
     2027
@@ -24082,6 +23862,231 @@
    "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6704",
    "v": 11,
    "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
+   "classes": [
+    2029
+   ],
+   "closed_on": "2026-12-01",
+   "company": "Lazard (Lazard Wealth Management)",
+   "company_type": "Investment Bank",
+   "deadline": "2027-01-15",
+   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
+   "detail_at": "2026-11-30",
+   "first_seen": "2026-10-23",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst",
+   "group_title": "2028 Summer Analyst",
+   "hide": "Not a wealth / real estate role",
+   "id": "or:icbpjb:6766",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "Chicago, United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-23",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "IL"
+   ],
+   "status": "closed",
+   "title": "2028 Summer Analyst - Chicago Healthcare",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6766",
+   "v": 11,
+   "weeks": 9,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
+   "classes": [
+    2029
+   ],
+   "closed_on": "2026-12-01",
+   "company": "Lazard (Lazard Wealth Management)",
+   "company_type": "Investment Bank",
+   "deadline": "2027-01-15",
+   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
+   "detail_at": "2026-11-30",
+   "first_seen": "2026-10-23",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst houston power energy infrastructure",
+   "group_title": "2028 Summer Analyst - Houston Power, Energy & Infrastructure",
+   "hide": "Not a wealth / real estate role",
+   "id": "or:icbpjb:6730",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "Houston, United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-23",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "2028 Summer Analyst - Houston Power, Energy & Infrastructure",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6730",
+   "v": 11,
+   "weeks": 9,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor's degree with an expected graduation date in December 2028 or May/June 2029",
+   "classes": [
+    2029
+   ],
+   "closed_on": "2026-12-01",
+   "company": "Lazard (Lazard Wealth Management)",
+   "company_type": "Investment Bank",
+   "deadline": "2027-01-15",
+   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
+   "detail_at": "2026-11-30",
+   "first_seen": "2026-10-23",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst new york capital solutions",
+   "group_title": "2028 Summer Analyst - New York Capital Solutions",
+   "hide": "Not a wealth / real estate role",
+   "id": "or:icbpjb:6765",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "New York, United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-23",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "NY"
+   ],
+   "status": "closed",
+   "title": "2028 Summer Analyst - New York Capital Solutions",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6765",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
+   "classes": [
+    2029
+   ],
+   "closed_on": "2026-12-01",
+   "company": "Lazard (Lazard Wealth Management)",
+   "company_type": "Investment Bank",
+   "deadline": "2027-01-15",
+   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
+   "detail_at": "2026-11-30",
+   "first_seen": "2026-10-23",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst",
+   "group_title": "2028 Summer Analyst",
+   "hide": "Not a wealth / real estate role",
+   "id": "or:icbpjb:6764",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "New York, United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-23",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "NY"
+   ],
+   "status": "closed",
+   "title": "2028 Summer Analyst - New York Shareholder Advisory & Activism Defense",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6764",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
+   "classes": [
+    2029
+   ],
+   "closed_on": "2026-12-01",
+   "company": "Lazard (Lazard Wealth Management)",
+   "company_type": "Investment Bank",
+   "deadline": "2027-01-15",
+   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
+   "detail_at": "2026-11-30",
+   "first_seen": "2026-10-23",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst",
+   "group_title": "2028 Summer Analyst",
+   "hide": "Not a wealth / real estate role",
+   "id": "or:icbpjb:6762",
+   "last_seen": "2026-12-01",
+   "level": "Undergraduate",
+   "location": "San Francisco, United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-23",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "closed",
+   "title": "2028 Summer Analyst - San Francisco Healthcare",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6762",
+   "v": 11,
+   "weeks": 9,
    "work_mode": "On-site"
   },
   {
