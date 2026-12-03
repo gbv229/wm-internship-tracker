@@ -3067,48 +3067,6 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Cushman & Wakefield|eic intern",
-   "group_title": "EIC Intern",
-   "hide": null,
-   "id": "wd:cw:R342021",
-   "last_seen": "2026-12-02",
-   "level": "Undergraduate",
-   "location": "Indianapolis, Indiana, USA",
-   "misses": 1,
-   "pay": "$17–$20/hr",
-   "posted": "2026-11-30",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "IN"
-   ],
-   "status": "open",
-   "title": "EIC Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Indianapolis-Indiana-USA/EIC-Intern_R342021",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Cushman & Wakefield",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-01",
    "first_seen": "2026-10-08",
    "function": "Real Estate (general)",
@@ -6879,7 +6837,7 @@
    "group_title": "Intern – DCFO P&BS 100% - [Fixed-Term Contract of 5-6 months / Julius Baer’s Intern Programme]",
    "hide": "Outside the US",
    "id": "wd:juliusbaer:r-20015-1",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "level": "Undergraduate",
    "location": "Zurich",
    "misses": 0,
@@ -8159,6 +8117,46 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
+   "detail_at": "2026-12-02",
+   "first_seen": "2026-11-23",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193376",
+   "last_seen": "2026-12-03",
+   "level": "Undergraduate",
+   "location": "KIRKLAND, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-11-23",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193376",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
    "detail_at": "2026-12-03",
    "first_seen": "2026-11-24",
    "function": "Advisory / Client Service",
@@ -8271,46 +8269,6 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193431",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-02",
-   "first_seen": "2026-11-23",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193376",
-   "last_seen": "2026-12-03",
-   "level": "Undergraduate",
-   "location": "KIRKLAND, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-11-23",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193376",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -8484,48 +8442,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Raymond James",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-03",
-   "first_seen": "2026-11-28",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Raymond James|branch summer associate peoria heights",
-   "group_title": "Branch Summer Associate - Peoria Heights",
-   "hide": "Graduate / MBA only",
-   "id": "wd:raymondjames:R-0014004",
-   "last_seen": "2026-12-03",
-   "level": "Graduate/MBA",
-   "location": "Peoria Heights, Illinois - United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-27",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "IL"
-   ],
-   "status": "open",
-   "title": "Branch Summer Associate - Peoria Heights, IL 3HV",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Peoria-Heights-Illinois---United-States/Branch-Summer-Associate---Peoria-Heights--IL-3HV_R-0014004",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
    "class_evidence": "- Currently pursuing a B.A., B.S., or Master's degree in Real Estate, Finance, Business, Urban Planning, or a related field, with an expected graduation date of December 2027 through June 2028.",
    "classes": [
     2028
@@ -8542,7 +8458,7 @@
    "group_title": "Asset Management Intern",
    "hide": null,
    "id": "wd:realtyincome:R-100338",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "level": "Undergraduate",
    "location": "Phoenix, Arizona",
    "misses": 0,
@@ -15603,6 +15519,49 @@
     "real_estate"
    ],
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Prague-Czech-Republic/EIC-Hospitality-intern---Capital-Markets_R337039",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-03",
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Cushman & Wakefield|eic intern",
+   "group_title": "EIC Intern",
+   "hide": null,
+   "id": "wd:cw:R342021",
+   "last_seen": "2026-12-02",
+   "level": "Undergraduate",
+   "location": "Indianapolis, Indiana, USA",
+   "misses": 2,
+   "pay": "$17–$20/hr",
+   "posted": "2026-11-30",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "IN"
+   ],
+   "status": "closed",
+   "title": "EIC Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Indianapolis-Indiana-USA/EIC-Intern_R342021",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -27997,6 +27956,49 @@
     "wealth"
    ],
    "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/New-York-New-York---United-States/Branch-Summer-Associate---New-York--NY-3JF_R-0013889",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-03",
+   "company": "Raymond James",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-03",
+   "first_seen": "2026-11-28",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Raymond James|branch summer associate peoria heights",
+   "group_title": "Branch Summer Associate - Peoria Heights",
+   "hide": "Graduate / MBA only",
+   "id": "wd:raymondjames:R-0014004",
+   "last_seen": "2026-12-03",
+   "level": "Graduate/MBA",
+   "location": "Peoria Heights, Illinois - United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-27",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "IL"
+   ],
+   "status": "closed",
+   "title": "Branch Summer Associate - Peoria Heights, IL 3HV",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Peoria-Heights-Illinois---United-States/Branch-Summer-Associate---Peoria-Heights--IL-3HV_R-0014004",
    "v": 11,
    "weeks": null,
    "work_mode": null
