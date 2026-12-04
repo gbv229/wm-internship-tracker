@@ -4749,26 +4749,28 @@
    "work_mode": null
   },
   {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Greystar",
-   "company_type": "Developer & Operator",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-02",
-   "first_seen": "2026-11-20",
-   "function": "Asset / Property Management",
+   "class_evidence": "Expected to graduate between November 2027 and July 2028",
+   "classes": [
+    2028
+   ],
+   "company": "HSBC",
+   "company_type": "Global Bank",
+   "deadline": "2027-01-18",
+   "deadline_evidence": "Closing Date: Mon Jan 18, 2027",
+   "detail_at": "2026-12-04",
+   "first_seen": "2026-11-29",
+   "function": "Advisory / Client Service",
    "gpa": null,
-   "group": "Greystar|intern property management diemen",
-   "group_title": "Intern - Property Management Diemen",
+   "group": "HSBC|relationship management retail banking and wealth internship",
+   "group_title": "Relationship Management - Retail Banking and Wealth - Internship",
    "hide": "Outside the US",
-   "id": "br:1807bcdc8db816",
+   "id": "br:21fa59f846d892",
    "last_seen": "2026-12-04",
    "level": "Undergraduate",
-   "location": "",
-   "misses": 1,
+   "location": "Central, Hong Kong Island, HK",
+   "misses": 0,
    "pay": null,
-   "posted": "2026-11-20",
+   "posted": "2026-11-29",
    "region": "International",
    "regions": [
     "International"
@@ -4779,14 +4781,14 @@
    "sponsorship": null,
    "states": [],
    "status": "open",
-   "title": "Intern - Property Management Diemen, Netherlands",
+   "title": "Relationship Management - Retail Banking and Wealth - Internship",
    "tracks": [
-    "real_estate"
+    "wealth"
    ],
-   "url": "https://jobs.greystar.com/job/diemen/intern-property-management/35302/103429120224",
+   "url": "https://apply.careers.hsbc.com/emergingtalent/job/Central-Relationship-Management-Retail-Banking-and-Wealth-Internship-Hong/1371076757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
    "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
+   "weeks": 10,
+   "work_mode": null
   },
   {
    "class_evidence": null,
@@ -18088,6 +18090,47 @@
   {
    "class_evidence": null,
    "classes": [],
+   "closed_on": "2026-12-04",
+   "company": "Greystar",
+   "company_type": "Developer & Operator",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-02",
+   "first_seen": "2026-11-20",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "Greystar|intern property management diemen",
+   "group_title": "Intern - Property Management Diemen",
+   "hide": "Outside the US",
+   "id": "br:1807bcdc8db816",
+   "last_seen": "2026-12-04",
+   "level": "Undergraduate",
+   "location": "",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-20",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "browser",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "Intern - Property Management Diemen, Netherlands",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jobs.greystar.com/job/diemen/intern-property-management/35302/103429120224",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "closed_on": "2026-10-27",
    "company": "Greystar",
    "company_type": "Developer & Operator",
@@ -18213,49 +18256,6 @@
    "url": "https://apply.careers.hsbc.com/emergingtalent/job/London-Corporate-and-Institutional-Banking-Spring-Insight-Programme-E14-5HQ/1376330157/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
    "v": 11,
    "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "Expected to graduate between November 2027 and July 2028",
-   "classes": [
-    2028
-   ],
-   "closed_on": "2026-12-01",
-   "company": "HSBC",
-   "company_type": "Global Bank",
-   "deadline": "2026-12-04",
-   "deadline_evidence": "Closing Date: Fri Dec 04, 2026",
-   "detail_at": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "HSBC|relationship management retail banking and wealth internship",
-   "group_title": "Relationship Management - Retail Banking and Wealth - Internship",
-   "hide": "Outside the US",
-   "id": "br:21fa59f846d892",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "Central, Hong Kong Island, HK",
-   "misses": 2,
-   "pay": null,
-   "posted": "2026-11-29",
-   "region": "International",
-   "regions": [
-    "International"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "browser",
-   "sponsorship": null,
-   "states": [],
-   "status": "closed",
-   "title": "Relationship Management - Retail Banking and Wealth - Internship",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://apply.careers.hsbc.com/emergingtalent/job/Central-Relationship-Management-Retail-Banking-and-Wealth-Internship-Hong/1371076757/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent",
-   "v": 11,
-   "weeks": 10,
    "work_mode": null
   },
   {
