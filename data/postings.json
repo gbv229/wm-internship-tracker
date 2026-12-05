@@ -4326,7 +4326,7 @@
    "last_seen": "2026-12-05",
    "level": "Undergraduate",
    "location": "Amsterdam, Noord-Holland, Netherlands",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -4446,7 +4446,7 @@
    "last_seen": "2026-12-05",
    "level": "Undergraduate",
    "location": "Frankfurt, Hessen, Germany",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -4526,7 +4526,7 @@
    "last_seen": "2026-12-05",
    "level": "Undergraduate",
    "location": "Madrid, Comunidad de Madrid, Spain",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -4963,48 +4963,6 @@
    "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049",
    "v": 11,
    "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Invitation Homes",
-   "company_type": "Developer & Operator",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-01",
-   "first_seen": "2026-11-19",
-   "function": "Asset / Property Management",
-   "gpa": null,
-   "group": "Invitation Homes|intern field asset management",
-   "group_title": "Intern, Field Asset Management",
-   "hide": null,
-   "id": "wd:invitationhomes:R6022",
-   "last_seen": "2026-12-03",
-   "level": "Undergraduate",
-   "location": "Atlanta, Georgia",
-   "misses": 1,
-   "pay": "$18–$31/hr",
-   "posted": "2026-11-20",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "GA"
-   ],
-   "status": "open",
-   "title": "Intern, Field Asset Management",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Atlanta-Georgia/Intern--Field-Asset-Management_R6022",
-   "v": 11,
-   "weeks": 10,
    "work_mode": null
   },
   {
@@ -19006,6 +18964,49 @@
     "real_estate"
    ],
    "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Intern--Construction-Lending_R5958",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-05",
+   "company": "Invitation Homes",
+   "company_type": "Developer & Operator",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-01",
+   "first_seen": "2026-11-19",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "Invitation Homes|intern field asset management",
+   "group_title": "Intern, Field Asset Management",
+   "hide": null,
+   "id": "wd:invitationhomes:R6022",
+   "last_seen": "2026-12-03",
+   "level": "Undergraduate",
+   "location": "Atlanta, Georgia",
+   "misses": 2,
+   "pay": "$18–$31/hr",
+   "posted": "2026-11-20",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "GA"
+   ],
+   "status": "closed",
+   "title": "Intern, Field Asset Management",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Atlanta-Georgia/Intern--Field-Asset-Management_R6022",
    "v": 11,
    "weeks": 10,
    "work_mode": null
