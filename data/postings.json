@@ -4966,51 +4966,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Rising senior or grad student pursuing a bachelor’s or master’s degree from an accredited university in Finance, Real Estate, Business, Economics, Statistics, Mathematics, Computer Science, or other related fields with an expected graduation date between…",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "Invitation Homes",
-   "company_type": "Developer & Operator",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-03",
-   "first_seen": "2026-10-13",
-   "function": "Development / Construction",
-   "gpa": null,
-   "group": "Invitation Homes|intern construction lending",
-   "group_title": "Intern, Construction Lending",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:invitationhomes:R5958",
-   "last_seen": "2026-12-03",
-   "level": "Undergraduate",
-   "location": "Dallas, TX- HQ",
-   "misses": 1,
-   "pay": "$18–$31/hr",
-   "posted": "2026-12-01",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "Intern, Construction Lending",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Intern--Construction-Lending_R5958",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "Invitation Homes",
@@ -5028,7 +4983,7 @@
    "last_seen": "2026-12-03",
    "level": "Undergraduate",
    "location": "Atlanta, Georgia",
-   "misses": 0,
+   "misses": 1,
    "pay": "$18–$31/hr",
    "posted": "2026-11-20",
    "region": "US",
@@ -19006,6 +18961,52 @@
    "v": 11,
    "verified": "2026-10-28",
    "verified_source": "Posting text, checked by hand 2026-10-28",
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Rising senior or grad student pursuing a bachelor’s or master’s degree from an accredited university in Finance, Real Estate, Business, Economics, Statistics, Mathematics, Computer Science, or other related fields with an expected graduation date between…",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-05",
+   "company": "Invitation Homes",
+   "company_type": "Developer & Operator",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-03",
+   "first_seen": "2026-10-13",
+   "function": "Development / Construction",
+   "gpa": null,
+   "group": "Invitation Homes|intern construction lending",
+   "group_title": "Intern, Construction Lending",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:invitationhomes:R5958",
+   "last_seen": "2026-12-03",
+   "level": "Undergraduate",
+   "location": "Dallas, TX- HQ",
+   "misses": 2,
+   "pay": "$18–$31/hr",
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "Intern, Construction Lending",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Intern--Construction-Lending_R5958",
+   "v": 11,
    "weeks": 10,
    "work_mode": null
   },
