@@ -3494,46 +3494,6 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-01",
-   "first_seen": "2026-10-08",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Deutsche Bank|business analysis intern ytp program",
-   "group_title": "Business Analysis Intern - YTP program",
-   "hide": "Outside the US",
-   "id": "wd:db:R0453246",
-   "last_seen": "2026-12-03",
-   "level": "Undergraduate",
-   "location": "Singapore, One Raffles Quay",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-01",
-   "region": "International",
-   "regions": [
-    "International"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Business Analysis Intern - YTP program",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/Business-Analysis-Intern---YTP-program_R0453246",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Deutsche Bank",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-07",
    "first_seen": "2026-11-27",
    "function": "Advisory / Client Service",
@@ -6702,50 +6662,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Must have completed at least three years toward a four-year, undergraduate degree program with coursework in finance, economics, accounting and/or data science with an anticipated graduation in or before May of 2028",
-   "classes": [
-    2028
-   ],
-   "company": "KeyBank",
-   "company_type": "Regional Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-01",
-   "first_seen": "2026-11-09",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "KeyBank|2027 keybank corporate real estate summer internship",
-   "group_title": "2027 KeyBank Corporate Real Estate Summer Internship",
-   "hide": null,
-   "id": "wd:keybank:R-42994",
-   "last_seen": "2026-12-03",
-   "level": "Undergraduate",
-   "location": "Brooklyn, OH",
-   "misses": 1,
-   "pay": "$23/hr",
-   "posted": "2026-11-10",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "OH"
-   ],
-   "status": "open",
-   "title": "2027 KeyBank Corporate Real Estate Summer Internship - Cleveland, OH",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-KeyBank-Corporate-Real-Estate-Summer-Internship---Cleveland--OH_R-42994",
-   "v": 11,
-   "weeks": 5,
-   "work_mode": null
-  },
-  {
    "class_evidence": "- Pursuing a four-year or graduate-level degree by June 2028 with focused coursework in finance, accounting, economics, and/or data science.",
    "classes": [
     2028
@@ -6765,7 +6681,7 @@
    "last_seen": "2026-12-06",
    "level": "Undergraduate",
    "location": "Albany, OR",
-   "misses": 0,
+   "misses": 1,
    "pay": "$23/hr",
    "posted": "2026-11-20",
    "region": "US",
@@ -6809,7 +6725,7 @@
    "last_seen": "2026-12-06",
    "level": "Undergraduate",
    "location": "Bellingham, WA",
-   "misses": 0,
+   "misses": 1,
    "pay": "$23/hr",
    "posted": "2026-11-20",
    "region": "US",
@@ -6853,7 +6769,7 @@
    "last_seen": "2026-12-06",
    "level": "Undergraduate",
    "location": "Gresham, OR",
-   "misses": 0,
+   "misses": 1,
    "pay": "$23/hr",
    "posted": "2026-11-20",
    "region": "US",
@@ -16409,6 +16325,47 @@
   {
    "class_evidence": null,
    "classes": [],
+   "closed_on": "2026-12-07",
+   "company": "Deutsche Bank",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-01",
+   "first_seen": "2026-10-08",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Deutsche Bank|business analysis intern ytp program",
+   "group_title": "Business Analysis Intern - YTP program",
+   "hide": "Outside the US",
+   "id": "wd:db:R0453246",
+   "last_seen": "2026-12-03",
+   "level": "Undergraduate",
+   "location": "Singapore, One Raffles Quay",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-01",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "Business Analysis Intern - YTP program",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/Business-Analysis-Intern---YTP-program_R0453246",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "closed_on": "2026-11-03",
    "company": "Deutsche Bank",
    "company_type": "Global Bank",
@@ -23646,6 +23603,51 @@
    "url": "https://juliusbaer.wd3.myworkdayjobs.com/External/job/Zurich/Internship-at-CFO-Office-100---Fixed-Term-Contract-for-6-12-months-until-03062027-_r-19514",
    "v": 6,
    "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Must have completed at least three years toward a four-year, undergraduate degree program with coursework in finance, economics, accounting and/or data science with an anticipated graduation in or before May of 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-07",
+   "company": "KeyBank",
+   "company_type": "Regional Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-01",
+   "first_seen": "2026-11-09",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "KeyBank|2027 keybank corporate real estate summer internship",
+   "group_title": "2027 KeyBank Corporate Real Estate Summer Internship",
+   "hide": null,
+   "id": "wd:keybank:R-42994",
+   "last_seen": "2026-12-03",
+   "level": "Undergraduate",
+   "location": "Brooklyn, OH",
+   "misses": 2,
+   "pay": "$23/hr",
+   "posted": "2026-11-10",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "OH"
+   ],
+   "status": "closed",
+   "title": "2027 KeyBank Corporate Real Estate Summer Internship - Cleveland, OH",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-KeyBank-Corporate-Real-Estate-Summer-Internship---Cleveland--OH_R-42994",
+   "v": 11,
+   "weeks": 5,
    "work_mode": null
   },
   {
