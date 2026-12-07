@@ -1665,55 +1665,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
-   "classes": [
-    2028,
-    2029,
-    2030
-   ],
-   "company": "Cambridge Investment Research",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-02",
-   "first_seen": "2026-10-08",
-   "function": "Investments",
-   "gpa": null,
-   "group": "Cambridge Investment Research|investment analyst intern",
-   "group_title": "Investment Analyst Intern",
-   "hide": null,
-   "id": "wd:cir:R-2025-238",
-   "last_seen": "2026-12-03",
-   "level": "Undergraduate",
-   "location": "Phoenix, AZ",
-   "misses": 1,
-   "note": "Open to current undergraduate or graduate students. 11-week paid summer program, May 17 – July 30.",
-   "pay": "$17–$26/hr",
-   "posted": "2026-11-02",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "AZ"
-   ],
-   "status": "open",
-   "title": "Investment Analyst Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Phoenix-AZ/Intern_R-2025-238",
-   "v": 11,
-   "verified": "2026-10-28",
-   "verified_source": "Posting text, checked by hand 2026-10-28",
-   "weeks": 11,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "Cerity Partners",
@@ -4232,7 +4183,7 @@
    "last_seen": "2026-12-07",
    "level": "Undergraduate",
    "location": "Amsterdam, Noord-Holland, Netherlands",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -12729,6 +12680,56 @@
    "v": 9,
    "weeks": null,
    "work_mode": "Hybrid"
+  },
+  {
+   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
+   "classes": [
+    2028,
+    2029,
+    2030
+   ],
+   "closed_on": "2026-12-07",
+   "company": "Cambridge Investment Research",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-02",
+   "first_seen": "2026-10-08",
+   "function": "Investments",
+   "gpa": null,
+   "group": "Cambridge Investment Research|investment analyst intern",
+   "group_title": "Investment Analyst Intern",
+   "hide": null,
+   "id": "wd:cir:R-2025-238",
+   "last_seen": "2026-12-03",
+   "level": "Undergraduate",
+   "location": "Phoenix, AZ",
+   "misses": 2,
+   "note": "Open to current undergraduate or graduate students. 11-week paid summer program, May 17 – July 30.",
+   "pay": "$17–$26/hr",
+   "posted": "2026-11-02",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "AZ"
+   ],
+   "status": "closed",
+   "title": "Investment Analyst Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Phoenix-AZ/Intern_R-2025-238",
+   "v": 11,
+   "verified": "2026-10-28",
+   "verified_source": "Posting text, checked by hand 2026-10-28",
+   "weeks": 11,
+   "work_mode": "On-site"
   },
   {
    "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
