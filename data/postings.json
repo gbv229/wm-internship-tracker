@@ -2056,48 +2056,6 @@
    "deadline": null,
    "deadline_evidence": null,
    "detail_at": "2026-12-07",
-   "first_seen": "2026-11-19",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Colliers|business systems salesforce internship",
-   "group_title": "Business Systems/Salesforce Internship",
-   "hide": null,
-   "id": "wd:colliers:JR18840",
-   "last_seen": "2026-12-07",
-   "level": "Undergraduate",
-   "location": "Minneapolis, Minnesota, United States of America",
-   "misses": 1,
-   "pay": "$20/hr",
-   "posted": "2026-11-16",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MN"
-   ],
-   "status": "open",
-   "title": "Business Systems/Salesforce Internship",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site/job/Minneapolis-Minnesota-United-States-of-America/Business-Systems-Salesforce-Internship_JR18840",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Colliers",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-07",
    "first_seen": "2026-10-21",
    "function": "Capital Markets / Investment Sales",
    "gpa": null,
@@ -4636,7 +4594,7 @@
    "last_seen": "2026-12-08",
    "level": "Undergraduate",
    "location": "",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-10-21",
    "region": "",
@@ -8875,90 +8833,6 @@
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Stifel",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-06",
-   "first_seen": "2026-10-08",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Stifel|full time branch intern",
-   "group_title": "Full Time Branch Intern",
-   "hide": null,
-   "id": "ic:careers-stifel:9734",
-   "last_seen": "2026-12-08",
-   "level": "Undergraduate",
-   "location": "US-FL-Palm Beach Gardens",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-08",
-   "region": "",
-   "regions": [
-    "Southeast"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "icims",
-   "sponsorship": null,
-   "states": [
-    "FL"
-   ],
-   "status": "open",
-   "title": "Full Time Branch Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://careers-stifel.icims.com/jobs/9734/full-time-branch-intern/job",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Thrivent",
-   "company_type": "Insurance & Planning",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-06",
-   "first_seen": "2026-11-10",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Thrivent|financial services field internship allison park",
-   "group_title": "Financial Services Field Internship - Allison Park",
-   "hide": null,
-   "id": "wd:thrivent:REQ-48389-1",
-   "last_seen": "2026-12-07",
-   "level": "Undergraduate",
-   "location": "Allison Park - PA",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-11",
-   "region": "",
-   "regions": [
-    "Northeast"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "PA"
-   ],
-   "status": "open",
-   "title": "Financial Services Field Internship - Allison Park, PA",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/Allison-Park---PA/Financial-Services-Field-Internship---Allison-Park--PA_REQ-48389-1",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
   },
   {
    "class_evidence": "- Scheduled graduation of December 2027 or May/June 2028",
@@ -14678,6 +14552,49 @@
     "real_estate"
    ],
    "url": "https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site/job/Minneapolis-Minnesota-United-States-of-America/Asset-Management---Underwriting-Internship_JR18880",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-08",
+   "company": "Colliers",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-07",
+   "first_seen": "2026-11-19",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Colliers|business systems salesforce internship",
+   "group_title": "Business Systems/Salesforce Internship",
+   "hide": null,
+   "id": "wd:colliers:JR18840",
+   "last_seen": "2026-12-07",
+   "level": "Undergraduate",
+   "location": "Minneapolis, Minnesota, United States of America",
+   "misses": 2,
+   "pay": "$20/hr",
+   "posted": "2026-11-16",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MN"
+   ],
+   "status": "closed",
+   "title": "Business Systems/Salesforce Internship",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site/job/Minneapolis-Minnesota-United-States-of-America/Business-Systems-Salesforce-Internship_JR18840",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -29691,6 +29608,49 @@
   {
    "class_evidence": null,
    "classes": [],
+   "closed_on": "2026-12-08",
+   "company": "Stifel",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-06",
+   "first_seen": "2026-10-08",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Stifel|full time branch intern",
+   "group_title": "Full Time Branch Intern",
+   "hide": null,
+   "id": "ic:careers-stifel:9734",
+   "last_seen": "2026-12-08",
+   "level": "Undergraduate",
+   "location": "US-FL-Palm Beach Gardens",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-08",
+   "region": "",
+   "regions": [
+    "Southeast"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "icims",
+   "sponsorship": null,
+   "states": [
+    "FL"
+   ],
+   "status": "closed",
+   "title": "Full Time Branch Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://careers-stifel.icims.com/jobs/9734/full-time-branch-intern/job",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "closed_on": "2026-10-31",
    "company": "Stifel",
    "company_type": "Brokerage & Platform",
@@ -30207,6 +30167,49 @@
    "url": "https://tiaa.wd1.myworkdayjobs.com/Search/job/3965-Dallas-Parkway--Frisco-TX-75034/XMLNAME-2027-Early-Talent-Internship--Wealth-Management---Advice-Solutions_R261000119-2",
    "v": 9,
    "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-08",
+   "company": "Thrivent",
+   "company_type": "Insurance & Planning",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-06",
+   "first_seen": "2026-11-10",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Thrivent|financial services field internship allison park",
+   "group_title": "Financial Services Field Internship - Allison Park",
+   "hide": null,
+   "id": "wd:thrivent:REQ-48389-1",
+   "last_seen": "2026-12-07",
+   "level": "Undergraduate",
+   "location": "Allison Park - PA",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-11",
+   "region": "",
+   "regions": [
+    "Northeast"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "PA"
+   ],
+   "status": "closed",
+   "title": "Financial Services Field Internship - Allison Park, PA",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/Allison-Park---PA/Financial-Services-Field-Internship---Allison-Park--PA_REQ-48389-1",
+   "v": 11,
+   "weeks": null,
    "work_mode": null
   },
   {
