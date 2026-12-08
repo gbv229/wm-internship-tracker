@@ -5391,7 +5391,7 @@
    "last_seen": "2026-12-08",
    "level": "Undergraduate",
    "location": "Dallas, TX",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-08",
    "region": "US",
@@ -6086,6 +6086,51 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Boston-MA/PDS-Summer-2027-Internship---Boston--MA_REQ549786",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Pursuing a bachelor's degree, with 2-3 years completed, in Architecture, Construction Management, Business, or Engineering",
+   "classes": [
+    2028,
+    2029
+   ],
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "JLL|pds summer 2027 internship",
+   "group_title": "PDS Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ549781-1",
+   "last_seen": "2026-12-08",
+   "level": "Undergraduate",
+   "location": "Washington, DC",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-08",
+   "region": "US",
+   "regions": [
+    "Mid-Atlantic"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "DC"
+   ],
+   "status": "open",
+   "title": "PDS Summer 2027 Internship - Washington, DC",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Washington-DC/PDS-Summer-2027-Internship---Washington--DC_REQ549781-1",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -7513,8 +7558,8 @@
    "first_seen": "2026-12-08",
    "function": "Wealth Management",
    "gpa": null,
-   "group": "Orion|intern",
-   "group_title": "Intern",
+   "group": "Orion|portfolio strategy intern",
+   "group_title": "Portfolio Strategy Intern",
    "hide": null,
    "id": "wd:orionadvisor:R2973",
    "last_seen": "2026-12-08",
@@ -7531,7 +7576,7 @@
    "sponsorship": null,
    "states": [],
    "status": "open",
-   "title": "Intern",
+   "title": "Portfolio Strategy Intern",
    "tracks": [
     "wealth"
    ],
