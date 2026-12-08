@@ -7513,6 +7513,48 @@
   {
    "class_evidence": null,
    "classes": [],
+   "company": "Morgan Stanley",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Morgan Stanley|intern",
+   "group_title": "Intern",
+   "hide": null,
+   "id": "wd:ms:JR047330-1",
+   "last_seen": "2026-12-08",
+   "level": "Undergraduate",
+   "location": "Chicago, Illinois, United States of America",
+   "misses": 0,
+   "pay": "$20/hr",
+   "posted": "2026-12-07",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "IL"
+   ],
+   "status": "open",
+   "title": "Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://ms.wd5.myworkdayjobs.com/External/job/Chicago-Illinois-United-States-of-America/Intern_JR047330-1",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "company": "Newmark",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
