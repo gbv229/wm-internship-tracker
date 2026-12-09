@@ -3715,51 +3715,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "This is a great opportunity for rising Sophomores and Juniors to learn more about Putnam, investment research, and career paths in the investment field.",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "Franklin Templeton",
-   "company_type": "Asset Manager",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-07",
-   "first_seen": "2026-11-19",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Franklin Templeton|putnam equity externship january 2027 program",
-   "group_title": "Putnam Equity Externship - January 2027 Program",
-   "hide": null,
-   "id": "ph:franklin:868893",
-   "last_seen": "2026-12-09",
-   "level": "Undergraduate",
-   "location": "Boston, Massachusetts, United States of America",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-08-16",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Spring 2027",
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [
-    "MA"
-   ],
-   "status": "open",
-   "title": "Putnam Equity Externship - January 2027 Program",
-   "tracks": [
-    "early"
-   ],
-   "url": "https://careers.franklintempleton.com/us/en/job/868893",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "Goldman Sachs",
@@ -17942,6 +17897,52 @@
     "wealth"
    ],
    "url": "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Wealth-and-Asset-Management-Co-Op---FULL-TIME-January-2027---May-2027_R74059",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "This is a great opportunity for rising Sophomores and Juniors to learn more about Putnam, investment research, and career paths in the investment field.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-09",
+   "company": "Franklin Templeton",
+   "company_type": "Asset Manager",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-07",
+   "first_seen": "2026-11-19",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Franklin Templeton|putnam equity externship january 2027 program",
+   "group_title": "Putnam Equity Externship - January 2027 Program",
+   "hide": null,
+   "id": "ph:franklin:868893",
+   "last_seen": "2026-12-09",
+   "level": "Undergraduate",
+   "location": "Boston, Massachusetts, United States of America",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-08-16",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Spring 2027",
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [
+    "MA"
+   ],
+   "status": "closed",
+   "title": "Putnam Equity Externship - January 2027 Program",
+   "tracks": [
+    "early"
+   ],
+   "url": "https://careers.franklintempleton.com/us/en/job/868893",
    "v": 11,
    "weeks": null,
    "work_mode": null
