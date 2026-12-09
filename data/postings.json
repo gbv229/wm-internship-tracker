@@ -4490,50 +4490,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "Heitman is seeking rising Seniors to join our 2027 Summer Internship Program in our Acquisitions department.",
-   "classes": [
-    2028
-   ],
-   "company": "Heitman",
-   "company_type": "RE Investment Manager",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-06",
-   "first_seen": "2026-10-16",
-   "function": "Acquisitions / Investments",
-   "gpa": null,
-   "group": "Heitman|2027 summer internship acquisitions",
-   "group_title": "2027 Summer Internship – Acquisitions",
-   "hide": null,
-   "id": "br:234a63ba53d44a",
-   "last_seen": "2026-12-08",
-   "level": "Undergraduate",
-   "location": "This position is based in our Chicago office.",
-   "misses": 1,
-   "pay": "$25/hr",
-   "posted": "2026-10-16",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "browser",
-   "sponsorship": null,
-   "states": [
-    "IL"
-   ],
-   "status": "open",
-   "title": "2027 Summer Internship – Acquisitions",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://www.heitman.com/jobs/ofOQAfwd/",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": "Working closely with our Wealth Advisors and Senior Wealth Managers, the Wealth Manager will be tasked with meaningfully impacting clients’ financial standing by creating tailored financial solutions based upon their distinctive facts and circumstances.",
    "classes": [
     2027,
@@ -4572,6 +4528,44 @@
    "url": "https://us63.dayforcehcm.com/CandidatePortal/en-US/hightower?q=internship",
    "v": 11,
    "weeks": 16,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Hines",
+   "company_type": "Developer & Operator",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-08",
+   "first_seen": "2026-10-21",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Hines|internships early careers",
+   "group_title": "Internships & Early Careers",
+   "hide": null,
+   "id": "br:03bc0895528962",
+   "last_seen": "2026-12-08",
+   "level": "Undergraduate",
+   "location": "",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-10-21",
+   "region": "",
+   "regions": [],
+   "season": null,
+   "season_inferred": false,
+   "source": "browser",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Internships & Early Careers",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://www.hines.com/careers/graduates-and-interns",
+   "v": 11,
+   "weeks": null,
    "work_mode": null
   },
   {
@@ -7634,46 +7628,6 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
-   "first_seen": "2026-11-23",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193376",
-   "last_seen": "2026-12-08",
-   "level": "Undergraduate",
-   "location": "KIRKLAND, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-11-23",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193376",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-06",
    "first_seen": "2026-11-24",
    "function": "Advisory / Client Service",
@@ -7786,6 +7740,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193431",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-08",
+   "first_seen": "2026-11-23",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193376",
+   "last_seen": "2026-12-08",
+   "level": "Undergraduate",
+   "location": "KIRKLAND, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-11-23",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193376",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -18376,6 +18370,51 @@
    "work_mode": null
   },
   {
+   "class_evidence": "Heitman is seeking rising Seniors to join our 2027 Summer Internship Program in our Acquisitions department.",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-08",
+   "company": "Heitman",
+   "company_type": "RE Investment Manager",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-06",
+   "first_seen": "2026-10-16",
+   "function": "Acquisitions / Investments",
+   "gpa": null,
+   "group": "Heitman|2027 summer internship acquisitions",
+   "group_title": "2027 Summer Internship – Acquisitions",
+   "hide": null,
+   "id": "br:234a63ba53d44a",
+   "last_seen": "2026-12-08",
+   "level": "Undergraduate",
+   "location": "This position is based in our Chicago office.",
+   "misses": 2,
+   "pay": "$25/hr",
+   "posted": "2026-10-16",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "browser",
+   "sponsorship": null,
+   "states": [
+    "IL"
+   ],
+   "status": "closed",
+   "title": "2027 Summer Internship – Acquisitions",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://www.heitman.com/jobs/ofOQAfwd/",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
    "class_evidence": "Heitman is seeking rising Seniors to join our 2027 Summer Internship Program in our Financial Operations & Analysis department.",
    "classes": [
     2028
@@ -18419,45 +18458,6 @@
    "v": 11,
    "weeks": null,
    "work_mode": "Hybrid"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "closed_on": "2026-12-08",
-   "company": "Hines",
-   "company_type": "Developer & Operator",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-08",
-   "first_seen": "2026-10-21",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Hines|internships early careers",
-   "group_title": "Internships & Early Careers",
-   "hide": null,
-   "id": "br:03bc0895528962",
-   "last_seen": "2026-12-08",
-   "level": "Undergraduate",
-   "location": "",
-   "misses": 2,
-   "pay": null,
-   "posted": "2026-10-21",
-   "region": "",
-   "regions": [],
-   "season": null,
-   "season_inferred": false,
-   "source": "browser",
-   "sponsorship": null,
-   "states": [],
-   "status": "closed",
-   "title": "Internships & Early Careers",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://www.hines.com/careers/graduates-and-interns",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
   },
   {
    "class_evidence": null,
