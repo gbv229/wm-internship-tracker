@@ -1551,6 +1551,50 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
+   "detail_at": "2026-12-08",
+   "first_seen": "2026-12-01",
+   "function": "Investments",
+   "gpa": null,
+   "group": "CIBC Private Wealth|2027 summer intern private wealth management multi manager investment platform boston",
+   "group_title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform  Boston",
+   "hide": null,
+   "id": "wd:cibc:2620143-1",
+   "last_seen": "2026-12-09",
+   "level": "Undergraduate",
+   "location": "Boston, MA",
+   "misses": 0,
+   "pay": "$27/hr",
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MA"
+   ],
+   "status": "open",
+   "title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143-1",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Pursuing a bachelor’s or graduate degree, with an expected graduation date between December 2027 and June 2028",
+   "classes": [
+    2028
+   ],
+   "company": "CIBC Private Wealth",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
    "detail_at": "2026-12-06",
    "first_seen": "2026-12-01",
    "function": "Investments",
@@ -1587,23 +1631,21 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Pursuing a bachelor’s or graduate degree, with an expected graduation date between December 2027 and June 2028",
-   "classes": [
-    2028
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "CIBC Private Wealth",
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
    "detail_at": "2026-12-08",
    "first_seen": "2026-12-01",
-   "function": "Investments",
+   "function": "Advisory / Client Service",
    "gpa": null,
-   "group": "CIBC Private Wealth|2027 summer intern private wealth management multi manager investment platform boston",
-   "group_title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform  Boston",
+   "group": "CIBC Private Wealth|2027 summer intern private wealth management client services boston",
+   "group_title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
    "hide": null,
-   "id": "wd:cibc:2620143-1",
-   "last_seen": "2026-12-08",
+   "id": "wd:cibc:2620153-1",
+   "last_seen": "2026-12-09",
    "level": "Undergraduate",
    "location": "Boston, MA",
    "misses": 0,
@@ -1621,11 +1663,11 @@
     "MA"
    ],
    "status": "open",
-   "title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston",
+   "title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
    "tracks": [
     "wealth"
    ],
-   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143-1",
+   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Client-Services-Boston_2620153-1",
    "v": 11,
    "weeks": 10,
    "work_mode": null
@@ -1668,48 +1710,6 @@
     "wealth"
    ],
    "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Client-Services-Boston_2620153",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "CIBC Private Wealth",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-08",
-   "first_seen": "2026-12-01",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "CIBC Private Wealth|2027 summer intern private wealth management client services boston",
-   "group_title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
-   "hide": null,
-   "id": "wd:cibc:2620153-1",
-   "last_seen": "2026-12-08",
-   "level": "Undergraduate",
-   "location": "Boston, MA",
-   "misses": 0,
-   "pay": "$27/hr",
-   "posted": "2026-12-01",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MA"
-   ],
-   "status": "open",
-   "title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Client-Services-Boston_2620153-1",
    "v": 11,
    "weeks": 10,
    "work_mode": null
@@ -3974,6 +3974,48 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
+   "detail_at": "2026-12-09",
+   "first_seen": "2026-11-18",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Goldman Sachs|2027 americas wilmington de wealth management tax and trust services summer associate wilmington united states summer associate",
+   "group_title": "2027 | Americas | Wilmington, DE | Wealth Management, Tax and Trust Services | Summer Associate Wilmington·United States ·Summer Associate",
+   "hide": "Graduate / MBA only",
+   "id": "br:efe27f31c3b3eb",
+   "last_seen": "2026-12-09",
+   "level": "Graduate/MBA",
+   "location": "",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-11-18",
+   "region": "US",
+   "regions": [
+    "Mid-Atlantic"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "browser",
+   "sponsorship": null,
+   "states": [
+    "DE"
+   ],
+   "status": "open",
+   "title": "2027 | Americas | Wilmington, DE | Wealth Management, Tax and Trust Services | Summer Associate Wilmington·United States ·Summer Associate",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://higher.gs.com/roles/189403",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Goldman Sachs",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
    "detail_at": "2026-12-07",
    "first_seen": "2026-11-04",
    "function": "Wealth Management",
@@ -4548,7 +4590,7 @@
    "last_seen": "2026-12-09",
    "level": "Undergraduate",
    "location": "",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-10-21",
    "region": "",
@@ -18072,49 +18114,6 @@
    ],
    "url": "https://higher.gs.com/roles/155671",
    "v": 9,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "closed_on": "2026-12-08",
-   "company": "Goldman Sachs",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-06",
-   "first_seen": "2026-11-18",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Goldman Sachs|2027 americas wilmington de wealth management tax and trust services summer associate wilmington united states summer associate",
-   "group_title": "2027 | Americas | Wilmington, DE | Wealth Management, Tax and Trust Services | Summer Associate Wilmington·United States ·Summer Associate",
-   "hide": "Graduate / MBA only",
-   "id": "br:efe27f31c3b3eb",
-   "last_seen": "2026-12-07",
-   "level": "Graduate/MBA",
-   "location": "",
-   "misses": 2,
-   "pay": null,
-   "posted": "2026-11-18",
-   "region": "US",
-   "regions": [
-    "Mid-Atlantic"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "browser",
-   "sponsorship": null,
-   "states": [
-    "DE"
-   ],
-   "status": "closed",
-   "title": "2027 | Americas | Wilmington, DE | Wealth Management, Tax and Trust Services | Summer Associate Wilmington·United States ·Summer Associate",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://higher.gs.com/roles/189403",
-   "v": 11,
    "weeks": 10,
    "work_mode": null
   },
