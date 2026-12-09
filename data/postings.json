@@ -1299,6 +1299,48 @@
    "work_mode": "Hybrid"
   },
   {
+   "class_evidence": "Eligibility : Students enrolled in analytics, computational finance, financial engineering, mathematics and/or a quantitative-disciplined master’s program and graduating between September 2027 and July 2028 with relevant pre-master’s work experience",
+   "classes": [],
+   "company": "BlackRock",
+   "company_type": "Asset Manager",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "BlackRock|2027 quantitative masters internship program sales relationship management institutional wealth",
+   "group_title": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth",
+   "hide": "Graduate / MBA only",
+   "id": "rd:blackrock:100661849888",
+   "last_seen": "2026-12-08",
+   "level": "Graduate/MBA",
+   "location": "Chicago, IL",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-09",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "radancy",
+   "sponsorship": null,
+   "states": [
+    "IL"
+   ],
+   "status": "open",
+   "title": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chicago\n 12/08/2026",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://careers.blackrock.com/job/chicago/2027-quantitative-masters-internship-program-sales-and-relationship-management-institutional-wealth/45831/100661849888",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
    "class_evidence": null,
    "classes": [],
    "company": "Blackstone",
