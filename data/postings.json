@@ -1715,50 +1715,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Currently pursuing a Master's degree in Finance, Economics, Data Analytics, Business, or a related field with an anticipated graduation date after August 2027 .",
-   "classes": [
-    2027
-   ],
-   "company": "Charles Schwab",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-06",
-   "first_seen": "2026-12-03",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Charles Schwab|2027 third party platform intern",
-   "group_title": "2027 Third Party Platform Intern",
-   "hide": null,
-   "id": "ic:career-schwab:130247",
-   "last_seen": "2026-12-08",
-   "level": "Undergraduate",
-   "location": "US-TX-Westlake | US-TX-Austin",
-   "misses": 1,
-   "pay": "$36/hr",
-   "posted": "2026-12-03",
-   "region": "",
-   "regions": [
-    "Southwest"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "icims",
-   "sponsorship": null,
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "2027 Third Party Platform Intern (Graduate Degree Only)",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://career-schwab.icims.com/jobs/130247/2027-third-party-platform-intern-%28graduate-degree-only%29/job",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "Citi (incl. Citi Private Bank)",
@@ -13949,6 +13905,51 @@
    "url": "https://career-schwab.icims.com/jobs/126260/2027-retail-investor-services-intern/job",
    "v": 11,
    "weeks": 9,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Currently pursuing a Master's degree in Finance, Economics, Data Analytics, Business, or a related field with an anticipated graduation date after August 2027 .",
+   "classes": [
+    2027
+   ],
+   "closed_on": "2026-12-08",
+   "company": "Charles Schwab",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-06",
+   "first_seen": "2026-12-03",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Charles Schwab|2027 third party platform intern",
+   "group_title": "2027 Third Party Platform Intern",
+   "hide": null,
+   "id": "ic:career-schwab:130247",
+   "last_seen": "2026-12-08",
+   "level": "Undergraduate",
+   "location": "US-TX-Westlake | US-TX-Austin",
+   "misses": 2,
+   "pay": "$36/hr",
+   "posted": "2026-12-03",
+   "region": "",
+   "regions": [
+    "Southwest"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "icims",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "2027 Third Party Platform Intern (Graduate Degree Only)",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://career-schwab.icims.com/jobs/130247/2027-third-party-platform-intern-%28graduate-degree-only%29/job",
+   "v": 11,
+   "weeks": null,
    "work_mode": "On-site"
   },
   {
