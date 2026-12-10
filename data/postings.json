@@ -3428,7 +3428,7 @@
    "last_seen": "2026-12-10",
    "level": "Undergraduate",
    "location": "",
-   "misses": 0,
+   "misses": 1,
    "note": "Ten-week headquarters internship for college juniors.",
    "pay": null,
    "posted": "2026-10-16",
@@ -3931,6 +3931,48 @@
    "url": "https://higher.gs.com/roles/189403_GS_CAMPUS",
    "v": 11,
    "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Goldman Sachs",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-09",
+   "first_seen": "2026-11-18",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Goldman Sachs|2027 americas wilmington de wealth management tax and trust services summer associate wilmington united states summer associate",
+   "group_title": "2027 | Americas | Wilmington, DE | Wealth Management, Tax and Trust Services | Summer Associate Wilmington·United States ·Summer Associate",
+   "hide": "Graduate / MBA only",
+   "id": "br:efe27f31c3b3eb",
+   "last_seen": "2026-12-10",
+   "level": "Graduate/MBA",
+   "location": "",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-11-18",
+   "region": "US",
+   "regions": [
+    "Mid-Atlantic"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "browser",
+   "sponsorship": null,
+   "states": [
+    "DE"
+   ],
+   "status": "open",
+   "title": "2027 | Americas | Wilmington, DE | Wealth Management, Tax and Trust Services | Summer Associate Wilmington·United States ·Summer Associate",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://higher.gs.com/roles/189403",
+   "v": 11,
+   "weeks": 10,
    "work_mode": null
   },
   {
@@ -18138,49 +18180,6 @@
    ],
    "url": "https://higher.gs.com/roles/155671",
    "v": 9,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "closed_on": "2026-12-09",
-   "company": "Goldman Sachs",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-09",
-   "first_seen": "2026-11-18",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Goldman Sachs|2027 americas wilmington de wealth management tax and trust services summer associate wilmington united states summer associate",
-   "group_title": "2027 | Americas | Wilmington, DE | Wealth Management, Tax and Trust Services | Summer Associate Wilmington·United States ·Summer Associate",
-   "hide": "Graduate / MBA only",
-   "id": "br:efe27f31c3b3eb",
-   "last_seen": "2026-12-09",
-   "level": "Graduate/MBA",
-   "location": "",
-   "misses": 2,
-   "pay": null,
-   "posted": "2026-11-18",
-   "region": "US",
-   "regions": [
-    "Mid-Atlantic"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "browser",
-   "sponsorship": null,
-   "states": [
-    "DE"
-   ],
-   "status": "closed",
-   "title": "2027 | Americas | Wilmington, DE | Wealth Management, Tax and Trust Services | Summer Associate Wilmington·United States ·Summer Associate",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://higher.gs.com/roles/189403",
-   "v": 11,
    "weeks": 10,
    "work_mode": null
   },
