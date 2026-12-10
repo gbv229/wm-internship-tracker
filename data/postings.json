@@ -8518,50 +8518,6 @@
    "work_mode": "Hybrid"
   },
   {
-   "class_evidence": "The 2027 Financial Planning & Analysis Corporate Strategy Summer Internship Program is intended for undergraduate students with an anticipated graduation date of May/June 2028.",
-   "classes": [
-    2028
-   ],
-   "company": "Santander (Private Banking)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-06",
-   "first_seen": "2026-12-01",
-   "function": "Advisory / Client Service",
-   "gpa": "3.5+",
-   "group": "Santander (Private Banking)|2027 auto financial planning analysis summer analyst program",
-   "group_title": "2027 Auto Financial Planning & Analysis Summer Analyst Program",
-   "hide": null,
-   "id": "wd:santander:Req1629548",
-   "last_seen": "2026-12-08",
-   "level": "Undergraduate",
-   "location": "Dallas",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-01",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "2027 Auto Financial Planning & Analysis Summer Analyst Program - Dallas",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Dallas/XMLNAME-2027-Auto-Financial-Planning---Analysis-Summer-Analyst-Program---Dallas_Req1629548",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "Stephens",
@@ -29570,6 +29526,51 @@
    "url": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/2027-uk-wealth-management-summer-analyst-programme/",
    "v": 11,
    "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "The 2027 Financial Planning & Analysis Corporate Strategy Summer Internship Program is intended for undergraduate students with an anticipated graduation date of May/June 2028.",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-10",
+   "company": "Santander (Private Banking)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-06",
+   "first_seen": "2026-12-01",
+   "function": "Advisory / Client Service",
+   "gpa": "3.5+",
+   "group": "Santander (Private Banking)|2027 auto financial planning analysis summer analyst program",
+   "group_title": "2027 Auto Financial Planning & Analysis Summer Analyst Program",
+   "hide": null,
+   "id": "wd:santander:Req1629548",
+   "last_seen": "2026-12-08",
+   "level": "Undergraduate",
+   "location": "Dallas",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "2027 Auto Financial Planning & Analysis Summer Analyst Program - Dallas",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Dallas/XMLNAME-2027-Auto-Financial-Planning---Analysis-Summer-Analyst-Program---Dallas_Req1629548",
+   "v": 11,
+   "weeks": null,
    "work_mode": null
   },
   {
