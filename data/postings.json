@@ -7600,50 +7600,6 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": null,
-   "classes": [],
-   "company": "PNC (PNC Private Bank)",
-   "company_type": "Regional Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-09",
-   "first_seen": "2026-11-30",
-   "function": "Real Estate (general)",
-   "gpa": "3.2+",
-   "group": "PNC (PNC Private Bank)|corporate institutional banking undergraduate intern real estate banking",
-   "group_title": "Corporate & Institutional Banking Undergraduate Intern – Real Estate Banking",
-   "hide": "Graduate / MBA only",
-   "id": "ph:pnc:R243236",
-   "last_seen": "2026-12-11",
-   "level": "Undergraduate",
-   "location": "Washington, District of Columbia, United States of America",
-   "misses": 1,
-   "pay": "$25–$42/hr",
-   "posted": "2026-12-09",
-   "region": "US",
-   "regions": [
-    "Mid-Atlantic",
-    "West"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "phenom",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "DC",
-    "WA"
-   ],
-   "status": "open",
-   "title": "Corporate & Institutional Banking Undergraduate Intern – Real Estate Banking",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://careers.pnc.com/global/en/job/R243236",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": "Each year, we invite rising seniors to join our RBC Capital Markets team for a 10-week Summer Analyst Program, including one week in New York and nine weeks in RECP's head office in Dallas.",
    "classes": [
     2029
@@ -27606,6 +27562,51 @@
    "verified_source": "Report #4",
    "weeks": 10,
    "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-11",
+   "company": "PNC (PNC Private Bank)",
+   "company_type": "Regional Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-09",
+   "first_seen": "2026-11-30",
+   "function": "Real Estate (general)",
+   "gpa": "3.2+",
+   "group": "PNC (PNC Private Bank)|corporate institutional banking undergraduate intern real estate banking",
+   "group_title": "Corporate & Institutional Banking Undergraduate Intern – Real Estate Banking",
+   "hide": "Graduate / MBA only",
+   "id": "ph:pnc:R243236",
+   "last_seen": "2026-12-11",
+   "level": "Undergraduate",
+   "location": "Washington, District of Columbia, United States of America",
+   "misses": 2,
+   "pay": "$25–$42/hr",
+   "posted": "2026-12-09",
+   "region": "US",
+   "regions": [
+    "Mid-Atlantic",
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "phenom",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "DC",
+    "WA"
+   ],
+   "status": "closed",
+   "title": "Corporate & Institutional Banking Undergraduate Intern – Real Estate Banking",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://careers.pnc.com/global/en/job/R243236",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
   },
   {
    "class_evidence": null,
