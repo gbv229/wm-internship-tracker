@@ -7442,6 +7442,48 @@
    "work_mode": null
   },
   {
+   "class_evidence": "One intern will be offered a permanent Junior Data Analyst role, starting shortly after the internship.",
+   "classes": [
+    2028
+   ],
+   "company": "Newmark",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "function": "Valuation / Research",
+   "gpa": null,
+   "group": "Newmark|real estate data analyst internship programme 2027",
+   "group_title": "Real Estate Data Analyst - Internship Programme 2027",
+   "hide": "Outside the US",
+   "id": "or:hdow:250889",
+   "last_seen": "2026-12-11",
+   "level": "Undergraduate",
+   "location": "London, Greater London, United Kingdom",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Real Estate Data Analyst - Internship Programme 2027",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250889",
+   "v": 11,
+   "weeks": 26,
+   "work_mode": null
+  },
+  {
    "class_evidence": null,
    "classes": [],
    "company": "Orion",
