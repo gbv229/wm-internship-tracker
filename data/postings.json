@@ -4037,7 +4037,7 @@
    "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Amsterdam, Noord-Holland, Netherlands",
-   "misses": 1,
+   "misses": 0,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -5197,16 +5197,13 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Actively pursuing a bachelor's or master's degree, with 2–3 years completed, majoring in Engineering, Construction Management, Real Estate, Architecture, Facilities Management, or a related field.",
-   "classes": [
-    2028,
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
+   "detail_at": null,
    "first_seen": "2026-11-03",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -5214,12 +5211,12 @@
    "group_title": "AMGEN PDS Summer 2027 Internship - Thousand Oaks",
    "hide": null,
    "id": "wd:jll:REQ543221",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Thousand Oaks, CA",
    "misses": 0,
-   "pay": "$23–$27/hr",
-   "posted": "2026-11-08",
+   "pay": null,
+   "posted": "2026-11-12",
    "region": "US",
    "regions": [
     "West"
@@ -5227,7 +5224,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "CA"
    ],
@@ -5242,15 +5239,13 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Currently a college/university junior, graduating in Summer 2028.",
-   "classes": [
-    2028
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-09",
+   "detail_at": null,
    "first_seen": "2026-10-08",
    "function": "Capital Markets / Investment Sales",
    "gpa": null,
@@ -5258,12 +5253,12 @@
    "group_title": "Capital Markets Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ530570",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Los Angeles, CA",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-09",
+   "posted": "2026-11-12",
    "region": "US",
    "regions": [
     "West"
@@ -5271,7 +5266,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "CA"
    ],
@@ -5286,15 +5281,13 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Currently a college/university junior, graduating in Summer 2028.",
-   "classes": [
-    2028
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-09",
+   "detail_at": null,
    "first_seen": "2026-10-08",
    "function": "Capital Markets / Investment Sales",
    "gpa": null,
@@ -5302,7 +5295,7 @@
    "group_title": "Capital Markets Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ532419",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Tampa, FL",
    "misses": 0,
@@ -5315,7 +5308,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "FL"
    ],
@@ -5330,16 +5323,13 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "• Actively pursuing a bachelor's degree, with 2-3 years completed, in any field related to Architecture, Construction Management, Business, Engineering, or Accounting",
-   "classes": [
-    2028,
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": null,
    "first_seen": "2026-10-19",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -5347,26 +5337,19 @@
    "group_title": "Center of Excellence Summer 2027 Internship",
    "hide": "Not a wealth / real estate role",
    "id": "wd:jll:REQ541722",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
-   "location": "Plymouth, MN; Latham, NY; Cambridge, MA",
+   "location": "3 Locations",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-08",
-   "region": "US",
-   "regions": [
-    "Northeast",
-    "Midwest"
-   ],
+   "posted": "2026-11-12",
+   "region": "",
+   "regions": [],
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "MA",
-    "MN",
-    "NY"
-   ],
+   "sponsorship": null,
+   "states": [],
    "status": "open",
    "title": "Center of Excellence Summer 2027 Internship",
    "tracks": [
@@ -5378,15 +5361,13 @@
    "work_mode": "Remote"
   },
   {
-   "class_evidence": "This junior performance analyst intern will be a part of a team that has an integral role in data analysis and reporting, working alongside facility management professionals, operations teams, HR professionals and other associates.",
-   "classes": [
-    2028
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
+   "detail_at": null,
    "first_seen": "2026-12-05",
    "function": "Valuation / Research",
    "gpa": null,
@@ -5394,12 +5375,12 @@
    "group_title": "Data Analytics Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ549413",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Atlanta, GA",
    "misses": 0,
    "pay": null,
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "region": "US",
    "regions": [
     "Southeast"
@@ -5407,7 +5388,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "GA"
    ],
@@ -5418,7 +5399,7 @@
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
    "v": 11,
-   "weeks": 10,
+   "weeks": null,
    "work_mode": "On-site"
   },
   {
@@ -5428,7 +5409,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": null,
    "first_seen": "2026-10-26",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -5436,12 +5417,12 @@
    "group_title": "Environmental Health and Safety Specialist Summer 2027 Internship – Andover",
    "hide": null,
    "id": "wd:jll:REQ541929",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Andover, MA",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-14",
+   "posted": "2026-11-13",
    "region": "US",
    "regions": [
     "Northeast"
@@ -5449,7 +5430,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "MA"
    ],
@@ -5483,7 +5464,7 @@
    "last_seen": "2026-12-09",
    "level": "Undergraduate",
    "location": "Miami, FL",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-19",
    "region": "US",
@@ -5514,7 +5495,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
+   "detail_at": null,
    "first_seen": "2026-11-02",
    "function": "Leasing / Brokerage",
    "gpa": null,
@@ -5522,12 +5503,12 @@
    "group_title": "Leasing Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ540051",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Irvine, CA",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-08",
+   "posted": "2026-11-12",
    "region": "US",
    "regions": [
     "West"
@@ -5535,7 +5516,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "CA"
    ],
@@ -5545,6 +5526,48 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Irvine-CA/Leasing-Summer-2027-Internship---Irvine--CA_REQ540051",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "function": "Leasing / Brokerage",
+   "gpa": null,
+   "group": "JLL|leasing summer 2027 internship",
+   "group_title": "Leasing Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ539617",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "New York, NY",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "NY"
+   ],
+   "status": "open",
+   "title": "Leasing Summer 2027 Internship - New York, NY",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Leasing-Summer-2027-Internship---New-York--NY_REQ539617",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -5567,7 +5590,7 @@
    "last_seen": "2026-12-09",
    "level": "Undergraduate",
    "location": "Parsippany, NJ",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-08",
    "region": "US",
@@ -5609,7 +5632,7 @@
    "last_seen": "2026-12-09",
    "level": "Undergraduate",
    "location": "Phoenix, AZ",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-08",
    "region": "US",
@@ -5640,7 +5663,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-09",
+   "detail_at": "2026-12-12",
    "first_seen": "2026-11-30",
    "function": "Leasing / Brokerage",
    "gpa": null,
@@ -5648,7 +5671,7 @@
    "group_title": "Leasing Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ539926",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Pittsburgh, PA",
    "misses": 0,
@@ -5682,7 +5705,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-09",
+   "detail_at": null,
    "first_seen": "2026-11-11",
    "function": "Leasing / Brokerage",
    "gpa": null,
@@ -5690,12 +5713,12 @@
    "group_title": "Leasing Summer 2027 Internship - Sacramento",
    "hide": null,
    "id": "wd:jll:REQ546470",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Sacramento, CA",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-11",
+   "posted": "2026-11-12",
    "region": "US",
    "regions": [
     "West"
@@ -5703,7 +5726,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "CA"
    ],
@@ -5735,7 +5758,7 @@
    "last_seen": "2026-12-09",
    "level": "Undergraduate",
    "location": "Salt Lake City, UT",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-08",
    "region": "US",
@@ -5766,7 +5789,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": null,
    "first_seen": "2026-10-09",
    "function": "Leasing / Brokerage",
    "gpa": null,
@@ -5774,12 +5797,12 @@
    "group_title": "Leasing Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ540050",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "San Diego, CA",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-08",
+   "posted": "2026-11-12",
    "region": "US",
    "regions": [
     "West"
@@ -5787,7 +5810,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "CA"
    ],
@@ -5808,7 +5831,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
+   "detail_at": "2026-12-12",
    "first_seen": "2026-10-20",
    "function": "Asset / Property Management",
    "gpa": null,
@@ -5816,12 +5839,12 @@
    "group_title": "Operations Summer 2027 Internship – Cambridge",
    "hide": "Not a wealth / real estate role",
    "id": "wd:jll:REQ541934",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Cambridge, MA",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-08",
+   "posted": "2026-11-12",
    "region": "US",
    "regions": [
     "Northeast"
@@ -5850,7 +5873,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
+   "detail_at": "2026-12-12",
    "first_seen": "2026-11-20",
    "function": "Asset / Property Management",
    "gpa": null,
@@ -5858,12 +5881,12 @@
    "group_title": "Operations Summer 2027 Internship – Lansing",
    "hide": "Not a wealth / real estate role",
    "id": "wd:jll:REQ541731",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Lansing, MI",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-21",
+   "posted": "2026-11-20",
    "region": "US",
    "regions": [
     "Midwest"
@@ -5895,7 +5918,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-12",
    "first_seen": "2026-12-07",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -5903,12 +5926,12 @@
    "group_title": "PDS Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ549786",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Boston, MA",
    "misses": 0,
    "pay": null,
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "region": "US",
    "regions": [
     "Northeast"
@@ -5931,16 +5954,13 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Pursuing a bachelor's degree, with 2-3 years completed, in Architecture, Construction Management, Business, or Engineering",
-   "classes": [
-    2028,
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-09",
+   "detail_at": null,
    "first_seen": "2026-12-09",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -5948,7 +5968,7 @@
    "group_title": "PDS Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ549743",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Hartford, CT",
    "misses": 0,
@@ -5961,7 +5981,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "CT"
    ],
@@ -5976,16 +5996,13 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Pursuing a bachelor's degree, with 2-3 years completed, in Architecture, Construction Management, Business, or Engineering",
-   "classes": [
-    2028,
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-09",
+   "detail_at": null,
    "first_seen": "2026-12-09",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -5993,7 +6010,7 @@
    "group_title": "PDS Summer 2027 Internship - Lincoln",
    "hide": null,
    "id": "wd:jll:REQ549760",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "New York, NY",
    "misses": 0,
@@ -6006,7 +6023,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "NY"
    ],
@@ -6021,16 +6038,13 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Pursuing a bachelor's degree, with 2-3 years completed, in Architecture, Construction Management, Business, or Engineering",
-   "classes": [
-    2028,
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-09",
+   "detail_at": null,
    "first_seen": "2026-12-09",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -6038,7 +6052,7 @@
    "group_title": "PDS Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ549749",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "JERSEY CITY, NJ",
    "misses": 0,
@@ -6051,7 +6065,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "NJ"
    ],
@@ -6066,16 +6080,13 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Pursuing a bachelor's degree, with 2-3 years completed, in Architecture, Construction Management, Business, or Engineering",
-   "classes": [
-    2028,
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-09",
+   "detail_at": null,
    "first_seen": "2026-12-09",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -6083,7 +6094,7 @@
    "group_title": "PDS Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ549768",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "New York, NY",
    "misses": 0,
@@ -6096,7 +6107,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "NY"
    ],
@@ -6120,7 +6131,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
+   "detail_at": "2026-12-12",
    "first_seen": "2026-12-08",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -6128,7 +6139,7 @@
    "group_title": "PDS Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ549781-1",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Washington, DC",
    "misses": 0,
@@ -6165,7 +6176,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-12",
    "first_seen": "2026-11-19",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -6173,12 +6184,12 @@
    "group_title": "Performance Management Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ546148",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Chicago, IL",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-19",
+   "posted": "2026-11-18",
    "region": "US",
    "regions": [
     "Midwest"
@@ -6207,7 +6218,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
+   "detail_at": null,
    "first_seen": "2026-11-25",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -6215,12 +6226,12 @@
    "group_title": "Program Management Office - Vehicle Washing Program Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ546152-1",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Charlotte, NC",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-24",
+   "posted": "2026-11-23",
    "region": "US",
    "regions": [
     "Southeast"
@@ -6228,7 +6239,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "NC"
    ],
@@ -6239,20 +6250,17 @@
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Charlotte-NC/Program-Management-Office---Vehicle-Washing-Program-Summer-2027-Internship---Remote_REQ546152-1",
    "v": 11,
-   "weeks": 10,
+   "weeks": null,
    "work_mode": "Remote"
   },
   {
-   "class_evidence": "- Pursuing a bachelor's degree, with 2-3 years completed, in Architecture, Construction Management, Business, or Engineering",
-   "classes": [
-    2028,
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-09",
+   "detail_at": null,
    "first_seen": "2026-12-09",
    "function": "Development / Construction",
    "gpa": null,
@@ -6260,7 +6268,7 @@
    "group_title": "Project & Development Services Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ549789",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Jacksonville, FL",
    "misses": 0,
@@ -6273,7 +6281,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "FL"
    ],
@@ -6288,16 +6296,13 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Actively pursuing a bachelor’s degree, with 2-3 years completed majoring in Business or Engineering.",
-   "classes": [
-    2028,
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": null,
    "first_seen": "2026-11-10",
    "function": "Development / Construction",
    "gpa": null,
@@ -6305,12 +6310,12 @@
    "group_title": "Project & Development Services Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ544847",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Nashville, TN",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-11",
+   "posted": "2026-11-12",
    "region": "US",
    "regions": [
     "Southeast"
@@ -6318,7 +6323,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "TN"
    ],
@@ -6333,15 +6338,13 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Currently at a minimum, a rising junior pursuing or recently completed a bachelor’s degree, ideally in architecture, engineering, construction management, business or accounting",
-   "classes": [
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": null,
    "first_seen": "2026-11-19",
    "function": "Development / Construction",
    "gpa": null,
@@ -6349,12 +6352,12 @@
    "group_title": "Project and Development Services Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ544576",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "San Francisco, CA",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-17",
+   "posted": "2026-11-16",
    "region": "US",
    "regions": [
     "West"
@@ -6362,7 +6365,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "CA"
    ],
@@ -6373,20 +6376,17 @@
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Project-and-Development-Services-Summer-2027-Internship---San-Francisco--CA_REQ544576",
    "v": 11,
-   "weeks": 10,
+   "weeks": null,
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Actively pursuing a bachelor’s degree, with 2-3 years completed majoring in business or related field.",
-   "classes": [
-    2028,
-    2029
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": null,
    "first_seen": "2026-10-20",
    "function": "Asset / Property Management",
    "gpa": null,
@@ -6394,12 +6394,12 @@
    "group_title": "Property Management Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ540388",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Orlando, FL",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-08",
+   "posted": "2026-11-12",
    "region": "US",
    "regions": [
     "Southeast"
@@ -6407,7 +6407,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "FL"
    ],
@@ -6426,9 +6426,9 @@
    "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
-   "deadline": "2026-12-24",
-   "deadline_evidence": "Application Closing Date: 24th December 2026",
-   "detail_at": "2026-12-09",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": null,
    "first_seen": "2026-12-01",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -6436,7 +6436,7 @@
    "group_title": "Quantity Surveying Intern",
    "hide": "Outside the US",
    "id": "wd:jll:REQ535029",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "London, GBR",
    "misses": 0,
@@ -6458,7 +6458,7 @@
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/London-GBR/Quantity-Surveying-Intern---London--July-2027-Start-_REQ535029",
    "v": 11,
-   "weeks": 6,
+   "weeks": null,
    "work_mode": "On-site"
   },
   {
@@ -6466,9 +6466,9 @@
    "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
-   "deadline": "2026-12-24",
-   "deadline_evidence": "Application Closing Date: 24th December 2026",
-   "detail_at": "2026-12-08",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": null,
    "first_seen": "2026-12-01",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -6476,12 +6476,12 @@
    "group_title": "Quantity Surveying Intern",
    "hide": "Outside the US",
    "id": "wd:jll:REQ535031",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Greater Manchester, GBR",
    "misses": 0,
    "pay": null,
-   "posted": "2026-12-02",
+   "posted": "2026-12-01",
    "region": "",
    "regions": [
     "International"
@@ -6498,7 +6498,49 @@
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Greater-Manchester-GBR/Quantity-Surveying-Intern---Manchester--July-2027-Start-_REQ535031",
    "v": 11,
-   "weeks": 6,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": null,
+   "first_seen": "2026-12-12",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "JLL|reliability facility summer 2027 internship",
+   "group_title": "Reliability Facility Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ553351",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "Chesterfield, MO",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MO"
+   ],
+   "status": "open",
+   "title": "Reliability Facility Summer 2027 Internship - St. Louis, MO",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chesterfield-MO/Reliability-Facility-Summer-2027-Internship---St-Louis--MO_REQ553351",
+   "v": 11,
+   "weeks": null,
    "work_mode": "On-site"
   },
   {
@@ -6510,7 +6552,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
+   "detail_at": "2026-12-12",
    "first_seen": "2026-10-27",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -6518,12 +6560,12 @@
    "group_title": "Transaction Management Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ541940",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Washington, DC",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-08",
+   "posted": "2026-11-12",
    "region": "US",
    "regions": [
     "Mid-Atlantic"
@@ -6552,7 +6594,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-08",
+   "detail_at": null,
    "first_seen": "2026-12-05",
    "function": "Valuation / Research",
    "gpa": null,
@@ -6560,12 +6602,12 @@
    "group_title": "Valuations Advisory Summer 2027 Internship",
    "hide": null,
    "id": "wd:jll:REQ530565",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "level": "Undergraduate",
    "location": "Houston, TX",
    "misses": 0,
    "pay": null,
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "region": "US",
    "regions": [
     "Southwest"
@@ -6573,7 +6615,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": "No sponsorship",
+   "sponsorship": null,
    "states": [
     "TX"
    ],
