@@ -8985,6 +8985,48 @@
    "work_mode": "On-site"
   },
   {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Thrivent",
+   "company_type": "Insurance & Planning",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Thrivent|financial services field internship jensen beach",
+   "group_title": "Financial Services Field Internship Jensen Beach",
+   "hide": null,
+   "id": "wd:thrivent:REQ-48486",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "FL - Jensen Beach",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "",
+   "regions": [
+    "Southeast"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "FL"
+   ],
+   "status": "open",
+   "title": "Financial Services Field Internship Jensen Beach",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/FL---Jensen-Beach/Financial-Services-Field-Internship-Jensen-Beach_REQ-48486",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
    "class_evidence": "- Scheduled graduation of December 2027 or May/June 2028",
    "classes": [
     2028
