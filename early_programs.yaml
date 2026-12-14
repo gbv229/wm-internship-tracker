@@ -142,7 +142,7 @@ programs:
     field: wealth
     eligibility: Usually third or penultimate year of study (Class of 2029).
     when: Summer 2028
-    opens: 2027-01-04
+    opens: 2027-01-01
     opens_est: true
     opens_note: "Expected around Jan 1, 2027 (Asset & Wealth Management). Last cycle's IB track opened Jan 1, 2026 and was gone by Jan 14, so apply in the first days."
     status: upcoming
