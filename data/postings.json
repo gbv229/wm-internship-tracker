@@ -3488,6 +3488,49 @@
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
+   "detail_at": "2026-12-14",
+   "first_seen": "2026-11-03",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Edward Jones|headquarters internship",
+   "group_title": "Headquarters Internship",
+   "hide": null,
+   "id": "br:bef515d00ef1a7",
+   "last_seen": "2026-12-14",
+   "level": "Undergraduate",
+   "location": "",
+   "misses": 0,
+   "note": "Ten-week headquarters internship for college juniors.",
+   "pay": null,
+   "posted": "2026-11-03",
+   "region": "",
+   "regions": [],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "browser",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Headquarters Internship",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://careers.edwardjones.com/career-areas/students-and-recent-grads/",
+   "v": 11,
+   "verified": "2026-10-28",
+   "verified_source": "Posting text, checked by hand 2026-10-28",
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
+   "classes": [
+    2028
+   ],
+   "company": "Edward Jones",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
    "detail_at": "2026-12-12",
    "first_seen": "2026-10-16",
    "function": "Wealth Management",
@@ -3499,7 +3542,7 @@
    "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "",
-   "misses": 0,
+   "misses": 1,
    "note": "Ten-week headquarters internship for college juniors.",
    "pay": null,
    "posted": "2026-10-16",
@@ -3539,7 +3582,7 @@
    "group_title": "Intern, Investor Center",
    "hide": null,
    "id": "wd:fmr:2135876",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Boston, MA",
    "misses": 0,
@@ -3586,7 +3629,7 @@
    "group_title": "Intern, Investor Center",
    "hide": null,
    "id": "wd:fmr:2135935",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "West Hartford, CT; 48 West Putnam Ave, Greenwich CT; 1261 Post Rd, Fairfield CT; 869 WASHINGTON BLVD, STAMFORD, CT; 265 Church St, New Haven CT",
    "misses": 0,
@@ -3635,7 +3678,7 @@
    "group_title": "Intern, Investor Center - Winter Park",
    "hide": null,
    "id": "wd:fmr:2135952-1",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "900 North Orlando Ave, Winter Park FL",
    "misses": 0,
@@ -6486,15 +6529,13 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028.",
-   "classes": [
-    2028
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "LPL Financial",
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-11",
+   "detail_at": null,
    "first_seen": "2026-10-08",
    "function": "Sales / Marketing",
    "gpa": null,
@@ -6502,26 +6543,19 @@
    "group_title": "Intern 2027 - Business Development",
    "hide": null,
    "id": "wd:lplfinancial:R-052926",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
-   "location": "Fort Mill/Charlotte; Tempe",
+   "location": "2 Locations",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-12",
-   "region": "US",
-   "regions": [
-    "Southeast",
-    "Southwest"
-   ],
-   "season": "Summer 2027",
+   "posted": "2026-11-14",
+   "region": "",
+   "regions": [],
+   "season": null,
    "season_inferred": false,
    "source": "workday",
    "sponsorship": null,
-   "states": [
-    "AZ",
-    "NC",
-    "SC"
-   ],
+   "states": [],
    "status": "open",
    "title": "Intern 2027 - Business Development",
    "tracks": [
@@ -6529,19 +6563,17 @@
    ],
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926",
    "v": 11,
-   "weeks": 10,
-   "work_mode": "Hybrid"
+   "weeks": null,
+   "work_mode": null
   },
   {
-   "class_evidence": "· Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028",
-   "classes": [
-    2028
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "LPL Financial",
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-11",
+   "detail_at": null,
    "first_seen": "2026-10-21",
    "function": "Wealth Management",
    "gpa": null,
@@ -6549,7 +6581,7 @@
    "group_title": "Intern 2027 - Government Relations",
    "hide": "Not a wealth / real estate role",
    "id": "wd:lplfinancial:R-054560",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Washington, DC",
    "misses": 0,
@@ -6559,7 +6591,7 @@
    "regions": [
     "Mid-Atlantic"
    ],
-   "season": "Summer 2027",
+   "season": null,
    "season_inferred": false,
    "source": "workday",
    "sponsorship": null,
@@ -6573,19 +6605,17 @@
    ],
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Washington-DC/Intern-2027---Government-Relations_R-054560",
    "v": 11,
-   "weeks": 10,
-   "work_mode": "Hybrid"
+   "weeks": null,
+   "work_mode": null
   },
   {
-   "class_evidence": "- Currently enrolled in an undergraduate degree program with an expected graduation date of December 2027 or May 2028.",
-   "classes": [
-    2028
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "LPL Financial",
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-11",
+   "detail_at": null,
    "first_seen": "2026-10-08",
    "function": "Wealth Management",
    "gpa": null,
@@ -6593,17 +6623,17 @@
    "group_title": "Intern 2027 - Transition Support Partner",
    "hide": null,
    "id": "wd:lplfinancial:R-053345",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Fort Mill/Charlotte",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-11",
+   "posted": "2026-11-14",
    "region": "US",
    "regions": [
     "Southeast"
    ],
-   "season": "Summer 2027",
+   "season": null,
    "season_inferred": false,
    "source": "workday",
    "sponsorship": null,
@@ -6618,8 +6648,8 @@
    ],
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345",
    "v": 11,
-   "weeks": 10,
-   "work_mode": "Hybrid"
+   "weeks": null,
+   "work_mode": null
   },
   {
    "class_evidence": "- Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028",
@@ -7548,6 +7578,50 @@
    "url": "https://pru.wd5.myworkdayjobs.com/pgim_careers/job/Letterkenny-Ireland/Real-Estate-Summer-Intern---PGIM-Ireland_R-125472",
    "v": 11,
    "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Working toward bachelor’s degree, preferred business relevant majors (e.g., Finance, IT, Economics, Business, International Studies), junior status, Minimum GPA 3.2.",
+   "classes": [
+    2028
+   ],
+   "company": "PNC (PNC Private Bank)",
+   "company_type": "Regional Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "function": "Wealth Management",
+   "gpa": "3.2+",
+   "group": "PNC (PNC Private Bank)|pnc wealth management summer internship",
+   "group_title": "PNC Wealth Management Summer Internship",
+   "hide": null,
+   "id": "ph:pnc:R244388",
+   "last_seen": "2026-12-14",
+   "level": "Undergraduate",
+   "location": "Pittsburgh, Pennsylvania, United States of America; Pittsburgh, Pennsylvania, United States of America",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-14",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "phenom",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "PA"
+   ],
+   "status": "open",
+   "title": "PNC Wealth Management Summer Internship",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://careers.pnc.com/global/en/job/R244388",
+   "v": 11,
+   "weeks": 10,
    "work_mode": "On-site"
   },
   {
@@ -17159,50 +17233,6 @@
    "classes": [
     2028
    ],
-   "closed_on": "2026-12-06",
-   "company": "Edward Jones",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-06",
-   "first_seen": "2026-11-03",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Edward Jones|headquarters internship",
-   "group_title": "Headquarters Internship",
-   "hide": null,
-   "id": "br:bef515d00ef1a7",
-   "last_seen": "2026-12-06",
-   "level": "Undergraduate",
-   "location": "",
-   "misses": 2,
-   "note": "Ten-week headquarters internship for college juniors.",
-   "pay": null,
-   "posted": "2026-11-03",
-   "region": "",
-   "regions": [],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "browser",
-   "sponsorship": null,
-   "states": [],
-   "status": "closed",
-   "title": "Headquarters Internship",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://careers.edwardjones.com/career-areas/students-and-recent-grads/",
-   "v": 11,
-   "verified": "2026-10-28",
-   "verified_source": "Posting text, checked by hand 2026-10-28",
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
-   "classes": [
-    2028
-   ],
    "closed_on": "2026-11-10",
    "company": "Fidelity Investments",
    "company_type": "Brokerage & Platform",
@@ -17877,7 +17907,7 @@
    "classes": [
     2028
    ],
-   "closed_on": "2026-12-13",
+   "closed_on": "2026-12-14",
    "company": "Fidelity Investments",
    "company_type": "Brokerage & Platform",
    "deadline": null,
@@ -17890,7 +17920,7 @@
    "group_title": "Intern, Investor Center - Northern New England",
    "hide": null,
    "id": "wd:fmr:2118153",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "152 Endicott Street, Danvers MA",
    "misses": 0,
