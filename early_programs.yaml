@@ -8,7 +8,7 @@
 # status: open | upcoming | closed | watch (no date published) | invite (no public application)
 # source: where the date came from (official page preferred).
 #
-# Last researched: 2026-11-19
+# Last researched: 2026-12-14
 
 programs:
 
@@ -64,9 +64,9 @@ programs:
     field: banking
     eligibility: Class of 2029 (junior summer).
     when: Summer 2028
-    opens: 2026-12-01
+    opens: 2026-12-15
     opens_est: true
-    opens_note: Expected Dec 2026 – Mar 2027, projected from last cycle.
+    opens_note: "Houston (Nov 4 – 8) and Los Angeles (Dec 1 – 6, 2026) already opened and closed within days; more offices expected Dec 2026 – Mar 2027. Apply the day an office posts."
     status: upcoming
     link: https://www.jpmorganchase.com/careers/explore-opportunities/programs
     source: https://www.extern.com/post/investment-banking-internships-2028-guide
@@ -78,9 +78,9 @@ programs:
     field: wealth
     eligibility: Class of 2029 (junior summer).
     when: Summer 2028
-    opens: 2026-12-01
+    opens: 2027-01-15
     opens_est: true
-    opens_note: "JPMorgan posted its first 2028 role (IB, Houston) Nov 4 – 8, 2026; its main 2028 programs are expected from December."
+    opens_note: "Not posted as of Dec 12, 2026. Asset & Wealth Management is a firmwide application, expected Jan – Feb 2027."
     deadline: 2027-09-30
     deadline_est: true
     deadline_note: The 2027 Markets posting closed Sep 30, 2026.
@@ -144,7 +144,7 @@ programs:
     when: Summer 2028
     opens: 2027-01-04
     opens_est: true
-    opens_note: Estimates range from December 2026 to August 2027 - the 2027 Americas program opened Aug 15, 2026. Rolling review.
+    opens_note: "Expected around Jan 1, 2027 (Asset & Wealth Management). Last cycle's IB track opened Jan 1, 2026 and was gone by Jan 14, so apply in the first days."
     status: upcoming
     link: https://www.goldmansachs.com/careers/students/programs-and-internships/americas/2027-summer-analyst-program
     source: https://www.extern.com/post/goldman-sachs-internship-guide
@@ -194,9 +194,9 @@ programs:
     field: wealth
     eligibility: Class of 2029. Last cycle - 3.5 GPA minimum, US work authorization.
     when: Summer 2028
-    opens: 2027-01-04
+    opens: 2027-01-01
     opens_est: true
-    opens_note: Expected early 2027.
+    opens_note: "Expected January 2027; last cycle opened Jan 1. Rolling review, so apply early."
     deadline: 2027-03-12
     deadline_est: true
     deadline_note: The 2027 Wealth Management program closed Mar 13, 2026.
@@ -255,10 +255,11 @@ programs:
     field: banking
     eligibility: Class of 2029.
     when: Summer 2028
-    opens: 2026-12-01
-    opens_est: true
-    opens_note: Expected Dec 2026.
-    status: upcoming
+    opens: 2026-12-02
+    opens_note: "Investment Banking opened Dec 2, 2026 (nine US roles). Other divisions, including Citi Wealth, may post separately."
+    deadline: 2027-02-01
+    deadline_note: The Investment Banking postings list Feb 1, 2027.
+    status: open
     link: https://jobs.citi.com/students-and-graduates
     source: https://www.extern.com/post/investment-banking-internships-2028-guide
 
@@ -966,7 +967,7 @@ programs:
     when: Summer 2028
     opens: 2027-09-07
     opens_est: true
-    opens_note: "Baird's Summer 2027 PWM internships were posted from Sep 2026 (one per branch)."
+    opens_note: "Baird's Summer 2028 Investment Banking internships opened Dec 1, 2026; the wealth (PWM) internships posted per branch in Sep last cycle, but check now."
     status: upcoming
     link: https://www.rwbaird.com/careers/
     source: https://gbv229.github.io/wm-internship-tracker/
@@ -1181,4 +1182,84 @@ programs:
     status: open
     link: https://pwpartners.com/careers/intern-graduate-recruitment/
     source: https://www.extern.com/post/perella-weinberg-internship-guide
+
+  # ============================================================ added 2026-12-14
+  - id: ares-2028
+    firm: Ares Management
+    program: 2028 Summer Intern (private equity / credit; Ares also runs real estate)
+    type: summer_2028
+    field: multi
+    eligibility: Class of 2029.
+    when: Summer 2028
+    opens: 2026-11-30
+    deadline: 2026-12-16
+    deadline_note: "11:59 PM ET."
+    status: open
+    link: https://www.aresmgmt.com/careers
+    source: https://www.extern.com/post/finance-internships-summer-2028-guide
+
+  - id: bain-2028
+    firm: Bain Capital
+    program: "2028 Summer Analyst: Real Estate, Credit, Special Situations, Path into Private Equity"
+    type: summer_2028
+    field: multi
+    eligibility: Class of 2029.
+    when: Summer 2028
+    opens: 2026-11-20
+    status: open
+    notes: "Four roles, including a Real Estate track. No deadline stated, so apply soon."
+    link: https://www.baincapital.com/careers
+    source: https://www.extern.com/post/finance-internships-summer-2028-guide
+
+  - id: barclays-2028
+    firm: Barclays
+    program: 2028 US Summer Analyst (nine tracks)
+    type: summer_2028
+    field: banking
+    eligibility: Class of 2029.
+    when: Summer 2028
+    opens: 2026-11-23
+    status: open
+    link: https://search.jobs.barclays/early-careers
+    source: https://www.extern.com/post/finance-internships-summer-2028-guide
+
+  - id: db-2028
+    firm: Deutsche Bank
+    program: 2028 US Investment Bank and Fixed Income & Currencies Internships
+    type: summer_2028
+    field: banking
+    eligibility: Class of 2029.
+    when: Summer 2028
+    opens: 2026-12-01
+    deadline: 2026-12-21
+    deadline_note: "Coverage and Capital Markets close Dec 21; FIC closes Dec 28, 2026."
+    status: open
+    link: https://careers.db.com/students-graduates/
+    source: https://www.extern.com/post/finance-internships-summer-2028-guide
+
+  - id: wf-2028-ib
+    firm: Wells Fargo
+    program: 2028 Investment Banking Summer Internship
+    type: summer_2028
+    field: banking
+    eligibility: Class of 2029.
+    when: Summer 2028
+    opens: 2026-12-01
+    deadline: 2027-01-24
+    status: open
+    link: https://www.wellsfargojobs.com/en/early-careers/
+    source: https://www.extern.com/post/finance-internships-summer-2028-guide
+
+  - id: kkr-2028
+    firm: KKR
+    program: 2028 Summer Analyst (incl. Real Estate)
+    type: summer_2028
+    field: multi
+    eligibility: Class of 2029.
+    when: Summer 2028
+    opens: 2027-01-02
+    opens_note: KKR has announced its 2028 applications open Jan 2, 2027.
+    status: upcoming
+    link: https://www.kkr.com/careers/students
+    source: https://www.extern.com/post/finance-internships-summer-2028-guide
 
