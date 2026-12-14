@@ -6,7 +6,8 @@
    "host": "ms.wd5.myworkdayjobs.com",
    "tenant": "ms",
    "site": "External",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "ghr/us-emplsv",
@@ -14,7 +15,8 @@
    "host": "ghr.wd1.myworkdayjobs.com",
    "tenant": "ghr",
    "site": "us-emplsv",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "wf/WellsFargoJobs",
@@ -22,7 +24,8 @@
    "host": "wd1.myworkdaysite.com",
    "tenant": "wf",
    "site": "WellsFargoJobs",
-   "path_prefix": "/recruiting/wf"
+   "path_prefix": "/recruiting/wf",
+   "priority": true
   },
   {
    "key": "db/DBWebsite",
@@ -30,7 +33,8 @@
    "host": "db.wd3.myworkdayjobs.com",
    "tenant": "db",
    "site": "DBWebsite",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "td/TD_Bank_Careers",
@@ -38,7 +42,8 @@
    "host": "td.wd3.myworkdayjobs.com",
    "tenant": "td",
    "site": "TD_Bank_Careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "cibc/campus",
@@ -46,7 +51,8 @@
    "host": "cibc.wd3.myworkdayjobs.com",
    "tenant": "cibc",
    "site": "campus",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "cibc/search",
@@ -54,7 +60,8 @@
    "host": "cibc.wd3.myworkdayjobs.com",
    "tenant": "cibc",
    "site": "search",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "santander/SantanderCareers",
@@ -62,7 +69,8 @@
    "host": "santander.wd3.myworkdayjobs.com",
    "tenant": "santander",
    "site": "SantanderCareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "juliusbaer/External",
@@ -70,7 +78,8 @@
    "host": "juliusbaer.wd3.myworkdayjobs.com",
    "tenant": "juliusbaer",
    "site": "External",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "pipersandler/Piper_Sandler_Careers",
@@ -78,7 +87,8 @@
    "host": "pipersandler.wd501.myworkdayjobs.com",
    "tenant": "pipersandler",
    "site": "Piper_Sandler_Careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "ntrs/northerntrust",
@@ -86,7 +96,8 @@
    "host": "ntrs.wd1.myworkdayjobs.com",
    "tenant": "ntrs",
    "site": "northerntrust",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "bbh/BBH",
@@ -94,7 +105,8 @@
    "host": "bbh.wd5.myworkdayjobs.com",
    "tenant": "bbh",
    "site": "BBH",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "mtb/wtexternal",
@@ -102,7 +114,8 @@
    "host": "mtb.wd5.myworkdayjobs.com",
    "tenant": "mtb",
    "site": "wtexternal",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "franklintempleton/Primary-External-1",
@@ -110,7 +123,8 @@
    "host": "franklintempleton.wd5.myworkdayjobs.com",
    "tenant": "franklintempleton",
    "site": "Primary-External-1",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "usbank/US_Bank_Careers",
@@ -118,7 +132,8 @@
    "host": "usbank.wd1.myworkdayjobs.com",
    "tenant": "usbank",
    "site": "US_Bank_Careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "mtb/Campus",
@@ -126,7 +141,8 @@
    "host": "mtb.wd5.myworkdayjobs.com",
    "tenant": "mtb",
    "site": "Campus",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "mtb/MTB",
@@ -134,7 +150,8 @@
    "host": "mtb.wd5.myworkdayjobs.com",
    "tenant": "mtb",
    "site": "MTB",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "fifththird/53careers",
@@ -142,7 +159,8 @@
    "host": "fifththird.wd5.myworkdayjobs.com",
    "tenant": "fifththird",
    "site": "53careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "keybank/External_Career_Site",
@@ -150,7 +168,8 @@
    "host": "keybank.wd5.myworkdayjobs.com",
    "tenant": "keybank",
    "site": "External_Career_Site",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "huntington/HNBcareers",
@@ -158,7 +177,8 @@
    "host": "huntington.wd12.myworkdayjobs.com",
    "tenant": "huntington",
    "site": "HNBcareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "associatedbank/external_careers",
@@ -166,7 +186,8 @@
    "host": "associatedbank.wd1.myworkdayjobs.com",
    "tenant": "associatedbank",
    "site": "external_careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "frostbank/External",
@@ -174,7 +195,8 @@
    "host": "frostbank.wd5.myworkdayjobs.com",
    "tenant": "frostbank",
    "site": "External",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "fmr/targeted",
@@ -182,7 +204,8 @@
    "host": "fmr.wd1.myworkdayjobs.com",
    "tenant": "fmr",
    "site": "targeted",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": true
   },
   {
    "key": "fmr/fidelitycareers",
@@ -190,7 +213,8 @@
    "host": "fmr.wd1.myworkdayjobs.com",
    "tenant": "fmr",
    "site": "fidelitycareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": true
   },
   {
    "key": "raymondjames/RaymondJamesEarlyCareers",
@@ -198,7 +222,8 @@
    "host": "raymondjames.wd1.myworkdayjobs.com",
    "tenant": "raymondjames",
    "site": "RaymondJamesEarlyCareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "raymondjames/RaymondJamesCareers",
@@ -206,7 +231,8 @@
    "host": "raymondjames.wd1.myworkdayjobs.com",
    "tenant": "raymondjames",
    "site": "RaymondJamesCareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "ameriprise/Ameriprise",
@@ -214,7 +240,8 @@
    "host": "ameriprise.wd5.myworkdayjobs.com",
    "tenant": "ameriprise",
    "site": "Ameriprise",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "lplfinancial/university",
@@ -222,7 +249,8 @@
    "host": "lplfinancial.wd1.myworkdayjobs.com",
    "tenant": "lplfinancial",
    "site": "university",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "lplfinancial/External",
@@ -230,7 +258,8 @@
    "host": "lplfinancial.wd1.myworkdayjobs.com",
    "tenant": "lplfinancial",
    "site": "External",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "baird/careers",
@@ -238,7 +267,8 @@
    "host": "baird.wd1.myworkdayjobs.com",
    "tenant": "baird",
    "site": "careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": true
   },
   {
    "key": "cir/CIR_External_Career_Site",
@@ -246,7 +276,8 @@
    "host": "cir.wd108.myworkdayjobs.com",
    "tenant": "cir",
    "site": "CIR_External_Career_Site",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "advisorgroup/advisor_career_site",
@@ -254,7 +285,8 @@
    "host": "advisorgroup.wd1.myworkdayjobs.com",
    "tenant": "advisorgroup",
    "site": "advisor_career_site",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "seic/SEI_Global_Services",
@@ -262,7 +294,8 @@
    "host": "seic.wd1.myworkdayjobs.com",
    "tenant": "seic",
    "site": "SEI_Global_Services",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "ceritypartners/ceritypartnerscareers",
@@ -270,7 +303,8 @@
    "host": "ceritypartners.wd12.myworkdayjobs.com",
    "tenant": "ceritypartners",
    "site": "ceritypartnerscareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "northwesternmutual/corporate-careers",
@@ -278,7 +312,8 @@
    "host": "northwesternmutual.wd5.myworkdayjobs.com",
    "tenant": "northwesternmutual",
    "site": "corporate-careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "guardianlife/guardian-life-careers",
@@ -286,7 +321,8 @@
    "host": "guardianlife.wd5.myworkdayjobs.com",
    "tenant": "guardianlife",
    "site": "guardian-life-careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "pru/Careers",
@@ -294,7 +330,8 @@
    "host": "pru.wd5.myworkdayjobs.com",
    "tenant": "pru",
    "site": "Careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "thrivent/external",
@@ -302,7 +339,8 @@
    "host": "thrivent.wd5.myworkdayjobs.com",
    "tenant": "thrivent",
    "site": "external",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "hq/Securian_External",
@@ -310,7 +348,8 @@
    "host": "hq.wd12.myworkdayjobs.com",
    "tenant": "hq",
    "site": "Securian_External",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "nationwide/Nationwide_Career",
@@ -318,7 +357,8 @@
    "host": "nationwide.wd1.myworkdayjobs.com",
    "tenant": "nationwide",
    "site": "Nationwide_Career",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "usaa/USAAJOBSWD",
@@ -326,7 +366,8 @@
    "host": "usaa.wd1.myworkdayjobs.com",
    "tenant": "usaa",
    "site": "USAAJOBSWD",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "vanguard/vanguard_external",
@@ -334,7 +375,8 @@
    "host": "vanguard.wd5.myworkdayjobs.com",
    "tenant": "vanguard",
    "site": "vanguard_external",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "abglobal/abcampuscareers",
@@ -342,7 +384,8 @@
    "host": "abglobal.wd1.myworkdayjobs.com",
    "tenant": "abglobal",
    "site": "abcampuscareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "abglobal/alliancebernsteincareers",
@@ -350,7 +393,8 @@
    "host": "abglobal.wd1.myworkdayjobs.com",
    "tenant": "abglobal",
    "site": "alliancebernsteincareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "troweprice/TRowePrice",
@@ -358,7 +402,8 @@
    "host": "troweprice.wd5.myworkdayjobs.com",
    "tenant": "troweprice",
    "site": "TRowePrice",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "capgroup/capitalgroupcareers",
@@ -366,7 +411,8 @@
    "host": "capgroup.wd1.myworkdayjobs.com",
    "tenant": "capgroup",
    "site": "capitalgroupcareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "invesco/IVZearlycareers",
@@ -374,7 +420,8 @@
    "host": "invesco.wd1.myworkdayjobs.com",
    "tenant": "invesco",
    "site": "IVZearlycareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "invesco/IVZ",
@@ -382,7 +429,8 @@
    "host": "invesco.wd1.myworkdayjobs.com",
    "tenant": "invesco",
    "site": "IVZ",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "nb/NBCareers",
@@ -390,7 +438,8 @@
    "host": "nb.wd1.myworkdayjobs.com",
    "tenant": "nb",
    "site": "NBCareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "dimensional/dfa_careers",
@@ -398,7 +447,8 @@
    "host": "dimensional.wd5.myworkdayjobs.com",
    "tenant": "dimensional",
    "site": "dfa_careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "wellington/Campus",
@@ -406,7 +456,8 @@
    "host": "wellington.wd5.myworkdayjobs.com",
    "tenant": "wellington",
    "site": "Campus",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "tiaa/Search",
@@ -414,7 +465,8 @@
    "host": "tiaa.wd1.myworkdayjobs.com",
    "tenant": "tiaa",
    "site": "Search",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "pimco/pimco-careers",
@@ -422,7 +474,8 @@
    "host": "pimco.wd1.myworkdayjobs.com",
    "tenant": "pimco",
    "site": "pimco-careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "blackstone/Blackstone_Campus_Careers",
@@ -430,7 +483,8 @@
    "host": "blackstone.wd1.myworkdayjobs.com",
    "tenant": "blackstone",
    "site": "Blackstone_Campus_Careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "orionadvisor/Orion_Careers",
@@ -438,7 +492,8 @@
    "host": "orionadvisor.wd1.myworkdayjobs.com",
    "tenant": "orionadvisor",
    "site": "Orion_Careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "jll/jllcareers",
@@ -446,7 +501,8 @@
    "host": "jll.wd1.myworkdayjobs.com",
    "tenant": "jll",
    "site": "jllcareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": true
   },
   {
    "key": "cw/external",
@@ -454,7 +510,8 @@
    "host": "cw.wd1.myworkdayjobs.com",
    "tenant": "cw",
    "site": "external",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": true
   },
   {
    "key": "colliers/Colliers-External-Career-Site",
@@ -462,7 +519,8 @@
    "host": "colliers.wd3.myworkdayjobs.com",
    "tenant": "colliers",
    "site": "Colliers-External-Career-Site",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "costar/Costar_Campus",
@@ -470,7 +528,8 @@
    "host": "costar.wd1.myworkdayjobs.com",
    "tenant": "costar",
    "site": "Costar_Campus",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "costar/CoStarCareers",
@@ -478,7 +537,8 @@
    "host": "costar.wd1.myworkdayjobs.com",
    "tenant": "costar",
    "site": "CoStarCareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "walkerdunlop/WD",
@@ -486,7 +546,8 @@
    "host": "walkerdunlop.wd1.myworkdayjobs.com",
    "tenant": "walkerdunlop",
    "site": "WD",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "fanniemae/FannieMaeCareers",
@@ -494,7 +555,8 @@
    "host": "fanniemae.wd1.myworkdayjobs.com",
    "tenant": "fanniemae",
    "site": "FannieMaeCareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "brookfield/brookfield",
@@ -502,7 +564,8 @@
    "host": "brookfield.wd5.myworkdayjobs.com",
    "tenant": "brookfield",
    "site": "brookfield",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "pru/pgim_careers",
@@ -510,7 +573,8 @@
    "host": "pru.wd5.myworkdayjobs.com",
    "tenant": "pru",
    "site": "pgim_careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "aresmgmt/External",
@@ -518,7 +582,8 @@
    "host": "aresmgmt.wd1.myworkdayjobs.com",
    "tenant": "aresmgmt",
    "site": "External",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "athene/Apollo_Careers",
@@ -526,7 +591,8 @@
    "host": "athene.wd5.myworkdayjobs.com",
    "tenant": "athene",
    "site": "Apollo_Careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "linklogistics/Link",
@@ -534,7 +600,8 @@
    "host": "linklogistics.wd5.myworkdayjobs.com",
    "tenant": "linklogistics",
    "site": "Link",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "gables/Gables_Careers",
@@ -542,7 +609,8 @@
    "host": "gables.wd5.myworkdayjobs.com",
    "tenant": "gables",
    "site": "Gables_Careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "ryancompanies/ryancompanies",
@@ -550,7 +618,8 @@
    "host": "ryancompanies.wd5.myworkdayjobs.com",
    "tenant": "ryancompanies",
    "site": "ryancompanies",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "invitationhomes/INVH",
@@ -558,7 +627,8 @@
    "host": "invitationhomes.wd503.myworkdayjobs.com",
    "tenant": "invitationhomes",
    "site": "INVH",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "lennar/Lennar_Jobs",
@@ -566,7 +636,8 @@
    "host": "lennar.wd1.myworkdayjobs.com",
    "tenant": "lennar",
    "site": "Lennar_Jobs",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "pultegroup/PGI",
@@ -574,7 +645,8 @@
    "host": "pultegroup.wd1.myworkdayjobs.com",
    "tenant": "pultegroup",
    "site": "PGI",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "simon/Simon",
@@ -582,7 +654,8 @@
    "host": "simon.wd1.myworkdayjobs.com",
    "tenant": "simon",
    "site": "Simon",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "realtyincome/realty_income_careers",
@@ -590,7 +663,8 @@
    "host": "realtyincome.wd108.myworkdayjobs.com",
    "tenant": "realtyincome",
    "site": "realty_income_careers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "extraspace/ESS_External",
@@ -598,7 +672,8 @@
    "host": "extraspace.wd5.myworkdayjobs.com",
    "tenant": "extraspace",
    "site": "ESS_External",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "essex/essexcareers",
@@ -606,7 +681,8 @@
    "host": "essex.wd5.myworkdayjobs.com",
    "tenant": "essex",
    "site": "essexcareers",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "americancentury/AmericanCenturyInvestments",
@@ -614,7 +690,8 @@
    "host": "americancentury.wd5.myworkdayjobs.com",
    "tenant": "americancentury",
    "site": "AmericanCenturyInvestments",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "godirect/voya_jobs",
@@ -622,7 +699,8 @@
    "host": "godirect.wd5.myworkdayjobs.com",
    "tenant": "godirect",
    "site": "voya_jobs",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "corebridgefinancial/CorebridgeFinancial",
@@ -630,7 +708,8 @@
    "host": "corebridgefinancial.wd1.myworkdayjobs.com",
    "tenant": "corebridgefinancial",
    "site": "CorebridgeFinancial",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "manulife/MFCJH_Jobs",
@@ -638,7 +717,8 @@
    "host": "manulife.wd3.myworkdayjobs.com",
    "tenant": "manulife",
    "site": "MFCJH_Jobs",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "countryfinancial/COUNTRYCorporateInternships",
@@ -646,7 +726,8 @@
    "host": "countryfinancial.wd5.myworkdayjobs.com",
    "tenant": "countryfinancial",
    "site": "COUNTRYCorporateInternships",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   },
   {
    "key": "fei/External",
@@ -654,7 +735,8 @@
    "host": "fei.wd5.myworkdayjobs.com",
    "tenant": "fei",
    "site": "External",
-   "path_prefix": ""
+   "path_prefix": "",
+   "priority": false
   }
  ]
 }
