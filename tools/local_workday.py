@@ -20,7 +20,7 @@ import re
 import subprocess
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 REPO = "gbv229/wm-internship-tracker"
@@ -30,9 +30,9 @@ ASSET = "workday_feed.json.gz"
 UA = f"WM-Internship-Tracker/1.0 (student project; +https://github.com/{REPO})"
 HOME = Path(os.environ.get("WM_TRACKER_HOME", Path.home() / "Library/Application Support/wm-tracker"))
 STATE = HOME / "state.json"
-TERMS = ["intern", "summer", "insight", "co-op"]
-MAX_PAGES = 5                     # 100 results per term; search is relevance-ranked
-GAP = 1.5                         # seconds between Workday requests (plus jitter)
+TERMS = ["intern", "summer", "co-op"]
+MAX_PAGES = 3                     # 60 results per term; search is relevance-ranked
+GAP = 4.0                         # seconds between Workday requests (plus jitter)
 # titles worth keeping; the GitHub side applies the real filters
 KEEP = re.compile(r"(?i)intern|summer|co-?op|insight|sophomore|fellow|extern|analyst program|"
                   r"associate program|development program|rotational|student|campus|early career|apprentic")
@@ -121,7 +121,7 @@ def wd(url, payload=None):
         if code == 200:
             return json.loads(out or b"{}")
         if code in (429, 503) and attempt == 0:
-            time.sleep(30)
+            time.sleep(60)
             continue
         if code in (429, 503):
             raise Refused(f"HTTP {code}")
@@ -209,11 +209,21 @@ def main():
     results, cache = state.get("boards", {}), state.get("details", {})
     keys = {b["key"] for b in boards}
     results = {k: v for k, v in results.items() if k in keys}
-    # longest since last *attempt* first, so a board that keeps failing moves to the back
-    # instead of taking a slot at the front of every run
-    order = sorted(boards, key=lambda b: results.get(b["key"], {}).get("attempted_at")
-                   or results.get(b["key"], {}).get("checked_at", ""))
-    n = int(os.environ.get("WM_BOARDS_PER_RUN", math.ceil(len(boards) / 3)))
+    # Workday rate-limits a connection that asks too often: after refusals, sit out a while
+    # (2h, then 4h, up to 8h) instead of asking again every 30 minutes
+    now = datetime.now(timezone.utc)
+    cool = state.get("cooldown_until")
+    if cool and now < datetime.fromisoformat(cool):
+        log(f"cooling down after Workday refusals until {cool[11:16]} UTC; skipping this run")
+        return 0
+    # priority boards (the firms that matter most in January) first, then longest since the last
+    # *attempt*, so a board that keeps failing moves to the back instead of blocking the rest
+    def last_try(b):
+        r = results.get(b["key"], {})
+        return r.get("attempted_at") or r.get("checked_at", "")
+    hour_ago = (now - timedelta(minutes=55)).isoformat(timespec="minutes")
+    order = sorted(boards, key=lambda b: (not (b.get("priority") and last_try(b) < hour_ago), last_try(b)))
+    n = int(os.environ.get("WM_BOARDS_PER_RUN", 12))
     refused_in_a_row, done = 0, 0
     for b in order[:n]:
         try:
@@ -225,15 +235,23 @@ def main():
             log("refused:", b["key"], e)
             mark_attempt(results, b, f"refused: {e}")
             refused_in_a_row += 1
-            if refused_in_a_row >= 3:
-                log("Workday is refusing this connection too; stopping until the next run")
+            if refused_in_a_row >= 2:
+                trips = state.get("trips", 0) + 1
+                wait_h = min(8, 2 ** trips)
+                state["trips"] = trips
+                state["cooldown_until"] = (datetime.now(timezone.utc) + timedelta(hours=wait_h)).isoformat(timespec="minutes")
+                log(f"Workday is refusing this connection; pausing {wait_h}h before trying again")
                 break
         except Exception as e:  # noqa: BLE001
             log("error:", b["key"], type(e).__name__, str(e)[:160])
             mark_attempt(results, b, f"{type(e).__name__}: {str(e)[:160]}")
+    if done and refused_in_a_row == 0:
+        state.pop("cooldown_until", None)
+        state["trips"] = 0
     live = {j["id"] for r in results.values() for j in r.get("jobs", [])}
     cache = {k: v for k, v in cache.items() if k in live}
-    STATE.write_text(json.dumps({"boards": results, "details": cache}))
+    STATE.write_text(json.dumps({**{k: v for k, v in state.items() if k in ("trips", "cooldown_until")},
+                                 "boards": results, "details": cache}))
     feed = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "boards": results}
     upload(gzip.compress(json.dumps(feed).encode()), tok)
     log(f"checked {done}/{n} boards; feed has {len(results)} boards, {len(live)} postings; uploaded")

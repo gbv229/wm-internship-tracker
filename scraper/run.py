@@ -205,7 +205,8 @@ def write_workday_boards(companies: list[dict]):
             kind, cfg = next(iter(src.items()))
             if kind == "workday":
                 boards.append({"key": sources.wd_key(cfg), "company": co["name"], "host": cfg["host"], "tenant": cfg["tenant"],
-                               "site": str(cfg["site"]), "path_prefix": cfg.get("path_prefix", "")})
+                               "site": str(cfg["site"]), "path_prefix": cfg.get("path_prefix", ""),
+                               "priority": bool(co.get("priority"))})
     (DATA / "workday_boards.json").write_text(json.dumps({"boards": boards}, indent=1) + "\n")
 
 

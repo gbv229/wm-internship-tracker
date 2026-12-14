@@ -76,6 +76,7 @@ companies:
     verified: true
 
   - name: Wells Fargo
+    priority: true            # checked first (Workday rotation)
     type: Global Bank
     focus: mixed
     tracks: [wealth, real_estate]
@@ -99,6 +100,7 @@ companies:
     verified: true
 
   - name: UBS
+    priority: true            # checked first (Workday rotation)
     type: Global Bank
     focus: mixed
     hq: Zurich / New York
@@ -568,6 +570,7 @@ companies:
     verified: true
 
   - name: Baird
+    priority: true            # checked first (Workday rotation)
     type: Brokerage & Platform
     focus: wealth
     hq: Milwaukee, WI
@@ -1162,6 +1165,7 @@ companies:
       - page: {url: "https://careers.cbre.com/en_US/careers/SearchJobs/intern?jobRecordsPerPage=100"}
 
   - name: JLL
+    priority: true            # checked first (Workday rotation)
     type: CRE Services & Brokerage
     focus: real_estate
     tracks: [real_estate]
@@ -1173,6 +1177,7 @@ companies:
     verified: true
 
   - name: Cushman & Wakefield
+    priority: true            # checked first (Workday rotation)
     type: CRE Services & Brokerage
     focus: real_estate
     tracks: [real_estate]
