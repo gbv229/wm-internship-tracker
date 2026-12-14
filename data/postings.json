@@ -2013,7 +2013,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-14",
    "first_seen": "2026-11-25",
    "function": "Leasing / Brokerage",
    "gpa": null,
@@ -2021,7 +2021,7 @@
    "group_title": "Brokerage Research Intern",
    "hide": null,
    "id": "wd:colliers:JR18908",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "St. Louis Park, Minnesota, United States of America",
    "misses": 0,
@@ -2066,7 +2066,7 @@
    "last_seen": "2026-12-09",
    "level": "Undergraduate",
    "location": "Toronto, Ontario, Canada",
-   "misses": 0,
+   "misses": 1,
    "pay": "$30/hr",
    "posted": "2026-12-04",
    "region": "Canada",
@@ -2095,7 +2095,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-14",
    "first_seen": "2026-11-11",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -2103,12 +2103,12 @@
    "group_title": "Summer Intern",
    "hide": null,
    "id": "wd:colliers:JR18872",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Boston, Massachusetts, United States of America",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-11",
+   "posted": "2026-11-14",
    "region": "US",
    "regions": [
     "Northeast"
@@ -2137,7 +2137,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-14",
    "first_seen": "2026-11-11",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -2145,12 +2145,12 @@
    "group_title": "Summer Intern",
    "hide": null,
    "id": "wd:colliers:JR18870",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Rosemont, Illinois, United States of America",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-11",
+   "posted": "2026-11-14",
    "region": "US",
    "regions": [
     "Midwest"
@@ -2179,7 +2179,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-14",
    "first_seen": "2026-11-11",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -2187,12 +2187,12 @@
    "group_title": "Summer Intern",
    "hide": null,
    "id": "wd:colliers:JR18869",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Orlando, Florida, United States of America",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-11",
+   "posted": "2026-11-14",
    "region": "US",
    "regions": [
     "Southeast"
@@ -2221,7 +2221,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-14",
    "first_seen": "2026-11-11",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -2229,12 +2229,12 @@
    "group_title": "Summer Intern",
    "hide": null,
    "id": "wd:colliers:JR18868",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Miami, Florida, United States of America",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-11",
+   "posted": "2026-11-14",
    "region": "US",
    "regions": [
     "Southeast"
@@ -2263,7 +2263,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-14",
    "first_seen": "2026-11-11",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -2271,12 +2271,12 @@
    "group_title": "Summer Intern",
    "hide": null,
    "id": "wd:colliers:JR18867",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Nashville, Tennessee, United States of America",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-11",
+   "posted": "2026-11-14",
    "region": "US",
    "regions": [
     "Southeast"
@@ -2305,7 +2305,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-14",
    "first_seen": "2026-11-11",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -2313,12 +2313,12 @@
    "group_title": "Summer Intern",
    "hide": null,
    "id": "wd:colliers:JR18866",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Charlotte, North Carolina, United States of America",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-11",
+   "posted": "2026-11-14",
    "region": "US",
    "regions": [
     "Southeast"
@@ -2347,7 +2347,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-07",
+   "detail_at": "2026-12-14",
    "first_seen": "2026-11-04",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -2355,12 +2355,12 @@
    "group_title": "Summer Intern 2027",
    "hide": null,
    "id": "wd:colliers:JR18746-1",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Atlanta, Georgia, United States of America",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-07",
+   "posted": "2026-11-14",
    "region": "US",
    "regions": [
     "Southeast"
@@ -4502,7 +4502,7 @@
    "group_title": "Capstone Partners - Summer Internship 2028",
    "hide": null,
    "id": "wd:huntington:R0078049",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Boston, MA; New York, NY; Atlanta, GA; Chicago, IL; Denver, CO; Philadelphia, PA",
    "misses": 0,
@@ -5282,48 +5282,6 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Irvine-CA/Leasing-Summer-2027-Internship---Irvine--CA_REQ540051",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-12-12",
-   "function": "Leasing / Brokerage",
-   "gpa": null,
-   "group": "JLL|leasing summer 2027 internship",
-   "group_title": "Leasing Summer 2027 Internship",
-   "hide": null,
-   "id": "wd:jll:REQ539617",
-   "last_seen": "2026-12-12",
-   "level": "Undergraduate",
-   "location": "New York, NY",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-11",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "NY"
-   ],
-   "status": "open",
-   "title": "Leasing Summer 2027 Internship - New York, NY",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Leasing-Summer-2027-Internship---New-York--NY_REQ539617",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -6284,50 +6242,6 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Actively pursuing a bachelor's degree, with 3 years completed majoring in business or a related field.",
-   "classes": [
-    2028
-   ],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-10-27",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "JLL|transaction management summer 2027 internship",
-   "group_title": "Transaction Management Summer 2027 Internship",
-   "hide": null,
-   "id": "wd:jll:REQ541940",
-   "last_seen": "2026-12-12",
-   "level": "Undergraduate",
-   "location": "Washington, DC",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-12",
-   "region": "US",
-   "regions": [
-    "Mid-Atlantic"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "DC"
-   ],
-   "status": "open",
-   "title": "Transaction Management Summer 2027 Internship - Washington, DC",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Washington-DC/Transaction-Management-Summer-2027-Internship---Washington--DC_REQ541940",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "JLL",
@@ -6410,13 +6324,15 @@
    "work_mode": null
   },
   {
-   "class_evidence": null,
-   "classes": [],
+   "class_evidence": "- Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028.",
+   "classes": [
+    2028
+   ],
    "company": "LPL Financial",
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-14",
    "first_seen": "2026-10-08",
    "function": "Sales / Marketing",
    "gpa": null,
@@ -6426,17 +6342,24 @@
    "id": "wd:lplfinancial:R-052926",
    "last_seen": "2026-12-14",
    "level": "Undergraduate",
-   "location": "2 Locations",
+   "location": "Fort Mill/Charlotte; Tempe",
    "misses": 0,
    "pay": null,
    "posted": "2026-11-14",
-   "region": "",
-   "regions": [],
-   "season": null,
+   "region": "US",
+   "regions": [
+    "Southeast",
+    "Southwest"
+   ],
+   "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
    "sponsorship": null,
-   "states": [],
+   "states": [
+    "AZ",
+    "NC",
+    "SC"
+   ],
    "status": "open",
    "title": "Intern 2027 - Business Development",
    "tracks": [
@@ -6444,17 +6367,19 @@
    ],
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Intern-2027---Business-Development_R-052926",
    "v": 11,
-   "weeks": null,
-   "work_mode": null
+   "weeks": 10,
+   "work_mode": "Hybrid"
   },
   {
-   "class_evidence": null,
-   "classes": [],
+   "class_evidence": "· Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028",
+   "classes": [
+    2028
+   ],
    "company": "LPL Financial",
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-14",
    "first_seen": "2026-10-21",
    "function": "Wealth Management",
    "gpa": null,
@@ -6472,7 +6397,7 @@
    "regions": [
     "Mid-Atlantic"
    ],
-   "season": null,
+   "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
    "sponsorship": null,
@@ -6486,17 +6411,19 @@
    ],
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Washington-DC/Intern-2027---Government-Relations_R-054560",
    "v": 11,
-   "weeks": null,
-   "work_mode": null
+   "weeks": 10,
+   "work_mode": "Hybrid"
   },
   {
-   "class_evidence": null,
-   "classes": [],
+   "class_evidence": "- Currently enrolled in an undergraduate degree program with an expected graduation date of December 2027 or May 2028.",
+   "classes": [
+    2028
+   ],
    "company": "LPL Financial",
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-14",
    "first_seen": "2026-10-08",
    "function": "Wealth Management",
    "gpa": null,
@@ -6514,7 +6441,7 @@
    "regions": [
     "Southeast"
    ],
-   "season": null,
+   "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
    "sponsorship": null,
@@ -6529,8 +6456,8 @@
    ],
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345",
    "v": 11,
-   "weeks": null,
-   "work_mode": null
+   "weeks": 10,
+   "work_mode": "Hybrid"
   },
   {
    "class_evidence": "- Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028",
@@ -7436,7 +7363,7 @@
    "group_title": "Real Estate Summer Intern",
    "hide": "Outside the US",
    "id": "wd:pru:R-125472",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Letterkenny, Ireland",
    "misses": 0,
@@ -8046,46 +7973,6 @@
    "gpa": null,
    "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
    "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193426",
-   "last_seen": "2026-12-14",
-   "level": "Undergraduate",
-   "location": "MONTRÉAL, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-12-11",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-11-24",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
    "hide": null,
    "id": "ph:rbc:R-0000193435",
    "last_seen": "2026-12-14",
@@ -8112,6 +7999,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193435",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-11-24",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193426",
+   "last_seen": "2026-12-14",
+   "level": "Undergraduate",
+   "location": "MONTRÉAL, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -9344,7 +9271,7 @@
    "group_title": "GCM Intern",
    "hide": "Outside the US",
    "id": "wd:mtb:R91264",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Dublin, Ireland",
    "misses": 0,
@@ -9384,7 +9311,7 @@
    "group_title": "GCM Intern",
    "hide": "Outside the US",
    "id": "wd:mtb:R91263",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Dublin, Ireland",
    "misses": 0,
@@ -26692,6 +26619,49 @@
   {
    "class_evidence": null,
    "classes": [],
+   "closed_on": "2026-12-14",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-12-12",
+   "function": "Leasing / Brokerage",
+   "gpa": null,
+   "group": "JLL|leasing summer 2027 internship",
+   "group_title": "Leasing Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ539617",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "New York, NY",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "NY"
+   ],
+   "status": "closed",
+   "title": "Leasing Summer 2027 Internship - New York, NY",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Leasing-Summer-2027-Internship---New-York--NY_REQ539617",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "closed_on": "2026-12-09",
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
@@ -27824,6 +27794,51 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Sustainability-Operations-Summer-2027-Internship---New-York--NY_REQ540054",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Actively pursuing a bachelor's degree, with 3 years completed majoring in business or a related field.",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-14",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-10-27",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "JLL|transaction management summer 2027 internship",
+   "group_title": "Transaction Management Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ541940",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "Washington, DC",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-12",
+   "region": "US",
+   "regions": [
+    "Mid-Atlantic"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "DC"
+   ],
+   "status": "closed",
+   "title": "Transaction Management Summer 2027 Internship - Washington, DC",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Washington-DC/Transaction-Management-Summer-2027-Internship---Washington--DC_REQ541940",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
