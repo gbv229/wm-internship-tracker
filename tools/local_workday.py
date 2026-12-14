@@ -189,6 +189,14 @@ def upload(feed: bytes, tok: str):
         raise RuntimeError(f"rename failed (HTTP {code}): {out[:200]!r}")
 
 
+def mark_attempt(results: dict, b: dict, err: str):
+    """Keep the board's last good result (and its checked_at, so GitHub can tell it's stale) but
+    note the failed attempt so the rotation moves on."""
+    r = results.setdefault(b["key"], {"company": b["company"], "ok": False, "jobs": []})
+    r["attempted_at"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    r["last_error"] = err
+
+
 def main():
     HOME.mkdir(parents=True, exist_ok=True)
     tok = token()
@@ -201,23 +209,28 @@ def main():
     results, cache = state.get("boards", {}), state.get("details", {})
     keys = {b["key"] for b in boards}
     results = {k: v for k, v in results.items() if k in keys}
-    order = sorted(boards, key=lambda b: results.get(b["key"], {}).get("checked_at", ""))
+    # longest since last *attempt* first, so a board that keeps failing moves to the back
+    # instead of taking a slot at the front of every run
+    order = sorted(boards, key=lambda b: results.get(b["key"], {}).get("attempted_at")
+                   or results.get(b["key"], {}).get("checked_at", ""))
     n = int(os.environ.get("WM_BOARDS_PER_RUN", math.ceil(len(boards) / 3)))
     refused_in_a_row, done = 0, 0
     for b in order[:n]:
         try:
             jobs = check_board(b, cache)
-            results[b["key"]] = {"company": b["company"], "ok": True, "jobs": jobs,
-                                 "checked_at": datetime.now(timezone.utc).isoformat(timespec="minutes")}
+            now = datetime.now(timezone.utc).isoformat(timespec="minutes")
+            results[b["key"]] = {"company": b["company"], "ok": True, "jobs": jobs, "checked_at": now, "attempted_at": now}
             refused_in_a_row, done = 0, done + 1
         except Refused as e:
             log("refused:", b["key"], e)
+            mark_attempt(results, b, f"refused: {e}")
             refused_in_a_row += 1
             if refused_in_a_row >= 3:
                 log("Workday is refusing this connection too; stopping until the next run")
                 break
         except Exception as e:  # noqa: BLE001
             log("error:", b["key"], type(e).__name__, str(e)[:160])
+            mark_attempt(results, b, f"{type(e).__name__}: {str(e)[:160]}")
     live = {j["id"] for r in results.values() for j in r.get("jobs", [])}
     cache = {k: v for k, v in cache.items() if k in live}
     STATE.write_text(json.dumps({"boards": results, "details": cache}))
