@@ -3978,7 +3978,7 @@
    "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "Frankfurt, Hessen, Germany",
-   "misses": 1,
+   "misses": 0,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -9096,7 +9096,7 @@
    "last_seen": "2026-12-14",
    "level": "Undergraduate",
    "location": "US-CA-San Francisco",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-10-21",
    "region": "US",
@@ -9116,48 +9116,6 @@
     "wealth"
    ],
    "url": "https://careers-stifel.icims.com/jobs/10095/branch-intern/job",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Stifel",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-12-09",
-   "function": "Technology / Data",
-   "gpa": null,
-   "group": "Stifel|data analyst intern",
-   "group_title": "Data Analyst Intern",
-   "hide": "Not a wealth / real estate role",
-   "id": "ic:careers-stifel:11510",
-   "last_seen": "2026-12-14",
-   "level": "Undergraduate",
-   "location": "US-MO-Saint Louis",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-09",
-   "region": "",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "icims",
-   "sponsorship": null,
-   "states": [
-    "MO"
-   ],
-   "status": "open",
-   "title": "Data Analyst Intern - Summer 2027",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://careers-stifel.icims.com/jobs/11510/data-analyst-intern---summer-2027/job",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -34004,6 +33962,49 @@
    ],
    "url": "https://careers-stifel.icims.com/jobs/10098/branch-intern/job",
    "v": 9,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-14",
+   "company": "Stifel",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-12-09",
+   "function": "Technology / Data",
+   "gpa": null,
+   "group": "Stifel|data analyst intern",
+   "group_title": "Data Analyst Intern",
+   "hide": "Not a wealth / real estate role",
+   "id": "ic:careers-stifel:11510",
+   "last_seen": "2026-12-14",
+   "level": "Undergraduate",
+   "location": "US-MO-Saint Louis",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-09",
+   "region": "",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "icims",
+   "sponsorship": null,
+   "states": [
+    "MO"
+   ],
+   "status": "closed",
+   "title": "Data Analyst Intern - Summer 2027",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://careers-stifel.icims.com/jobs/11510/data-analyst-intern---summer-2027/job",
+   "v": 11,
    "weeks": null,
    "work_mode": "On-site"
   },
