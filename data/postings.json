@@ -1210,6 +1210,48 @@
    "work_mode": "Hybrid"
   },
   {
+   "class_evidence": "Eligibility : Students enrolled in analytics, computational finance, financial engineering, mathematics and/or a quantitative-disciplined master’s program and graduating between September 2027 and July 2028 with relevant pre-master’s work experience",
+   "classes": [],
+   "company": "BlackRock",
+   "company_type": "Asset Manager",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-14",
+   "first_seen": "2026-12-08",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "BlackRock|2027 quantitative masters internship program sales relationship management institutional wealth",
+   "group_title": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth",
+   "hide": "Graduate / MBA only",
+   "id": "rd:blackrock:100661849888",
+   "last_seen": "2026-12-15",
+   "level": "Graduate/MBA",
+   "location": "Chicago, IL",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-09",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "radancy",
+   "sponsorship": null,
+   "states": [
+    "IL"
+   ],
+   "status": "open",
+   "title": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chicago\n 12/15/2026",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://careers.blackrock.com/job/chicago/2027-quantitative-masters-internship-program-sales-and-relationship-management-institutional-wealth/45831/100661849888",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
    "class_evidence": null,
    "classes": [],
    "company": "Blackstone",
@@ -7937,46 +7979,6 @@
    "gpa": null,
    "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
    "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193426",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "MONTRÉAL, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-12-11",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-11-24",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
    "hide": null,
    "id": "ph:rbc:R-0000193435",
    "last_seen": "2026-12-15",
@@ -8003,6 +8005,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193435",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-11-24",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193426",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "MONTRÉAL, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -11643,49 +11685,6 @@
     "wealth"
    ],
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Chicago-IL/XMLNAME-2027-Quantitative-Masters-Internship-Program---Sales---Relationship-Management---Institutional-Wealth---Chicago_R266475",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "Eligibility : Students enrolled in analytics, computational finance, financial engineering, mathematics and/or a quantitative-disciplined master’s program and graduating between September 2027 and July 2028 with relevant pre-master’s work experience",
-   "classes": [],
-   "closed_on": "2026-12-15",
-   "company": "BlackRock",
-   "company_type": "Asset Manager",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-14",
-   "first_seen": "2026-12-08",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "BlackRock|2027 quantitative masters internship program sales relationship management institutional wealth",
-   "group_title": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth",
-   "hide": "Graduate / MBA only",
-   "id": "rd:blackrock:100661849888",
-   "last_seen": "2026-12-15",
-   "level": "Graduate/MBA",
-   "location": "Chicago, IL",
-   "misses": 2,
-   "pay": null,
-   "posted": "2026-12-09",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "radancy",
-   "sponsorship": null,
-   "states": [
-    "IL"
-   ],
-   "status": "closed",
-   "title": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chicago\n 12/08/2026",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://careers.blackrock.com/job/chicago/2027-quantitative-masters-internship-program-sales-and-relationship-management-institutional-wealth/45831/100661849888",
    "v": 11,
    "weeks": null,
    "work_mode": null
