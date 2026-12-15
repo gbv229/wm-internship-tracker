@@ -4954,50 +4954,6 @@
    "group": "JLL|capital markets summer 2027 internship",
    "group_title": "Capital Markets Summer 2027 Internship",
    "hide": null,
-   "id": "wd:jll:REQ530570",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Los Angeles, CA",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-14",
-   "region": "US",
-   "regions": [
-    "West"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "CA"
-   ],
-   "status": "open",
-   "title": "Capital Markets Summer 2027 Internship - Century City, LA",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Los-Angeles-CA/Capital-Markets-Summer-2027-Internship---Century-City--LA_REQ530570",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "- Currently a college/university junior, graduating in Summer 2028.",
-   "classes": [
-    2028
-   ],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-14",
-   "first_seen": "2026-10-08",
-   "function": "Capital Markets / Investment Sales",
-   "gpa": null,
-   "group": "JLL|capital markets summer 2027 internship",
-   "group_title": "Capital Markets Summer 2027 Internship",
-   "hide": null,
    "id": "wd:jll:REQ532419",
    "last_seen": "2026-12-15",
    "level": "Undergraduate",
@@ -5025,54 +4981,6 @@
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "• Actively pursuing a bachelor's degree, with 2-3 years completed, in any field related to Architecture, Construction Management, Business, Engineering, or Accounting",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-14",
-   "first_seen": "2026-10-19",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "JLL|center of excellence summer 2027 internship",
-   "group_title": "Center of Excellence Summer 2027 Internship",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:jll:REQ541722",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Plymouth, MN; Latham, NY; Cambridge, MA",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-14",
-   "region": "US",
-   "regions": [
-    "Northeast",
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "MA",
-    "MN",
-    "NY"
-   ],
-   "status": "open",
-   "title": "Center of Excellence Summer 2027 Internship",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Plymouth-MN/Center-of-Excellence-Summer-2027-Internship_REQ541722",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "Remote"
   },
   {
    "class_evidence": "This junior performance analyst intern will be a part of a team that has an integral role in data analysis and reporting, working alongside facility management professionals, operations teams, HR professionals and other associates.",
@@ -6250,46 +6158,6 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "function": "Valuation / Research",
-   "gpa": null,
-   "group": "JLL|research intern",
-   "group_title": "Research Intern",
-   "hide": "Outside the US",
-   "id": "wd:jll:REQ555464",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Singapore",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-15",
-   "region": "International",
-   "regions": [
-    "International"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Research Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Singapore/Research-Intern_REQ555464",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-14",
    "first_seen": "2026-12-05",
    "function": "Valuation / Research",
@@ -7367,7 +7235,7 @@
    "group_title": "Portfolio Strategy Intern",
    "hide": null,
    "id": "wd:orionadvisor:R2973",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "level": "Undergraduate",
    "location": "Lehi",
    "misses": 0,
@@ -10010,6 +9878,48 @@
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
+   "detail_at": null,
+   "first_seen": "2026-12-15",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Raymond James|branch summer associate ft lauderdale fl 32w",
+   "group_title": "Branch  Summer Associate -  Ft Lauderdale, FL﻿ 32W",
+   "hide": "Graduate / MBA only",
+   "id": "wd:raymondjames:R-0014165",
+   "last_seen": "2026-12-15",
+   "level": "Graduate/MBA",
+   "location": "",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-15",
+   "region": "",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "FL"
+   ],
+   "status": "open",
+   "title": "Branch  Summer Associate -  Ft Lauderdale, FL﻿ 32W",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Fort-Lauderdale-Florida---United-States/Branch--Summer-Associate----Ft-Lauderdale--FL--32W_R-0014165",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Raymond James",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
    "detail_at": "2026-12-14",
    "first_seen": "2026-12-11",
    "function": "Wealth Management",
@@ -10060,7 +9970,7 @@
    "group_title": "Branch Summer Associate - Birmingham",
    "hide": "Graduate / MBA only",
    "id": "wd:raymondjames:R-0014182",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "level": "Graduate/MBA",
    "location": "Birmingham, Alabama - United States",
    "misses": 0,
@@ -11066,7 +10976,7 @@
    "group_title": "Financial Planning Intern",
    "hide": null,
    "id": "wd:godirect:JR0033478",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "level": "Undergraduate",
    "location": "CT-Windsor, One Orange Way",
    "misses": 0,
@@ -26675,6 +26585,51 @@
    "classes": [
     2028
    ],
+   "closed_on": "2026-12-15",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-14",
+   "first_seen": "2026-10-08",
+   "function": "Capital Markets / Investment Sales",
+   "gpa": null,
+   "group": "JLL|capital markets summer 2027 internship",
+   "group_title": "Capital Markets Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ530570",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Los Angeles, CA",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-14",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "CA"
+   ],
+   "status": "closed",
+   "title": "Capital Markets Summer 2027 Internship - Century City, LA",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Los-Angeles-CA/Capital-Markets-Summer-2027-Internship---Century-City--LA_REQ530570",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Currently a college/university junior, graduating in Summer 2028.",
+   "classes": [
+    2028
+   ],
    "closed_on": "2026-10-09",
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
@@ -27256,6 +27211,55 @@
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "• Actively pursuing a bachelor's degree, with 2-3 years completed, in any field related to Architecture, Construction Management, Business, Engineering, or Accounting",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-15",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-14",
+   "first_seen": "2026-10-19",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "JLL|center of excellence summer 2027 internship",
+   "group_title": "Center of Excellence Summer 2027 Internship",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:jll:REQ541722",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Plymouth, MN; Latham, NY; Cambridge, MA",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-14",
+   "region": "US",
+   "regions": [
+    "Northeast",
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "MA",
+    "MN",
+    "NY"
+   ],
+   "status": "closed",
+   "title": "Center of Excellence Summer 2027 Internship",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Plymouth-MN/Center-of-Excellence-Summer-2027-Internship_REQ541722",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "Remote"
   },
   {
    "class_evidence": null,
@@ -29546,6 +29550,47 @@
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-15",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "function": "Valuation / Research",
+   "gpa": null,
+   "group": "JLL|research intern",
+   "group_title": "Research Intern",
+   "hide": "Outside the US",
+   "id": "wd:jll:REQ555464",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Singapore",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-15",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "Research Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Singapore/Research-Intern_REQ555464",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
   },
   {
    "class_evidence": null,
