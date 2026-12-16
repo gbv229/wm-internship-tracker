@@ -7300,50 +7300,6 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Working toward bachelor’s degree, preferred business relevant majors (e.g., Finance, IT, Economics, Business, International Studies), junior status, Minimum GPA 3.2.",
-   "classes": [
-    2028
-   ],
-   "company": "PNC (PNC Private Bank)",
-   "company_type": "Regional Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-14",
-   "first_seen": "2026-12-14",
-   "function": "Wealth Management",
-   "gpa": "3.2+",
-   "group": "PNC (PNC Private Bank)|pnc wealth management summer internship",
-   "group_title": "PNC Wealth Management Summer Internship",
-   "hide": null,
-   "id": "ph:pnc:R244388",
-   "last_seen": "2026-12-16",
-   "level": "Undergraduate",
-   "location": "Pittsburgh, Pennsylvania, United States of America; Pittsburgh, Pennsylvania, United States of America",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-14",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "phenom",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "PA"
-   ],
-   "status": "open",
-   "title": "PNC Wealth Management Summer Internship",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://careers.pnc.com/global/en/job/R244388",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "PulteGroup",
@@ -9762,46 +9718,6 @@
    "gpa": null,
    "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
    "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193426",
-   "last_seen": "2026-12-16",
-   "level": "Undergraduate",
-   "location": "MONTRÉAL, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-12-11",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-11-24",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
    "hide": null,
    "id": "ph:rbc:R-0000193435",
    "last_seen": "2026-12-16",
@@ -9828,6 +9744,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193435",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-11-24",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193426",
+   "last_seen": "2026-12-16",
+   "level": "Undergraduate",
+   "location": "MONTRÉAL, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -33674,6 +33630,51 @@
     "real_estate"
    ],
    "url": "https://careers.pnc.com/global/en/job/R243236",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Working toward bachelor’s degree, preferred business relevant majors (e.g., Finance, IT, Economics, Business, International Studies), junior status, Minimum GPA 3.2.",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-16",
+   "company": "PNC (PNC Private Bank)",
+   "company_type": "Regional Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "function": "Wealth Management",
+   "gpa": "3.2+",
+   "group": "PNC (PNC Private Bank)|pnc wealth management summer internship",
+   "group_title": "PNC Wealth Management Summer Internship",
+   "hide": null,
+   "id": "ph:pnc:R244388",
+   "last_seen": "2026-12-16",
+   "level": "Undergraduate",
+   "location": "Pittsburgh, Pennsylvania, United States of America; Pittsburgh, Pennsylvania, United States of America",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-14",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "phenom",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "PA"
+   ],
+   "status": "closed",
+   "title": "PNC Wealth Management Summer Internship",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://careers.pnc.com/global/en/job/R244388",
    "v": 11,
    "weeks": 10,
    "work_mode": "On-site"
