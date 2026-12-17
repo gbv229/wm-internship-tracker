@@ -3941,7 +3941,7 @@
    "last_seen": "2026-12-17",
    "level": "Undergraduate",
    "location": "Amsterdam, Noord-Holland, Netherlands",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -5070,6 +5070,46 @@
    "classes": [],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
+   "deadline": "2026-12-24",
+   "deadline_evidence": "Application Closing Date: 24th December 2026",
+   "detail_at": "2026-12-17",
+   "first_seen": "2026-12-01",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "JLL|building surveying intern",
+   "group_title": "Building Surveying Intern",
+   "hide": "Outside the US",
+   "id": "wd:jll:REQ535035",
+   "last_seen": "2026-12-17",
+   "level": "Undergraduate",
+   "location": "Greater Manchester, GBR",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-17",
+   "region": "",
+   "regions": [
+    "International"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Building Surveying Intern - Manchester (July 2027 Start)",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Greater-Manchester-GBR/Building-Surveying-Intern---Manchester--July-2027-Start-_REQ535035",
+   "v": 11,
+   "weeks": 6,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
    "detail_at": null,
@@ -5083,7 +5123,7 @@
    "last_seen": "2026-12-17",
    "level": "Undergraduate",
    "location": "Petaling Jaya, Malaysia",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-12-17",
    "region": "",
@@ -5200,7 +5240,7 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-17",
    "first_seen": "2026-10-26",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -5221,7 +5261,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": null,
+   "sponsorship": "No sponsorship",
    "states": [
     "MA"
    ],
@@ -5236,13 +5276,15 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": null,
-   "classes": [],
+   "class_evidence": "- Must have completed at least 3 years of college.",
+   "classes": [
+    2028
+   ],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-17",
    "first_seen": "2026-10-15",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -5263,7 +5305,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": null,
+   "sponsorship": "No sponsorship",
    "states": [
     "FL"
    ],
@@ -5295,7 +5337,7 @@
    "last_seen": "2026-12-17",
    "level": "Undergraduate",
    "location": "George Town, Malaysia",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-12-17",
    "region": "",
@@ -5335,7 +5377,7 @@
    "last_seen": "2026-12-17",
    "level": "Undergraduate",
    "location": "Makati, Philippines",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-12-17",
    "region": "",
@@ -6087,13 +6129,16 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": null,
-   "classes": [],
+   "class_evidence": "- Actively pursuing a bachelor’s degree, with 2-3 years completed majoring in Business or Engineering.",
+   "classes": [
+    2028,
+    2029
+   ],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-17",
    "first_seen": "2026-11-10",
    "function": "Development / Construction",
    "gpa": null,
@@ -6114,7 +6159,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": null,
+   "sponsorship": "No sponsorship",
    "states": [
     "TN"
    ],
@@ -6298,13 +6343,16 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": null,
-   "classes": [],
+   "class_evidence": "- Actively pursuing a bachelor’s degree, with 2-3 years completed majoring in Mechanical Engineering, Industrial Engineering, or any other Engineering and/or Facilities Management.",
+   "classes": [
+    2028,
+    2029
+   ],
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-17",
    "first_seen": "2026-12-12",
    "function": "Asset / Property Management",
    "gpa": null,
@@ -6325,7 +6373,7 @@
    "season": "Summer 2027",
    "season_inferred": false,
    "source": "workday",
-   "sponsorship": null,
+   "sponsorship": "No sponsorship",
    "states": [
     "MO"
    ],
@@ -7451,7 +7499,7 @@
    "company_type": "RE Investment Manager",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-13",
+   "detail_at": null,
    "first_seen": "2026-11-24",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -7459,12 +7507,12 @@
    "group_title": "Real Estate Summer Intern",
    "hide": "Outside the US",
    "id": "wd:pru:R-125472",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "level": "Undergraduate",
    "location": "Letterkenny, Ireland",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-25",
+   "posted": "2026-11-24",
    "region": "International",
    "regions": [
     "International"
@@ -7482,7 +7530,7 @@
    "url": "https://pru.wd5.myworkdayjobs.com/pgim_careers/job/Letterkenny-Ireland/Real-Estate-Summer-Intern---PGIM-Ireland_R-125472",
    "v": 11,
    "weeks": null,
-   "work_mode": "On-site"
+   "work_mode": null
   },
   {
    "class_evidence": null,
@@ -11150,7 +11198,7 @@
    "company_type": "Private Bank & Trust",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-13",
+   "detail_at": "2026-12-17",
    "first_seen": "2026-11-06",
    "function": "Wealth Management",
    "gpa": null,
@@ -11158,12 +11206,12 @@
    "group_title": "GCM Intern",
    "hide": "Outside the US",
    "id": "wd:mtb:R91264",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "level": "Undergraduate",
    "location": "Dublin, Ireland",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-13",
+   "posted": "2026-11-17",
    "region": "International",
    "regions": [
     "International"
@@ -11190,7 +11238,7 @@
    "company_type": "Private Bank & Trust",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-13",
+   "detail_at": "2026-12-17",
    "first_seen": "2026-11-06",
    "function": "Wealth Management",
    "gpa": null,
@@ -11198,12 +11246,12 @@
    "group_title": "GCM Intern",
    "hide": "Outside the US",
    "id": "wd:mtb:R91263",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "level": "Undergraduate",
    "location": "Dublin, Ireland",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-13",
+   "posted": "2026-11-17",
    "region": "International",
    "regions": [
     "International"
@@ -26244,47 +26292,6 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/London-GBR/Building-Surveying-Intern---London--July-2027-Start-_REQ535016",
-   "v": 11,
-   "weeks": 6,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "closed_on": "2026-12-01",
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": "2026-12-24",
-   "deadline_evidence": "Application Closing Date: 24th December 2026",
-   "detail_at": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "JLL|building surveying intern",
-   "group_title": "Building Surveying Intern",
-   "hide": "Outside the US",
-   "id": "wd:jll:REQ535035",
-   "last_seen": "2026-12-01",
-   "level": "Undergraduate",
-   "location": "Greater Manchester, GBR",
-   "misses": 2,
-   "pay": null,
-   "posted": "2026-12-01",
-   "region": "",
-   "regions": [
-    "International"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [],
-   "status": "closed",
-   "title": "Building Surveying Intern - Manchester (July 2027 Start)",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Greater-Manchester-GBR/Building-Surveying-Intern---Manchester--July-2027-Start-_REQ535035",
    "v": 11,
    "weeks": 6,
    "work_mode": "On-site"
