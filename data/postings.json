@@ -9670,6 +9670,46 @@
    "gpa": null,
    "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
    "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193426",
+   "last_seen": "2026-12-16",
+   "level": "Undergraduate",
+   "location": "MONTRÉAL, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-11-24",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
    "hide": null,
    "id": "ph:rbc:R-0000193435",
    "last_seen": "2026-12-16",
@@ -9696,46 +9736,6 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193435",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-11-24",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193426",
-   "last_seen": "2026-12-16",
-   "level": "Undergraduate",
-   "location": "MONTRÉAL, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-12-11",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -10828,50 +10828,6 @@
    "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/FL---Jensen-Beach/Financial-Services-Field-Internship-Jensen-Beach_REQ-48486",
    "v": 11,
    "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "- Scheduled graduation of December 2027 or May/June 2028",
-   "classes": [
-    2028
-   ],
-   "company": "Truist (Truist Wealth)",
-   "company_type": "Regional Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-14",
-   "first_seen": "2026-12-08",
-   "function": "Acquisitions / Investments",
-   "gpa": "3.0+",
-   "group": "Truist (Truist Wealth)|2027 truist asset finance real estate investment banking summer analyst program",
-   "group_title": "2027 Truist Asset Finance - Real Estate Investment Banking - Summer Analyst Program",
-   "hide": "Not a wealth / real estate role",
-   "id": "ph:truist:R0110081",
-   "last_seen": "2026-12-16",
-   "level": "Undergraduate",
-   "location": "Atlanta, Georgia, USA",
-   "misses": 1,
-   "pay": "$38–$48/hr",
-   "posted": "2026-12-08",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "GA"
-   ],
-   "status": "open",
-   "title": "2027 Truist Asset Finance - Real Estate Investment Banking - Summer Analyst Program (Internship)",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://careers.truist.com/us/en/job/R0110081",
-   "v": 11,
-   "weeks": 10,
    "work_mode": null
   },
   {
@@ -36982,6 +36938,51 @@
    "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/Allison-Park---PA/Financial-Services-Field-Internship---Allison-Park--PA_REQ-48389-1",
    "v": 11,
    "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Scheduled graduation of December 2027 or May/June 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-16",
+   "company": "Truist (Truist Wealth)",
+   "company_type": "Regional Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-14",
+   "first_seen": "2026-12-08",
+   "function": "Acquisitions / Investments",
+   "gpa": "3.0+",
+   "group": "Truist (Truist Wealth)|2027 truist asset finance real estate investment banking summer analyst program",
+   "group_title": "2027 Truist Asset Finance - Real Estate Investment Banking - Summer Analyst Program",
+   "hide": "Not a wealth / real estate role",
+   "id": "ph:truist:R0110081",
+   "last_seen": "2026-12-16",
+   "level": "Undergraduate",
+   "location": "Atlanta, Georgia, USA",
+   "misses": 2,
+   "pay": "$38–$48/hr",
+   "posted": "2026-12-08",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "GA"
+   ],
+   "status": "closed",
+   "title": "2027 Truist Asset Finance - Real Estate Investment Banking - Summer Analyst Program (Internship)",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://careers.truist.com/us/en/job/R0110081",
+   "v": 11,
+   "weeks": 10,
    "work_mode": null
   },
   {
