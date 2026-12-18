@@ -4607,6 +4607,300 @@
    "work_mode": null
   },
   {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Hudson Pacific Properties",
+   "company_type": "REIT",
+   "deadline": "2027-01-31",
+   "deadline_evidence": "- The application deadline: January 31st, 2027",
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Hudson Pacific Properties|2027 nextgen summer internship innovation sustainability and social impact",
+   "group_title": "2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact",
+   "hide": "Not a wealth / real estate role",
+   "id": "as:hudson-pacific-properties:2b0158a6-30bc-4843-8b58-c10efc3ad0f5",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "Los Angeles CA",
+   "misses": 0,
+   "pay": "$25/hr",
+   "posted": "2026-12-18",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "ashby",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "open",
+   "title": "2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Hudson Pacific Properties",
+   "company_type": "REIT",
+   "deadline": "2027-01-31",
+   "deadline_evidence": "- The application deadline: January 31st, 2027",
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "function": "Acquisitions / Investments",
+   "gpa": null,
+   "group": "Hudson Pacific Properties|2027 nextgen summer internship investments",
+   "group_title": "2027 NextGen Summer Internship - Investments",
+   "hide": null,
+   "id": "as:hudson-pacific-properties:274543ab-0f02-43a5-a80e-10ecdf4636a9",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "Los Angeles CA",
+   "misses": 0,
+   "pay": "$25/hr",
+   "posted": "2026-12-18",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "ashby",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "open",
+   "title": "2027 NextGen Summer Internship - Investments",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/274543ab-0f02-43a5-a80e-10ecdf4636a9",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Hudson Pacific Properties",
+   "company_type": "REIT",
+   "deadline": "2027-01-31",
+   "deadline_evidence": "- The application deadline: January 31st, 2027",
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "function": "Leasing / Brokerage",
+   "gpa": null,
+   "group": "Hudson Pacific Properties|2027 nextgen summer internship leasing",
+   "group_title": "2027 NextGen Summer Internship - Leasing",
+   "hide": null,
+   "id": "as:hudson-pacific-properties:c80693d7-d157-4eb8-8b18-afbb420d7002",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "San Francisco, CA",
+   "misses": 0,
+   "pay": "$25/hr",
+   "posted": "2026-12-18",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "ashby",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "open",
+   "title": "2027 NextGen Summer Internship - Leasing",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/c80693d7-d157-4eb8-8b18-afbb420d7002",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Hudson Pacific Properties",
+   "company_type": "REIT",
+   "deadline": "2027-01-31",
+   "deadline_evidence": "- The application deadline: January 31st, 2027",
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "function": "Leasing / Brokerage",
+   "gpa": null,
+   "group": "Hudson Pacific Properties|2027 nextgen summer internship leasing analysis",
+   "group_title": "2027 NextGen Summer Internship - Leasing Analysis",
+   "hide": null,
+   "id": "as:hudson-pacific-properties:eb70298e-3176-4892-91d6-9723d02434f2",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "Los Angeles CA",
+   "misses": 0,
+   "pay": "$25/hr",
+   "posted": "2026-12-18",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "ashby",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "open",
+   "title": "2027 NextGen Summer Internship - Leasing Analysis",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/eb70298e-3176-4892-91d6-9723d02434f2",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Hudson Pacific Properties",
+   "company_type": "REIT",
+   "deadline": "2027-01-31",
+   "deadline_evidence": "- The application deadline: January 31, 2027",
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Hudson Pacific Properties|2027 nextgen summer internship people and culture",
+   "group_title": "2027 NextGen Summer Internship - People and Culture",
+   "hide": null,
+   "id": "as:hudson-pacific-properties:5eb39cf1-f3d5-42d0-bba0-492e212cc4c2",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "Los Angeles CA",
+   "misses": 0,
+   "pay": "$25/hr",
+   "posted": "2026-12-18",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "ashby",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "open",
+   "title": "2027 NextGen Summer Internship - People and Culture",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/5eb39cf1-f3d5-42d0-bba0-492e212cc4c2",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Hudson Pacific Properties",
+   "company_type": "REIT",
+   "deadline": "2027-01-31",
+   "deadline_evidence": "- The application deadline: January 31st, 2027",
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "Hudson Pacific Properties|2027 nextgen summer internship property management",
+   "group_title": "2027 NextGen Summer Internship - Property Management",
+   "hide": null,
+   "id": "as:hudson-pacific-properties:fb8bef5d-b605-48ce-9329-e6d9a0280039",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "Los Angeles CA",
+   "misses": 0,
+   "pay": "$25/hr",
+   "posted": "2026-12-18",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "ashby",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "open",
+   "title": "2027 NextGen Summer Internship - Property Management",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/fb8bef5d-b605-48ce-9329-e6d9a0280039",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Hudson Pacific Properties",
+   "company_type": "REIT",
+   "deadline": "2027-01-31",
+   "deadline_evidence": "- The application deadline: January 31st, 2027",
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "Hudson Pacific Properties|2027 nextgen summer internship property management and operations",
+   "group_title": "2027 NextGen Summer Internship - Property Management and Operations",
+   "hide": null,
+   "id": "as:hudson-pacific-properties:fa880d7a-66d7-4fc2-afd6-a1e0a8d3c81d",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "Seattle, WA",
+   "misses": 0,
+   "pay": "$25/hr",
+   "posted": "2026-12-18",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "ashby",
+   "sponsorship": null,
+   "states": [
+    "WA"
+   ],
+   "status": "open",
+   "title": "2027 NextGen Summer Internship - Property Management and Operations",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/fa880d7a-66d7-4fc2-afd6-a1e0a8d3c81d",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
    "class_evidence": "Capstone Partners welcomes college students who will be rising seniors (class of 2029) to apply to its Summer 2028 Sell-Side Investment Banking Internship Program.",
    "classes": [
     2029
