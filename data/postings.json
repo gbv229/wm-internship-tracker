@@ -9674,6 +9674,48 @@
    "work_mode": null
   },
   {
+   "class_evidence": "- If you are not returning back to school (i.e. are graduating in April/August 2027), but you require the work term as a mandatory component to in order to graduate successfully.",
+   "classes": [
+    2027
+   ],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "function": "Investments",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|2027 direct investing summer analyst",
+   "group_title": "2027 Direct Investing, Summer Analyst",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000195589",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "TORONTO, Ontario, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-18",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "2027 Direct Investing, Summer Analyst (4 months)",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000195589",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
    "class_evidence": "- If you are not returning back to school (i.e. are graduating in August 2027), you must require the full 4-months work term as a mandatory component to in order to graduate successfully.",
    "classes": [
     2027
