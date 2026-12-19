@@ -2382,51 +2382,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- At least two years completed toward bachelor’s degree",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "Cushman & Wakefield",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "function": "Leasing / Brokerage",
-   "gpa": "3.0+",
-   "group": "Cushman & Wakefield|eic brokerage intern industrial hsdd team",
-   "group_title": "EIC Brokerage Intern- Industrial HSDD team",
-   "hide": null,
-   "id": "wd:cw:R345069",
-   "last_seen": "2026-12-17",
-   "level": "Undergraduate",
-   "location": "Bloomington, Minnesota, USA",
-   "misses": 1,
-   "pay": "$17–$20/hr",
-   "posted": "2026-12-16",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MN"
-   ],
-   "status": "open",
-   "title": "EIC Brokerage Intern- Industrial HSDD team",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Bloomington-Minnesota-USA/EIC-Brokerage-Intern--Industrial-HSDD-team_R345069",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "Cushman & Wakefield",
@@ -2711,46 +2666,6 @@
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Cushman & Wakefield",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-17",
-   "first_seen": "2026-12-02",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Cushman & Wakefield|eic intern",
-   "group_title": "EIC Intern",
-   "hide": "Outside the US",
-   "id": "wd:cw:R344790",
-   "last_seen": "2026-12-17",
-   "level": "Undergraduate",
-   "location": "Gurgaon, India",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-03",
-   "region": "International",
-   "regions": [
-    "International"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "EIC Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern_R344790",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
   },
   {
    "class_evidence": null,
@@ -3607,55 +3522,6 @@
     "wealth"
    ],
    "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Boston-MA/Intern--Investor-Center---Boston--MA_2135876",
-   "v": 11,
-   "verified": "2026-10-28",
-   "verified_source": "Posting text, checked by hand 2026-10-28",
-   "weeks": 10,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
-   "classes": [
-    2028
-   ],
-   "company": "Fidelity Investments",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-16",
-   "first_seen": "2026-10-28",
-   "function": "Investments",
-   "gpa": null,
-   "group": "Fidelity Investments|intern investor center",
-   "group_title": "Intern, Investor Center",
-   "hide": null,
-   "id": "wd:fmr:2135935",
-   "last_seen": "2026-12-18",
-   "level": "Undergraduate",
-   "location": "West Hartford, CT; 48 West Putnam Ave, Greenwich CT; 1261 Post Rd, Fairfield CT; 869 WASHINGTON BLVD, STAMFORD, CT; 265 Church St, New Haven CT",
-   "misses": 1,
-   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
-   "pay": "$20–$32/hr",
-   "posted": "2026-11-17",
-   "region": "US",
-   "regions": [
-    "Northeast",
-    "West"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "CT",
-    "WA"
-   ],
-   "status": "open",
-   "title": "Intern, Investor Center - CT Market",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/West-Hartford-CT/Intern--Investor-Center---CT_2135935",
    "v": 11,
    "verified": "2026-10-28",
    "verified_source": "Posting text, checked by hand 2026-10-28",
@@ -4919,7 +4785,7 @@
    "group_title": "Capstone Partners - Summer Internship 2028",
    "hide": null,
    "id": "wd:huntington:R0078049",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "level": "Undergraduate",
    "location": "Boston, MA; New York, NY; Atlanta, GA; Chicago, IL; Denver, CO; Philadelphia, PA",
    "misses": 0,
@@ -6525,51 +6391,6 @@
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Project-and-Development-Services-Summer-2027-Internship---San-Francisco--CA_REQ544576",
    "v": 11,
    "weeks": 10,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "- Actively pursuing a bachelor’s degree, with 2-3 years completed majoring in business or related field.",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-17",
-   "first_seen": "2026-10-20",
-   "function": "Asset / Property Management",
-   "gpa": null,
-   "group": "JLL|property management summer 2027 internship",
-   "group_title": "Property Management Summer 2027 Internship",
-   "hide": null,
-   "id": "wd:jll:REQ540388",
-   "last_seen": "2026-12-17",
-   "level": "Undergraduate",
-   "location": "Orlando, FL",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-17",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "FL"
-   ],
-   "status": "open",
-   "title": "Property Management Summer 2027 Internship - Orlando, FL",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Orlando-FL/Property-Management-Summer-2027-Internship---Orlando--FL_REQ540388",
-   "v": 11,
-   "weeks": null,
    "work_mode": "On-site"
   },
   {
@@ -10343,6 +10164,46 @@
    "gpa": null,
    "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
    "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000193426",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "MONTRÉAL, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-11",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-11-24",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
    "hide": null,
    "id": "ph:rbc:R-0000193435",
    "last_seen": "2026-12-18",
@@ -10369,46 +10230,6 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193435",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-18",
-   "first_seen": "2026-11-24",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000193426",
-   "last_seen": "2026-12-18",
-   "level": "Undergraduate",
-   "location": "MONTRÉAL, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-12-11",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -10638,7 +10459,7 @@
    "group_title": "Asset Management Intern",
    "hide": null,
    "id": "wd:realtyincome:R-100338",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "level": "Undergraduate",
    "location": "Phoenix, Arizona",
    "misses": 0,
@@ -10953,7 +10774,7 @@
    "company_type": "Developer & Operator",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-18",
    "first_seen": "2026-10-08",
    "function": "Development / Construction",
    "gpa": null,
@@ -10963,17 +10784,23 @@
    "id": "wd:ryancompanies:R-102241",
    "last_seen": "2026-12-18",
    "level": "Undergraduate",
-   "location": "2 Locations",
+   "location": "Phoenix; Denver",
    "misses": 0,
-   "pay": null,
-   "posted": "2026-11-18",
-   "region": "",
-   "regions": [],
-   "season": null,
-   "season_inferred": false,
+   "pay": "$20–$25/hr",
+   "posted": "2026-11-19",
+   "region": "US",
+   "regions": [
+    "Southwest",
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
    "source": "workday",
    "sponsorship": null,
-   "states": [],
+   "states": [
+    "AZ",
+    "CO"
+   ],
    "status": "open",
    "title": "Preconstruction Intern",
    "tracks": [
@@ -10991,7 +10818,7 @@
    "company_type": "Developer & Operator",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-18",
    "first_seen": "2026-11-05",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -11001,17 +10828,23 @@
    "id": "wd:ryancompanies:R-102324",
    "last_seen": "2026-12-18",
    "level": "Undergraduate",
-   "location": "2 Locations",
+   "location": "Phoenix; Seattle",
    "misses": 0,
-   "pay": null,
-   "posted": "2026-11-18",
-   "region": "",
-   "regions": [],
-   "season": null,
-   "season_inferred": false,
+   "pay": "$20–$25/hr",
+   "posted": "2026-11-19",
+   "region": "US",
+   "regions": [
+    "Southwest",
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
    "source": "workday",
    "sponsorship": null,
-   "states": [],
+   "states": [
+    "AZ",
+    "WA"
+   ],
    "status": "open",
    "title": "VDC Intern",
    "tracks": [
@@ -11029,7 +10862,7 @@
    "company_type": "Developer & Operator",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-18",
    "first_seen": "2026-11-06",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -11041,14 +10874,14 @@
    "level": "Undergraduate",
    "location": "Chicago",
    "misses": 0,
-   "pay": null,
-   "posted": "2026-11-18",
+   "pay": "$20–$25/hr",
+   "posted": "2026-11-19",
    "region": "US",
    "regions": [
     "Midwest"
    ],
-   "season": null,
-   "season_inferred": false,
+   "season": "Summer 2027",
+   "season_inferred": true,
    "source": "workday",
    "sponsorship": null,
    "states": [
@@ -11071,7 +10904,7 @@
    "company_type": "Developer & Operator",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-18",
    "first_seen": "2026-11-06",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -11083,14 +10916,14 @@
    "level": "Undergraduate",
    "location": "Atlanta",
    "misses": 0,
-   "pay": null,
-   "posted": "2026-11-23",
+   "pay": "$20–$25/hr",
+   "posted": "2026-11-24",
    "region": "US",
    "regions": [
     "Southeast"
    ],
-   "season": null,
-   "season_inferred": false,
+   "season": "Summer 2027",
+   "season_inferred": true,
    "source": "workday",
    "sponsorship": null,
    "states": [
@@ -11113,7 +10946,7 @@
    "company_type": "Developer & Operator",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-18",
    "first_seen": "2026-11-05",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -11125,14 +10958,14 @@
    "level": "Undergraduate",
    "location": "Minneapolis",
    "misses": 0,
-   "pay": null,
-   "posted": "2026-11-18",
+   "pay": "$20–$25/hr",
+   "posted": "2026-11-19",
    "region": "US",
    "regions": [
     "Midwest"
    ],
-   "season": null,
-   "season_inferred": false,
+   "season": "Summer 2027",
+   "season_inferred": true,
    "source": "workday",
    "sponsorship": null,
    "states": [
@@ -17874,6 +17707,52 @@
    "work_mode": null
   },
   {
+   "class_evidence": "- At least two years completed toward bachelor’s degree",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-18",
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "function": "Leasing / Brokerage",
+   "gpa": "3.0+",
+   "group": "Cushman & Wakefield|eic brokerage intern industrial hsdd team",
+   "group_title": "EIC Brokerage Intern- Industrial HSDD team",
+   "hide": null,
+   "id": "wd:cw:R345069",
+   "last_seen": "2026-12-17",
+   "level": "Undergraduate",
+   "location": "Bloomington, Minnesota, USA",
+   "misses": 2,
+   "pay": "$17–$20/hr",
+   "posted": "2026-12-16",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MN"
+   ],
+   "status": "closed",
+   "title": "EIC Brokerage Intern- Industrial HSDD team",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Bloomington-Minnesota-USA/EIC-Brokerage-Intern--Industrial-HSDD-team_R345069",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
    "class_evidence": "- Rising junior or senior (3rd or 4th year) college student studying Real Estate, Business Administration, Finance, Economics, Research, Analytics, or a related field",
    "classes": [
     2028,
@@ -18161,6 +18040,47 @@
     "real_estate"
    ],
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Prague-Czech-Republic/EIC-Hospitality-intern---Capital-Markets_R337039",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-18",
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-17",
+   "first_seen": "2026-12-02",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Cushman & Wakefield|eic intern",
+   "group_title": "EIC Intern",
+   "hide": "Outside the US",
+   "id": "wd:cw:R344790",
+   "last_seen": "2026-12-17",
+   "level": "Undergraduate",
+   "location": "Gurgaon, India",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-03",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "EIC Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern_R344790",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -19842,6 +19762,56 @@
     "wealth"
    ],
    "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Bridgewater-NJ/Intern--Investor-Center---Bridgewater--NJ_2135884-1",
+   "v": 11,
+   "verified": "2026-10-28",
+   "verified_source": "Posting text, checked by hand 2026-10-28",
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-18",
+   "company": "Fidelity Investments",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-16",
+   "first_seen": "2026-10-28",
+   "function": "Investments",
+   "gpa": null,
+   "group": "Fidelity Investments|intern investor center",
+   "group_title": "Intern, Investor Center",
+   "hide": null,
+   "id": "wd:fmr:2135935",
+   "last_seen": "2026-12-18",
+   "level": "Undergraduate",
+   "location": "West Hartford, CT; 48 West Putnam Ave, Greenwich CT; 1261 Post Rd, Fairfield CT; 869 WASHINGTON BLVD, STAMFORD, CT; 265 Church St, New Haven CT",
+   "misses": 2,
+   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
+   "pay": "$20–$32/hr",
+   "posted": "2026-11-17",
+   "region": "US",
+   "regions": [
+    "Northeast",
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "CT",
+    "WA"
+   ],
+   "status": "closed",
+   "title": "Intern, Investor Center - CT Market",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/West-Hartford-CT/Intern--Investor-Center---CT_2135935",
    "v": 11,
    "verified": "2026-10-28",
    "verified_source": "Posting text, checked by hand 2026-10-28",
@@ -30178,6 +30148,52 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Property-Management-Summer-2027-Internship---New-York--NY_REQ540467",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Actively pursuing a bachelor’s degree, with 2-3 years completed majoring in business or related field.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-18",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-17",
+   "first_seen": "2026-10-20",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "JLL|property management summer 2027 internship",
+   "group_title": "Property Management Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ540388",
+   "last_seen": "2026-12-17",
+   "level": "Undergraduate",
+   "location": "Orlando, FL",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-17",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "FL"
+   ],
+   "status": "closed",
+   "title": "Property Management Summer 2027 Internship - Orlando, FL",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Orlando-FL/Property-Management-Summer-2027-Internship---Orlando--FL_REQ540388",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
