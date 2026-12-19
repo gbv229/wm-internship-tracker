@@ -1258,7 +1258,7 @@
    "company_type": "Asset Manager",
    "deadline": "2026-10-30",
    "deadline_evidence": "- Applications will close on Friday 30 October 2026",
-   "detail_at": "2026-12-14",
+   "detail_at": "2026-12-19",
    "first_seen": "2026-10-08",
    "function": "Wealth Management",
    "gpa": null,
@@ -1266,7 +1266,7 @@
    "group_title": "2027 Blackstone Private Wealth Summer Analyst",
    "hide": "Outside the US",
    "id": "wd:blackstone:43183",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
    "level": "Undergraduate",
    "location": "Berkeley Square House London",
    "misses": 0,
@@ -1298,7 +1298,7 @@
    "company_type": "Asset Manager",
    "deadline": "2026-10-20",
    "deadline_evidence": "- Applications will close on Friday 3 0 October 202 6",
-   "detail_at": "2026-12-14",
+   "detail_at": "2026-12-19",
    "first_seen": "2026-10-08",
    "function": "Capital Markets / Investment Sales",
    "gpa": null,
@@ -1306,7 +1306,7 @@
    "group_title": "2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments & Capital Markets",
    "hide": "Outside the US",
    "id": "wd:blackstone:43199",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
    "level": "Undergraduate",
    "location": "London",
    "misses": 0,
@@ -1338,7 +1338,7 @@
    "company_type": "Asset Manager",
    "deadline": "2026-10-20",
    "deadline_evidence": "- Applications will close on Friday 3 0 October 202 6",
-   "detail_at": "2026-12-14",
+   "detail_at": "2026-12-19",
    "first_seen": "2026-10-08",
    "function": "Capital Markets / Investment Sales",
    "gpa": null,
@@ -1346,7 +1346,7 @@
    "group_title": "2027 Blackstone Real Estate Partners Summer Analyst – Acquisitions, Asset Management, Capital Markets and Core+",
    "hide": "Outside the US",
    "id": "wd:blackstone:43155",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
    "level": "Undergraduate",
    "location": "London",
    "misses": 0,
@@ -1378,7 +1378,7 @@
    "company_type": "Asset Manager",
    "deadline": "2026-10-30",
    "deadline_evidence": "- Applications will close on Friday 30 October 2026",
-   "detail_at": "2026-12-14",
+   "detail_at": "2026-12-19",
    "first_seen": "2026-10-08",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -1386,7 +1386,7 @@
    "group_title": "2027 Blackstone Strategic Partners Real Estate Secondaries Summer Analyst",
    "hide": "Outside the US",
    "id": "wd:blackstone:43623",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
    "level": "Undergraduate",
    "location": "London",
    "misses": 0,
@@ -1418,7 +1418,7 @@
    "company_type": "Asset Manager",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-14",
+   "detail_at": "2026-12-19",
    "first_seen": "2026-12-01",
    "function": "Acquisitions / Investments",
    "gpa": null,
@@ -1426,7 +1426,7 @@
    "group_title": "2027 Summer Associate – Real Estate Portfolio Management",
    "hide": "Graduate / MBA only",
    "id": "wd:blackstone:46577",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
    "level": "Graduate/MBA",
    "location": "New York",
    "misses": 0,
@@ -4865,50 +4865,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Rising junior: pursuing a bachelor’s degree or higher at a 4-year accredited university in Human Resources Management, Business Administration, Marketing, Communications, Business, Psychology, or another related field",
-   "classes": [
-    2029
-   ],
-   "company": "Invitation Homes",
-   "company_type": "Developer & Operator",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-13",
-   "first_seen": "2026-12-09",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Invitation Homes|intern human resource",
-   "group_title": "Intern, Human Resource",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:invitationhomes:R6112",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Dallas, TX- HQ",
-   "misses": 1,
-   "pay": "$18–$31/hr",
-   "posted": "2026-12-10",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "Intern, Human Resource",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Intern--Human-Resource_R6112",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
    "class_evidence": "- Expected graduation date of December 2027 through June 2028",
    "classes": [],
    "company": "J.P. Morgan",
@@ -7844,51 +7800,6 @@
    "company_type": "Homebuilder",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "function": "Development / Construction",
-   "gpa": "2.5+",
-   "group": "PulteGroup|construction intern",
-   "group_title": "Construction Intern",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:pultegroup:JR9909",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Riverview, FL",
-   "misses": 1,
-   "pay": "$21–$27/hr",
-   "posted": "2026-12-15",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "FL"
-   ],
-   "status": "open",
-   "title": "Construction Intern - Summer 2027 - West Florida Area",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Riverview-FL/Construction-Intern---Summer-2027---West-Florida-Area_JR9909",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "PulteGroup",
-   "company_type": "Homebuilder",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-19",
    "first_seen": "2026-12-15",
    "function": "Development / Construction",
@@ -8024,51 +7935,6 @@
    "company_type": "Homebuilder",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "function": "Development / Construction",
-   "gpa": "2.5+",
-   "group": "PulteGroup|construction intern summer 2027",
-   "group_title": "Construction Intern Summer 2027",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:pultegroup:JR9867",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Houston, TX",
-   "misses": 1,
-   "pay": "$21–$27/hr",
-   "posted": "2026-12-15",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "Construction Intern Summer 2027 - Houston",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Houston-TX/Construction-Intern-Summer-2027---Houston_JR9867",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "PulteGroup",
-   "company_type": "Homebuilder",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-19",
    "first_seen": "2026-12-15",
    "function": "Development / Construction",
@@ -8145,51 +8011,6 @@
     "real_estate"
    ],
    "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Las-Vegas-NV/Construction-Intern-Summer-2027---Las-Vegas_JR9884",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "PulteGroup",
-   "company_type": "Homebuilder",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "function": "Development / Construction",
-   "gpa": "2.5+",
-   "group": "PulteGroup|construction intern summer 2027",
-   "group_title": "Construction Intern Summer 2027",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:pultegroup:JR9885",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Troy, MI",
-   "misses": 1,
-   "pay": "$21–$27/hr",
-   "posted": "2026-12-15",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MI"
-   ],
-   "status": "open",
-   "title": "Construction Intern Summer 2027 - Michigan",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Troy-MI/Construction-Intern-Summer-2027---Michigan_JR9885",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -8654,51 +8475,6 @@
    "company_type": "Homebuilder",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "function": "Real Estate (general)",
-   "gpa": "2.5+",
-   "group": "PulteGroup|customer care intern",
-   "group_title": "Customer Care Intern",
-   "hide": null,
-   "id": "wd:pultegroup:JR9910",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Riverview, FL",
-   "misses": 1,
-   "pay": "$21–$27/hr",
-   "posted": "2026-12-15",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "FL"
-   ],
-   "status": "open",
-   "title": "Customer Care Intern - Summer 2027 - West Florida",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Riverview-FL/Customer-Care-Intern---Summer-2027---West-Florida_JR9910",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "PulteGroup",
-   "company_type": "Homebuilder",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-19",
    "first_seen": "2026-12-15",
    "function": "Real Estate (general)",
@@ -8913,51 +8689,6 @@
    "v": 11,
    "weeks": null,
    "work_mode": "Hybrid"
-  },
-  {
-   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "PulteGroup",
-   "company_type": "Homebuilder",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "function": "Acquisitions / Investments",
-   "gpa": "2.5+",
-   "group": "PulteGroup|land acquisition intern summer 2027",
-   "group_title": "Land Acquisition Intern Summer 2027",
-   "hide": null,
-   "id": "wd:pultegroup:JR9893",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Las Vegas, NV",
-   "misses": 1,
-   "pay": "$21–$27/hr",
-   "posted": "2026-12-15",
-   "region": "US",
-   "regions": [
-    "West"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "NV"
-   ],
-   "status": "open",
-   "title": "Land Acquisition Intern Summer 2027 - Las Vegas",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Las-Vegas-NV/Land-Acquisition-Intern-Summer-2027---Las-Vegas_JR9893",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
   },
   {
    "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
@@ -9408,96 +9139,6 @@
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "PulteGroup",
-   "company_type": "Homebuilder",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "function": "Real Estate (general)",
-   "gpa": "2.5+",
-   "group": "PulteGroup|procurement intern",
-   "group_title": "Procurement Intern",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:pultegroup:JR9908",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Orlando, FL",
-   "misses": 1,
-   "pay": "$21–$27/hr",
-   "posted": "2026-12-15",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "FL"
-   ],
-   "status": "open",
-   "title": "Procurement Intern - Summer 2027 - Central Florida",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Orlando-FL/Procurement-Intern---Summer-2027---Central-Florida_JR9908",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "PulteGroup",
-   "company_type": "Homebuilder",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-15",
-   "first_seen": "2026-12-15",
-   "function": "Real Estate (general)",
-   "gpa": "2.5+",
-   "group": "PulteGroup|procurement intern summer 2027",
-   "group_title": "Procurement Intern Summer 2027",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:pultegroup:JR9879",
-   "last_seen": "2026-12-15",
-   "level": "Undergraduate",
-   "location": "Denver, CO",
-   "misses": 1,
-   "pay": "$21–$27/hr",
-   "posted": "2026-12-15",
-   "region": "US",
-   "regions": [
-    "West"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "CO"
-   ],
-   "status": "open",
-   "title": "Procurement Intern Summer 2027 - Colorado",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Denver-CO/Procurement-Intern-Summer-2027---Colorado_JR9879",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
   },
   {
    "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
@@ -11992,7 +11633,7 @@
    "company_type": "Insurance & Planning",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-13",
+   "detail_at": "2026-12-19",
    "first_seen": "2026-12-03",
    "function": "Advisory / Client Service",
    "gpa": null,
@@ -12000,12 +11641,12 @@
    "group_title": "Financial Planning Intern",
    "hide": null,
    "id": "wd:godirect:JR0033478",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
    "level": "Undergraduate",
    "location": "CT-Windsor, One Orange Way",
    "misses": 0,
    "pay": "$23–$27/hr",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "region": "",
    "regions": [
     "Northeast"
@@ -26281,6 +25922,51 @@
    "work_mode": null
   },
   {
+   "class_evidence": "- Rising junior: pursuing a bachelor’s degree or higher at a 4-year accredited university in Human Resources Management, Business Administration, Marketing, Communications, Business, Psychology, or another related field",
+   "classes": [
+    2029
+   ],
+   "closed_on": "2026-12-19",
+   "company": "Invitation Homes",
+   "company_type": "Developer & Operator",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-13",
+   "first_seen": "2026-12-09",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Invitation Homes|intern human resource",
+   "group_title": "Intern, Human Resource",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:invitationhomes:R6112",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Dallas, TX- HQ",
+   "misses": 2,
+   "pay": "$18–$31/hr",
+   "posted": "2026-12-10",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "Intern, Human Resource",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Intern--Human-Resource_R6112",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
    "class_evidence": "- Expected graduation date of December 2027 through June 2028",
    "classes": [],
    "closed_on": "2026-10-20",
@@ -35305,6 +34991,328 @@
    "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/London-United-Kingdom/PGIM-Global-Wealth---2027-Summer-Internship_R-125068-1",
    "v": 6,
    "weeks": 8,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-19",
+   "company": "PulteGroup",
+   "company_type": "Homebuilder",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "function": "Development / Construction",
+   "gpa": "2.5+",
+   "group": "PulteGroup|construction intern",
+   "group_title": "Construction Intern",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:pultegroup:JR9909",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Riverview, FL",
+   "misses": 2,
+   "pay": "$21–$27/hr",
+   "posted": "2026-12-15",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "FL"
+   ],
+   "status": "closed",
+   "title": "Construction Intern - Summer 2027 - West Florida Area",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Riverview-FL/Construction-Intern---Summer-2027---West-Florida-Area_JR9909",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-19",
+   "company": "PulteGroup",
+   "company_type": "Homebuilder",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "function": "Development / Construction",
+   "gpa": "2.5+",
+   "group": "PulteGroup|construction intern summer 2027",
+   "group_title": "Construction Intern Summer 2027",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:pultegroup:JR9867",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Houston, TX",
+   "misses": 2,
+   "pay": "$21–$27/hr",
+   "posted": "2026-12-15",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "Construction Intern Summer 2027 - Houston",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Houston-TX/Construction-Intern-Summer-2027---Houston_JR9867",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-19",
+   "company": "PulteGroup",
+   "company_type": "Homebuilder",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "function": "Development / Construction",
+   "gpa": "2.5+",
+   "group": "PulteGroup|construction intern summer 2027",
+   "group_title": "Construction Intern Summer 2027",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:pultegroup:JR9885",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Troy, MI",
+   "misses": 2,
+   "pay": "$21–$27/hr",
+   "posted": "2026-12-15",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MI"
+   ],
+   "status": "closed",
+   "title": "Construction Intern Summer 2027 - Michigan",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Troy-MI/Construction-Intern-Summer-2027---Michigan_JR9885",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-19",
+   "company": "PulteGroup",
+   "company_type": "Homebuilder",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "function": "Real Estate (general)",
+   "gpa": "2.5+",
+   "group": "PulteGroup|customer care intern",
+   "group_title": "Customer Care Intern",
+   "hide": null,
+   "id": "wd:pultegroup:JR9910",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Riverview, FL",
+   "misses": 2,
+   "pay": "$21–$27/hr",
+   "posted": "2026-12-15",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "FL"
+   ],
+   "status": "closed",
+   "title": "Customer Care Intern - Summer 2027 - West Florida",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Riverview-FL/Customer-Care-Intern---Summer-2027---West-Florida_JR9910",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-19",
+   "company": "PulteGroup",
+   "company_type": "Homebuilder",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "function": "Acquisitions / Investments",
+   "gpa": "2.5+",
+   "group": "PulteGroup|land acquisition intern summer 2027",
+   "group_title": "Land Acquisition Intern Summer 2027",
+   "hide": null,
+   "id": "wd:pultegroup:JR9893",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Las Vegas, NV",
+   "misses": 2,
+   "pay": "$21–$27/hr",
+   "posted": "2026-12-15",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "NV"
+   ],
+   "status": "closed",
+   "title": "Land Acquisition Intern Summer 2027 - Las Vegas",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Las-Vegas-NV/Land-Acquisition-Intern-Summer-2027---Las-Vegas_JR9893",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-19",
+   "company": "PulteGroup",
+   "company_type": "Homebuilder",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "function": "Real Estate (general)",
+   "gpa": "2.5+",
+   "group": "PulteGroup|procurement intern",
+   "group_title": "Procurement Intern",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:pultegroup:JR9908",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Orlando, FL",
+   "misses": 2,
+   "pay": "$21–$27/hr",
+   "posted": "2026-12-15",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "FL"
+   ],
+   "status": "closed",
+   "title": "Procurement Intern - Summer 2027 - Central Florida",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Orlando-FL/Procurement-Intern---Summer-2027---Central-Florida_JR9908",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Rising juniors, rising seniors, or graduate students preferred.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-19",
+   "company": "PulteGroup",
+   "company_type": "Homebuilder",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "function": "Real Estate (general)",
+   "gpa": "2.5+",
+   "group": "PulteGroup|procurement intern summer 2027",
+   "group_title": "Procurement Intern Summer 2027",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:pultegroup:JR9879",
+   "last_seen": "2026-12-15",
+   "level": "Undergraduate",
+   "location": "Denver, CO",
+   "misses": 2,
+   "pay": "$21–$27/hr",
+   "posted": "2026-12-15",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "CO"
+   ],
+   "status": "closed",
+   "title": "Procurement Intern Summer 2027 - Colorado",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Denver-CO/Procurement-Intern-Summer-2027---Colorado_JR9879",
+   "v": 11,
+   "weeks": null,
    "work_mode": null
   },
   {
