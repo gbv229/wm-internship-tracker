@@ -3321,48 +3321,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- You must be enrolled and on track to graduate from a bachelor’s or master’s degree between December 2027 - July 2028.",
-   "classes": [
-    2028
-   ],
-   "company": "Deutsche Bank",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-14",
-   "first_seen": "2026-11-24",
-   "function": "Sales / Marketing",
-   "gpa": null,
-   "group": "Deutsche Bank|2027 summer internship client coverage",
-   "group_title": "2027 Summer Internship - Client Coverage",
-   "hide": "Outside the US",
-   "id": "wd:db:R0445556-1",
-   "last_seen": "2026-12-14",
-   "level": "Undergraduate",
-   "location": "Hong Kong, Intl Commerce Ctr",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-23",
-   "region": "International",
-   "regions": [
-    "International"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "2027 Summer Internship - Client Coverage (Xtrackers + Private Wealth Sales) - Hong Kong SAR",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Hong-Kong-Intl-Commerce-Ctr/XMLNAME-2027-Summer-Internship---Client-Coverage--Xtrackers---Private-Wealth-Sales----Hong-Kong-SAR_R0445556-1",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "Deutsche Bank",
@@ -7229,7 +7187,7 @@
    "last_seen": "2026-12-19",
    "level": "Undergraduate",
    "location": "Milan",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-10-28",
    "region": "International",
@@ -7269,7 +7227,7 @@
    "last_seen": "2026-12-19",
    "level": "Undergraduate",
    "location": "Paris",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-12-08",
    "region": "International",
@@ -7309,7 +7267,7 @@
    "last_seen": "2026-12-19",
    "level": "Undergraduate",
    "location": "Madrid",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-10-28",
    "region": "International",
@@ -19265,6 +19223,49 @@
     "real_estate"
    ],
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/New-York-New-York-USA/Summer-Intern_R336958",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- You must be enrolled and on track to graduate from a bachelor’s or master’s degree between December 2027 - July 2028.",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-19",
+   "company": "Deutsche Bank",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-14",
+   "first_seen": "2026-11-24",
+   "function": "Sales / Marketing",
+   "gpa": null,
+   "group": "Deutsche Bank|2027 summer internship client coverage",
+   "group_title": "2027 Summer Internship - Client Coverage",
+   "hide": "Outside the US",
+   "id": "wd:db:R0445556-1",
+   "last_seen": "2026-12-14",
+   "level": "Undergraduate",
+   "location": "Hong Kong, Intl Commerce Ctr",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-23",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "2027 Summer Internship - Client Coverage (Xtrackers + Private Wealth Sales) - Hong Kong SAR",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Hong-Kong-Intl-Commerce-Ctr/XMLNAME-2027-Summer-Internship---Client-Coverage--Xtrackers---Private-Wealth-Sales----Hong-Kong-SAR_R0445556-1",
    "v": 11,
    "weeks": null,
    "work_mode": null
