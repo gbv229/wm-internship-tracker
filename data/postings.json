@@ -3416,7 +3416,7 @@
    "last_seen": "2026-12-19",
    "level": "Undergraduate",
    "location": "",
-   "misses": 0,
+   "misses": 1,
    "note": "Ten-week headquarters internship for college juniors.",
    "pay": null,
    "posted": "2026-10-16",
@@ -6604,50 +6604,6 @@
    "work_mode": "Hybrid"
   },
   {
-   "class_evidence": "· Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028",
-   "classes": [
-    2028
-   ],
-   "company": "LPL Financial",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-14",
-   "first_seen": "2026-10-21",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "LPL Financial|intern 2027 government relations",
-   "group_title": "Intern 2027 - Government Relations",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:lplfinancial:R-054560",
-   "last_seen": "2026-12-14",
-   "level": "Undergraduate",
-   "location": "Washington, DC",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-07",
-   "region": "US",
-   "regions": [
-    "Mid-Atlantic"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "DC"
-   ],
-   "status": "open",
-   "title": "Intern 2027 - Government Relations",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Washington-DC/Intern-2027---Government-Relations_R-054560",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": "Hybrid"
-  },
-  {
    "class_evidence": "- Currently enrolled in an undergraduate degree program with an expected graduation date of December 2027 or May 2028.",
    "classes": [
     2028
@@ -6688,51 +6644,6 @@
     "wealth"
    ],
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": "Hybrid"
-  },
-  {
-   "class_evidence": "- Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028",
-   "classes": [
-    2028
-   ],
-   "company": "LPL Financial",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-08",
-   "first_seen": "2026-10-08",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "LPL Financial|intern 2027 wealth advisory group",
-   "group_title": "Intern 2027 - Wealth Advisory Group",
-   "hide": null,
-   "id": "wd:lplfinancial:R-052554",
-   "last_seen": "2026-12-09",
-   "level": "Undergraduate",
-   "location": "Fort Mill/Charlotte",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-08",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "NC",
-    "SC"
-   ],
-   "status": "open",
-   "title": "Intern 2027 - Wealth Advisory Group",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Internship-Summer-2027-Wealth-Advisor-Group_R-052554",
    "v": 11,
    "weeks": 10,
    "work_mode": "Hybrid"
@@ -32109,6 +32020,51 @@
    "work_mode": null
   },
   {
+   "class_evidence": "· Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-19",
+   "company": "LPL Financial",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-14",
+   "first_seen": "2026-10-21",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "LPL Financial|intern 2027 government relations",
+   "group_title": "Intern 2027 - Government Relations",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:lplfinancial:R-054560",
+   "last_seen": "2026-12-14",
+   "level": "Undergraduate",
+   "location": "Washington, DC",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-07",
+   "region": "US",
+   "regions": [
+    "Mid-Atlantic"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "DC"
+   ],
+   "status": "closed",
+   "title": "Intern 2027 - Government Relations",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Washington-DC/Intern-2027---Government-Relations_R-054560",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "Hybrid"
+  },
+  {
    "class_evidence": "- Currently pursuing a bachelor's degree in Business, Finance, Economics, Communications, Marketing, Management, or a related field, with an anticipated graduation date between December 2027 and May 2028",
    "classes": [
     2028
@@ -32153,6 +32109,52 @@
    "v": 11,
    "weeks": 10,
    "work_mode": null
+  },
+  {
+   "class_evidence": "- Currently enrolled in an Undergraduate degree program with an expected graduation date of December 2027 or May 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-19",
+   "company": "LPL Financial",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-08",
+   "first_seen": "2026-10-08",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "LPL Financial|intern 2027 wealth advisory group",
+   "group_title": "Intern 2027 - Wealth Advisory Group",
+   "hide": null,
+   "id": "wd:lplfinancial:R-052554",
+   "last_seen": "2026-12-09",
+   "level": "Undergraduate",
+   "location": "Fort Mill/Charlotte",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-08",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "NC",
+    "SC"
+   ],
+   "status": "closed",
+   "title": "Intern 2027 - Wealth Advisory Group",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Internship-Summer-2027-Wealth-Advisor-Group_R-052554",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "Hybrid"
   },
   {
    "class_evidence": "Our Spring Insight programme will be held in the Spring of 2027 and is open to students who are either currently in their first year of a three-year degree or second year of a four-year degree, graduating in 2029.",
