@@ -7246,6 +7246,48 @@
    "deadline": null,
    "deadline_evidence": null,
    "detail_at": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Newmark|intern rev",
+   "group_title": "Intern - Rev",
+   "hide": null,
+   "id": "or:hdow:250964",
+   "last_seen": "2026-12-21",
+   "level": "Undergraduate",
+   "location": "Cleveland, OH, United States",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-21",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "OH"
+   ],
+   "status": "open",
+   "title": "Intern - Rev",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250964",
+   "v": 11,
+   "weeks": 16,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "Newmark",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-21",
    "first_seen": "2026-10-08",
    "function": "Real Estate (general)",
    "gpa": null,
