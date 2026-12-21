@@ -3496,7 +3496,7 @@
    "group_title": "Intern, Investor Center",
    "hide": null,
    "id": "wd:fmr:2135876",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "level": "Undergraduate",
    "location": "Boston, MA",
    "misses": 0,
@@ -3543,7 +3543,7 @@
    "group_title": "Intern, Investor Center - Winter Park",
    "hide": null,
    "id": "wd:fmr:2135952-1",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "level": "Undergraduate",
    "location": "900 North Orlando Ave, Winter Park FL",
    "misses": 0,
@@ -6733,50 +6733,6 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
-   "classes": [
-    2029
-   ],
-   "company": "Lazard (Lazard Wealth Management)",
-   "company_type": "Investment Bank",
-   "deadline": "2027-01-15",
-   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
-   "detail_at": "2026-12-21",
-   "first_seen": "2026-10-23",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst houston power energy infrastructure",
-   "group_title": "2028 Summer Analyst - Houston Power, Energy & Infrastructure",
-   "hide": "Not a wealth / real estate role",
-   "id": "or:icbpjb:6730",
-   "last_seen": "2026-12-21",
-   "level": "Undergraduate",
-   "location": "Houston, United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-10-23",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Summer 2028",
-   "season_inferred": false,
-   "source": "oracle",
-   "sponsorship": null,
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "2028 Summer Analyst - Houston Power, Energy & Infrastructure",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6730",
-   "v": 11,
-   "weeks": 9,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor's degree with an expected graduation date in December 2028 or May/June 2029",
    "classes": [
     2029
@@ -7278,90 +7234,6 @@
     "real_estate"
    ],
    "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/249950",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Newmark",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Newmark|newmark management consulting intern",
-   "group_title": "Newmark Management Consulting Intern",
-   "hide": null,
-   "id": "or:hdow:250949",
-   "last_seen": "2026-12-21",
-   "level": "Undergraduate",
-   "location": "TX, United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-19",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "oracle",
-   "sponsorship": null,
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "Newmark Management Consulting Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250949",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Newmark",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-21",
-   "first_seen": "2026-12-18",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Newmark|newmark management consulting intern",
-   "group_title": "Newmark Management Consulting Intern",
-   "hide": null,
-   "id": "or:hdow:250953",
-   "last_seen": "2026-12-21",
-   "level": "Undergraduate",
-   "location": "IN, United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-19",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "oracle",
-   "sponsorship": null,
-   "states": [
-    "IN"
-   ],
-   "status": "open",
-   "title": "Newmark Management Consulting Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250953",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -20325,7 +20197,7 @@
    "classes": [
     2028
    ],
-   "closed_on": "2026-12-19",
+   "closed_on": "2026-12-21",
    "company": "Fidelity Investments",
    "company_type": "Brokerage & Platform",
    "deadline": null,
@@ -20338,7 +20210,7 @@
    "group_title": "Intern, Investor Center - Northern New England",
    "hide": null,
    "id": "wd:fmr:2118153",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "level": "Undergraduate",
    "location": "152 Endicott Street, Danvers MA",
    "misses": 0,
@@ -32334,6 +32206,51 @@
    "work_mode": "On-site"
   },
   {
+   "class_evidence": "- Current enrollment at a US university and obtaining a Bachelor’s degree with an expected graduation date in December 2028 or May/June 2029",
+   "classes": [
+    2029
+   ],
+   "closed_on": "2026-12-21",
+   "company": "Lazard (Lazard Wealth Management)",
+   "company_type": "Investment Bank",
+   "deadline": "2027-01-15",
+   "deadline_evidence": "Application deadline: January 15; we encourage candidates to submit their applications as soon as they are able, as applications will be reviewed on a rolling basis.",
+   "detail_at": "2026-12-21",
+   "first_seen": "2026-10-23",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Lazard (Lazard Wealth Management)|2028 summer analyst houston power energy infrastructure",
+   "group_title": "2028 Summer Analyst - Houston Power, Energy & Infrastructure",
+   "hide": "Not a wealth / real estate role",
+   "id": "or:icbpjb:6730",
+   "last_seen": "2026-12-21",
+   "level": "Undergraduate",
+   "location": "Houston, United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-10-23",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "2028 Summer Analyst - Houston Power, Energy & Infrastructure",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6730",
+   "v": 11,
+   "weeks": 9,
+   "work_mode": "On-site"
+  },
+  {
    "class_evidence": null,
    "classes": [],
    "closed_on": "2026-10-22",
@@ -33814,6 +33731,92 @@
     "real_estate"
    ],
    "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250017",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-21",
+   "company": "Newmark",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Newmark|newmark management consulting intern",
+   "group_title": "Newmark Management Consulting Intern",
+   "hide": null,
+   "id": "or:hdow:250949",
+   "last_seen": "2026-12-21",
+   "level": "Undergraduate",
+   "location": "TX, United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-19",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "Newmark Management Consulting Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250949",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-21",
+   "company": "Newmark",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-21",
+   "first_seen": "2026-12-18",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Newmark|newmark management consulting intern",
+   "group_title": "Newmark Management Consulting Intern",
+   "hide": null,
+   "id": "or:hdow:250953",
+   "last_seen": "2026-12-21",
+   "level": "Undergraduate",
+   "location": "IN, United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-19",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "IN"
+   ],
+   "status": "closed",
+   "title": "Newmark Management Consulting Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250953",
    "v": 11,
    "weeks": null,
    "work_mode": null
