@@ -2384,6 +2384,48 @@
   {
    "class_evidence": null,
    "classes": [],
+   "company": "Cortland",
+   "company_type": "Developer & Operator",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "function": "Acquisitions / Investments",
+   "gpa": null,
+   "group": "Cortland|investments intern",
+   "group_title": "Investments Intern",
+   "hide": null,
+   "id": "gh:cortland:4561732009",
+   "last_seen": "2026-12-21",
+   "level": "Undergraduate",
+   "location": "Atlanta, GA",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-21",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "greenhouse",
+   "sponsorship": null,
+   "states": [
+    "GA"
+   ],
+   "status": "open",
+   "title": "Investments Intern - Atlanta, GA",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://job-boards.greenhouse.io/cortland/jobs/4561732009",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "company": "Cushman & Wakefield",
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
