@@ -3969,7 +3969,7 @@
    "last_seen": "2026-12-21",
    "level": "Undergraduate",
    "location": "Amsterdam, Noord-Holland, Netherlands",
-   "misses": 1,
+   "misses": 0,
    "pay": null,
    "posted": "2026-11-04",
    "region": "International",
@@ -6684,50 +6684,6 @@
     "wealth"
    ],
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Intern-2027---Transition-Support-Partner_R-053345",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": "Hybrid"
-  },
-  {
-   "class_evidence": "- Applicants must be enrolled in an undergraduate or master's degree program with an expected graduation date in 2028",
-   "classes": [
-    2028
-   ],
-   "company": "Lazard (Lazard Wealth Management)",
-   "company_type": "Investment Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-19",
-   "first_seen": "2026-12-04",
-   "function": "Technology / Data",
-   "gpa": null,
-   "group": "Lazard (Lazard Wealth Management)|2027 data governance summer internship",
-   "group_title": "2027 Data Governance Summer Internship",
-   "hide": null,
-   "id": "or:icbpjb:6894",
-   "last_seen": "2026-12-21",
-   "level": "Undergraduate",
-   "location": "New York, United States",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-04",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "oracle",
-   "sponsorship": null,
-   "states": [
-    "NY"
-   ],
-   "status": "open",
-   "title": "2027 Data Governance Summer Internship",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
    "v": 11,
    "weeks": 10,
    "work_mode": "Hybrid"
@@ -32196,6 +32152,51 @@
     "wealth"
    ],
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Internship-Summer-2027-Wealth-Advisor-Group_R-052554",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "Hybrid"
+  },
+  {
+   "class_evidence": "- Applicants must be enrolled in an undergraduate or master's degree program with an expected graduation date in 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-21",
+   "company": "Lazard (Lazard Wealth Management)",
+   "company_type": "Investment Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-19",
+   "first_seen": "2026-12-04",
+   "function": "Technology / Data",
+   "gpa": null,
+   "group": "Lazard (Lazard Wealth Management)|2027 data governance summer internship",
+   "group_title": "2027 Data Governance Summer Internship",
+   "hide": null,
+   "id": "or:icbpjb:6894",
+   "last_seen": "2026-12-21",
+   "level": "Undergraduate",
+   "location": "New York, United States",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-04",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "oracle",
+   "sponsorship": null,
+   "states": [
+    "NY"
+   ],
+   "status": "closed",
+   "title": "2027 Data Governance Summer Internship",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
    "v": 11,
    "weeks": 10,
    "work_mode": "Hybrid"
