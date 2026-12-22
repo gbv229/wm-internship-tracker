@@ -17,7 +17,7 @@
      "skipped": true
     },
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oleeo",
      "ok": true
@@ -40,14 +40,14 @@
    "open": 19,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "goldman",
      "ok": true
     },
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "b2185d4027bab0ae",
      "kind": "page",
@@ -79,7 +79,7 @@
    "open": 9,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -110,7 +110,7 @@
      "skipped": true
     },
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oleeo",
      "ok": true
@@ -163,7 +163,7 @@
    "open": 5,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -187,7 +187,7 @@
    "sources": [
     {
      "changed_on": "2026-12-17",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "e450b4eed1c3b55b",
      "kind": "page",
@@ -222,7 +222,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -248,7 +248,8 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
      "fail_streak": 71,
      "kind": "workday",
-     "ok": false
+     "ok": false,
+     "skipped": true
     }
    ],
    "tracks": [
@@ -267,7 +268,7 @@
    "open": 20,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -292,10 +293,9 @@
     {
      "checked_at": "2026-12-19T13:29+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs",
-     "fail_streak": 79,
+     "fail_streak": 80,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     }
    ],
    "tracks": [
@@ -319,7 +319,8 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/campus/jobs",
      "fail_streak": 180,
      "kind": "workday",
-     "ok": false
+     "ok": false,
+     "skipped": true
     },
     {
      "checked_at": "2026-12-19T13:29+00:00",
@@ -371,7 +372,7 @@
    "sources": [
     {
      "changed_on": "2026-11-05",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "b1535a34a2a08213",
      "kind": "page",
@@ -403,9 +404,9 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
-     "hash": "34effcfaa319a08c",
+     "hash": "18e3060ee044e5d7",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -457,7 +458,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -480,7 +481,7 @@
    "open": 4,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -503,7 +504,7 @@
    "sources": [
     {
      "changed_on": "2026-11-09",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "06b60012b6c24fe0",
      "kind": "page",
@@ -538,7 +539,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "0dea200907df2d4a",
      "kind": "page",
@@ -569,7 +570,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -638,7 +639,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -730,7 +731,7 @@
    "sources": [
     {
      "changed_on": "2026-12-02",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "644a3653a10af16f",
      "kind": "page",
@@ -765,7 +766,7 @@
    "sources": [
     {
      "changed_on": "2026-12-04",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "a80faf67018b0444",
      "kind": "page",
@@ -797,7 +798,7 @@
    "sources": [
     {
      "changed_on": "2026-10-27",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "818c23bc88f35d5c",
      "kind": "page",
@@ -833,7 +834,7 @@
      "changed_on": "2026-12-22",
      "checked_at": "2026-12-22T18:00+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='jobs.firstcitizens.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='jobs.firstcitizens.com', port=443): Read timed out. (read timeout=25)\"))",
-     "fail_streak": 7,
+     "fail_streak": 8,
      "hash": "e428917848656da9",
      "kind": "page",
      "ok": false,
@@ -862,7 +863,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -885,7 +886,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -964,7 +965,7 @@
    "sources": [
     {
      "changed_on": "2026-10-18",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "9467c3cb6a9379c3",
      "kind": "page",
@@ -1068,7 +1069,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -1138,7 +1139,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "b1afce3bad4c3bea",
      "kind": "page",
@@ -1171,7 +1172,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "a1fbebb49ab88887",
      "kind": "page",
@@ -1203,7 +1204,7 @@
    "sources": [
     {
      "changed_on": "2026-12-18",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "b313c5e5d841e2d4",
      "kind": "page",
@@ -1239,10 +1240,9 @@
     {
      "checked_at": "2026-12-22T18:37+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/targeted/jobs",
-     "fail_streak": 3,
+     "fail_streak": 4,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     },
     {
      "checked_at": "2026-12-20T05:31+00:00",
@@ -1271,7 +1271,7 @@
     {
      "checked_at": "2026-12-17T15:55+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='career-schwab.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='career-schwab.icims.com', port=443): Failed to resolve 'career-schwab.icims.com",
-     "fail_streak": 265,
+     "fail_streak": 266,
      "kind": "icims",
      "ok": false
     }
@@ -1293,7 +1293,7 @@
    "sources": [
     {
      "changed_on": "2026-12-20",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "97d439eb44e3ca92",
      "kind": "page",
@@ -1410,7 +1410,7 @@
     {
      "checked_at": "2026-12-17T15:55+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-stifel.icims.com', port=443): Failed to resolve 'careers-stifel.icims.",
-     "fail_streak": 265,
+     "fail_streak": 266,
      "kind": "icims",
      "ok": false
     }
@@ -1433,7 +1433,7 @@
     {
      "checked_at": "2026-12-22T19:08+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://baird.wd1.myworkdayjobs.com/wday/cxs/baird/careers/jobs",
-     "fail_streak": 3,
+     "fail_streak": 4,
      "kind": "workday",
      "ok": false
     }
@@ -1456,7 +1456,7 @@
     {
      "checked_at": "2026-12-17T15:55+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='careers-rcm.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-rcm.icims.com', port=443): Failed to resolve 'careers-rcm.icims.com' ([Er",
-     "fail_streak": 265,
+     "fail_streak": 266,
      "kind": "icims",
      "ok": false
     }
@@ -1478,7 +1478,7 @@
    "sources": [
     {
      "changed_on": "2026-10-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "4e097448fdfc6f38",
      "kind": "page",
@@ -1510,7 +1510,7 @@
    "sources": [
     {
      "changed_on": "2026-11-16",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "0c777a5a0655e82d",
      "kind": "page",
@@ -1544,7 +1544,7 @@
      "changed_on": "2026-11-12",
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dadavidson.com/careers",
-     "fail_streak": 1624,
+     "fail_streak": 1625,
      "hash": "35008f2bdec37641",
      "kind": "page",
      "ok": false,
@@ -1574,7 +1574,7 @@
    "sources": [
     {
      "changed_on": "2026-12-14",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "c22bb2ea411304ae",
      "kind": "page",
@@ -1606,7 +1606,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "141ec77912857372",
      "kind": "page",
@@ -1683,7 +1683,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -1729,7 +1729,7 @@
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "a1796e4274bdc7b2",
      "kind": "page",
@@ -1765,7 +1765,7 @@
     {
      "checked_at": "2026-12-17T15:55+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='careers-captrust.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-captrust.icims.com', port=443): Failed to resolve 'careers-captrust.",
-     "fail_streak": 265,
+     "fail_streak": 266,
      "kind": "icims",
      "ok": false
     }
@@ -1809,7 +1809,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -1832,7 +1832,7 @@
    "sources": [
     {
      "changed_on": "2026-12-08",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "5d4bfdcadd247b38",
      "kind": "page",
@@ -1864,7 +1864,7 @@
    "sources": [
     {
      "changed_on": "2026-12-17",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "9fd1a478bf837470",
      "kind": "page",
@@ -1897,7 +1897,7 @@
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://hightoweradvisors.com/careers",
-     "fail_streak": 1780,
+     "fail_streak": 1781,
      "kind": "page",
      "ok": false,
      "url": "https://hightoweradvisors.com/careers/"
@@ -1926,7 +1926,7 @@
    "sources": [
     {
      "changed_on": "2026-12-16",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "7caf281606def943",
      "kind": "page",
@@ -1958,7 +1958,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "f55ec5ddf4175224",
      "kind": "page",
@@ -1990,7 +1990,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "b0289c771933fd93",
      "kind": "page",
@@ -2024,7 +2024,7 @@
      "changed_on": "2026-12-18",
      "checked_at": "2026-12-21T20:05+00:00",
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.merceradvisors.com/careers/",
-     "fail_streak": 53,
+     "fail_streak": 54,
      "hash": "eb23bf66f40d25ff",
      "kind": "page",
      "ok": false,
@@ -2055,7 +2055,7 @@
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.edelmanfinancialengines.com/careers/",
-     "fail_streak": 1749,
+     "fail_streak": 1750,
      "hash": "2de559024e793a16",
      "kind": "page",
      "ok": false,
@@ -2086,7 +2086,7 @@
     {
      "checked_at": null,
      "error": "RetryError: HTTPSConnectionPool(host='www.fisherinvestments.com', port=443): Max retries exceeded with url: /en-us/careers (Caused by ResponseError('too many 429 error responses'))",
-     "fail_streak": 1691,
+     "fail_streak": 1692,
      "hash": "16e06dfbcded2d35",
      "kind": "page",
      "ok": false,
@@ -2117,7 +2117,7 @@
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.savantwealth.com/careers/",
-     "fail_streak": 1780,
+     "fail_streak": 1781,
      "kind": "page",
      "ok": false,
      "url": "https://www.savantwealth.com/careers/"
@@ -2146,7 +2146,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "e3b0c44298fc1c14",
      "kind": "page",
@@ -2178,7 +2178,7 @@
    "sources": [
     {
      "changed_on": "2026-12-16",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "cc87a7adf8f8f924",
      "kind": "page",
@@ -2217,7 +2217,7 @@
     },
     {
      "changed_on": "2026-12-11",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "5df3e7ed36867a56",
      "kind": "page",
@@ -2226,7 +2226,7 @@
      "url": "https://www.northwesternmutual.com/careers/"
     },
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "smartrecruiters",
      "ok": true
@@ -2255,7 +2255,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -2417,7 +2417,7 @@
    "sources": [
     {
      "changed_on": "2026-12-14",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "8e7fb2c00a7b3f75",
      "kind": "page",
@@ -2453,8 +2453,8 @@
     {
      "changed_on": "2026-10-12",
      "checked_at": "2026-12-17T15:55+00:00",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.principal.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.principal.com', port=443) at 0x7f8ae4853200>, 'Connection to careers.principal.com timed out. (connect timeout=25)'))",
-     "fail_streak": 265,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.principal.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.principal.com', port=443) at 0x7f60d4e07740>, 'Connection to careers.principal.com timed out. (connect timeout=25)'))",
+     "fail_streak": 266,
      "hash": "acdc7df4c9f7f729",
      "kind": "page",
      "links": [
@@ -2487,7 +2487,7 @@
    "sources": [
     {
      "changed_on": "2026-11-14",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "33dd53a57dfdc0e9",
      "kind": "page",
@@ -2546,7 +2546,7 @@
    "open": 1,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -2645,7 +2645,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -2669,10 +2669,9 @@
     {
      "checked_at": "2026-12-19T16:00+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZearlycareers/jobs",
-     "fail_streak": 9,
+     "fail_streak": 10,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     },
     {
      "checked_at": "2026-12-19T16:59+00:00",
@@ -2769,7 +2768,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -2886,7 +2885,7 @@
    "open": 2,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -2908,7 +2907,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "ashby",
      "ok": true
@@ -2931,7 +2930,7 @@
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "71e19765ac0f5f64",
      "kind": "page",
@@ -2963,7 +2962,7 @@
    "sources": [
     {
      "changed_on": "2026-12-17",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "3d066f4f1086bda9",
      "kind": "page",
@@ -2995,7 +2994,7 @@
    "sources": [
     {
      "changed_on": "2026-12-11",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "cb65bd8396b6bd06",
      "kind": "page",
@@ -3029,7 +3028,7 @@
      "changed_on": "2026-12-12",
      "checked_at": "2026-12-12T15:14+00:00",
      "error": "RetryError: HTTPSConnectionPool(host='www.farther.com', port=443): Max retries exceeded with url: /careers (Caused by ResponseError('too many 429 error responses'))",
-     "fail_streak": 504,
+     "fail_streak": 505,
      "hash": "a80f509799c6ad69",
      "kind": "page",
      "ok": false,
@@ -3059,7 +3058,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "20699276eda9f621",
      "kind": "page",
@@ -3118,7 +3117,8 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/external/jobs",
      "fail_streak": 1,
      "kind": "workday",
-     "ok": false
+     "ok": false,
+     "skipped": true
     }
    ],
    "tracks": [
@@ -3160,7 +3160,7 @@
    "open": 4,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -3184,13 +3184,13 @@
     {
      "checked_at": "2026-12-17T15:25+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='canada-english-avisonyoung.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='canada-english-avisonyoung.icims.com', port=443): Failed to resolv",
-     "fail_streak": 266,
+     "fail_streak": 267,
      "kind": "icims",
      "ok": false
     },
     {
      "changed_on": "2026-12-16",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "b9c15214cfd6f08f",
      "kind": "page",
@@ -3222,9 +3222,9 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
-     "hash": "f9c8c821c97556d3",
+     "hash": "f47da16d5aa76f43",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -3254,7 +3254,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "9976a2b742e99485",
      "kind": "page",
@@ -3286,7 +3286,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "84589f5b131fb4b8",
      "kind": "page",
@@ -3318,7 +3318,7 @@
    "sources": [
     {
      "changed_on": "2026-11-02",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "5ab67224d3d6a9ae",
      "kind": "page",
@@ -3350,7 +3350,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "168f2e83705cc6aa",
      "kind": "page",
@@ -3382,9 +3382,9 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
-     "hash": "eeff801950eaaf37",
+     "hash": "86a3d8b10a82a0d7",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -3444,7 +3444,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "1f7276d4addd58b7",
      "kind": "page",
@@ -3499,7 +3499,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "94966d31b4b36566",
      "kind": "page",
@@ -3531,9 +3531,9 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
-     "hash": "6b7a9a824b4d3002",
+     "hash": "5a5779bd3d77e114",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -3563,7 +3563,7 @@
    "sources": [
     {
      "changed_on": "2026-10-20",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "a7f714e53a57778a",
      "kind": "page",
@@ -3595,7 +3595,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "b1a24b6d745f2878",
      "kind": "page",
@@ -3627,7 +3627,7 @@
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "cd39acec357da28b",
      "kind": "page",
@@ -3681,7 +3681,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -3703,7 +3703,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -3725,7 +3725,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -3840,7 +3840,7 @@
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "38583131d0ad1dc6",
      "kind": "page",
@@ -3872,7 +3872,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "93bfd5c9ee7b05c8",
      "kind": "page",
@@ -3907,7 +3907,7 @@
    "sources": [
     {
      "changed_on": "2026-12-15",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "64eec54601f31be9",
      "kind": "page",
@@ -3939,7 +3939,7 @@
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "9ec824d9e4504a10",
      "kind": "page",
@@ -3971,7 +3971,7 @@
    "sources": [
     {
      "changed_on": "2026-12-08",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "4756563a0a91c59c",
      "kind": "page",
@@ -4003,7 +4003,7 @@
    "sources": [
     {
      "changed_on": "2026-11-17",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "1ec480001273eb3c",
      "kind": "page",
@@ -4035,7 +4035,7 @@
    "sources": [
     {
      "changed_on": "2026-12-09",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "6fd46920405041ba",
      "kind": "page",
@@ -4091,7 +4091,7 @@
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.hines.com/careers",
-     "fail_streak": 1780,
+     "fail_streak": 1781,
      "kind": "page",
      "ok": false,
      "url": "https://www.hines.com/careers"
@@ -4121,7 +4121,7 @@
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://tishmanspeyer.com/careers",
-     "fail_streak": 1780,
+     "fail_streak": 1781,
      "kind": "page",
      "ok": false,
      "url": "https://tishmanspeyer.com/careers"
@@ -4150,7 +4150,7 @@
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "c1902c869c2e4d2d",
      "kind": "page",
@@ -4182,7 +4182,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "cee548f047beab10",
      "kind": "page",
@@ -4214,7 +4214,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "e9bb6b110ad5b8fa",
      "kind": "page",
@@ -4248,7 +4248,7 @@
    "open": 1,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -4317,7 +4317,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "62b3c311584508bc",
      "kind": "page",
@@ -4348,7 +4348,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -4371,7 +4371,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "b427a84a541ead9e",
      "kind": "page",
@@ -4405,7 +4405,7 @@
      "changed_on": "2026-10-31",
      "checked_at": "2026-12-22T20:09+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='www.coniferllc.com', port=443): Max retries exceeded with url: /careers/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-     "fail_streak": 2,
+     "fail_streak": 3,
      "hash": "3973e022e93220f9",
      "kind": "page",
      "ok": false,
@@ -4482,7 +4482,7 @@
     {
      "checked_at": "2026-12-19T14:30+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pultegroup.wd1.myworkdayjobs.com/wday/cxs/pultegroup/PGI/jobs",
-     "fail_streak": 68,
+     "fail_streak": 69,
      "kind": "workday",
      "ok": false
     }
@@ -4504,7 +4504,7 @@
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "3794b5109d74bd08",
      "kind": "page",
@@ -4539,7 +4539,7 @@
    "sources": [
     {
      "changed_on": "2026-12-04",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "03446c82900b2f7c",
      "kind": "page",
@@ -4593,7 +4593,7 @@
    "open": 1,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -4638,7 +4638,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -4685,7 +4685,7 @@
     {
      "checked_at": "2026-12-19T16:00+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://essex.wd5.myworkdayjobs.com/wday/cxs/essex/essexcareers/jobs",
-     "fail_streak": 22,
+     "fail_streak": 23,
      "kind": "workday",
      "ok": false
     }
@@ -4706,7 +4706,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -4728,7 +4728,7 @@
    "open": 7,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "ashby",
      "ok": true
@@ -4752,7 +4752,7 @@
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.equityapartments.com/careers",
-     "fail_streak": 1780,
+     "fail_streak": 1781,
      "kind": "page",
      "ok": false,
      "url": "https://www.equityapartments.com/careers"
@@ -4782,7 +4782,7 @@
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://jobs.vivmarkresidential.com/",
-     "fail_streak": 1780,
+     "fail_streak": 1781,
      "kind": "page",
      "ok": false,
      "url": "https://jobs.avalonbay.com/"
@@ -4811,7 +4811,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "a866d2e502e8b5da",
      "kind": "page",
@@ -4843,7 +4843,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "4ed8dcaf2fb4dbea",
      "kind": "page",
@@ -4875,7 +4875,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "ce1dad5fa6207afa",
      "kind": "page",
@@ -4909,7 +4909,7 @@
      "changed_on": "2026-11-05",
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.brixmor.com/careers",
-     "fail_streak": 1639,
+     "fail_streak": 1640,
      "hash": "4464396dbc99c744",
      "kind": "page",
      "ok": false,
@@ -4939,7 +4939,7 @@
    "sources": [
     {
      "changed_on": "2026-12-18",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "f371cda5dd9aa780",
      "kind": "page",
@@ -4971,7 +4971,7 @@
    "sources": [
     {
      "changed_on": "2026-11-09",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "c947dc09613ef55b",
      "kind": "page",
@@ -5003,7 +5003,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "9ae999f5e0b1a542",
      "kind": "page",
@@ -5035,7 +5035,7 @@
    "sources": [
     {
      "changed_on": "2026-11-18",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "58b0515850a35257",
      "kind": "page",
@@ -5066,7 +5066,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "smartrecruiters",
      "ok": true
@@ -5227,7 +5227,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "ashby",
      "ok": true
@@ -5250,7 +5250,7 @@
    "sources": [
     {
      "changed_on": "2026-12-13",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "4550af910fe32e66",
      "kind": "page",
@@ -5284,7 +5284,7 @@
    "sources": [
     {
      "changed_on": "2026-12-16",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "e766fb1808fa4227",
      "kind": "page",
@@ -5316,7 +5316,7 @@
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "8c26a915b40a8c98",
      "kind": "page",
@@ -5348,7 +5348,7 @@
    "sources": [
     {
      "changed_on": "2026-12-11",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "b89931d84d273be3",
      "kind": "page",
@@ -5380,7 +5380,7 @@
    "sources": [
     {
      "changed_on": "2026-11-06",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "4ec41d3212bce4b2",
      "kind": "page",
@@ -5412,7 +5412,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "4f5795b2bec29447",
      "kind": "page",
@@ -5444,7 +5444,7 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "8cd1b5cdf4f80260",
      "kind": "page",
@@ -5475,7 +5475,7 @@
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "kind": "smartrecruiters",
      "ok": true
@@ -5498,7 +5498,7 @@
    "sources": [
     {
      "changed_on": "2026-12-14",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "6426bf53d4af4c11",
      "kind": "page",
@@ -5532,7 +5532,7 @@
    "sources": [
     {
      "changed_on": "2026-11-13",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "699acc8dd3fdd64a",
      "kind": "page",
@@ -5564,7 +5564,7 @@
    "sources": [
     {
      "changed_on": "2026-12-20",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "22f0e3a786349994",
      "kind": "page",
@@ -5596,7 +5596,7 @@
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
      "hash": "bd31b5effb3cdb4c",
      "kind": "page",
@@ -5628,9 +5628,9 @@
    "sources": [
     {
      "changed_on": "2026-12-22",
-     "checked_at": "2026-12-22T21:08+00:00",
+     "checked_at": "2026-12-22T21:38+00:00",
      "fail_streak": 0,
-     "hash": "f4943fd57d93d234",
+     "hash": "6e454183c20d77ef",
      "kind": "page",
      "links": [],
      "ok": true,
