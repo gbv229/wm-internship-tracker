@@ -5,7 +5,7 @@
    "domain": "morganstanley.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Morgan Stanley",
    "open": 4,
    "sources": [
@@ -17,7 +17,7 @@
      "skipped": true
     },
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oleeo",
      "ok": true
@@ -35,19 +35,19 @@
    "domain": "gs.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Goldman Sachs",
    "open": 19,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "goldman",
      "ok": true
     },
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "b2185d4027bab0ae",
      "kind": "page",
@@ -74,12 +74,12 @@
    "domain": "jpmorgan.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "J.P. Morgan",
    "open": 9,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -97,7 +97,7 @@
    "domain": "bankofamerica.com",
    "focus": "mixed",
    "hq": "Charlotte, NC",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Bank of America / Merrill",
    "open": 0,
    "sources": [
@@ -109,7 +109,7 @@
      "skipped": true
     },
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oleeo",
      "ok": true
@@ -133,7 +133,7 @@
    "domain": "wellsfargo.com",
    "focus": "mixed",
    "hq": "San Francisco, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Wells Fargo",
    "open": 0,
    "sources": [
@@ -157,12 +157,12 @@
    "domain": "citi.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Citi (incl. Citi Private Bank)",
    "open": 5,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -180,13 +180,13 @@
    "domain": "ubs.com",
    "focus": "mixed",
    "hq": "Zurich / New York",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "UBS",
    "open": 1,
    "sources": [
     {
      "changed_on": "2026-12-17",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "e450b4eed1c3b55b",
      "kind": "page",
@@ -216,12 +216,12 @@
    "domain": "barclays.com",
    "focus": "mixed",
    "hq": "London / New York",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Barclays",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -245,10 +245,9 @@
     {
      "checked_at": "2026-12-19T13:29+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
-     "fail_streak": 57,
+     "fail_streak": 58,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     }
    ],
    "tracks": [
@@ -262,12 +261,12 @@
    "domain": "rbc.com",
    "focus": "mixed",
    "hq": "Toronto / Minneapolis",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "RBC (incl. RBC Wealth Mgmt & City National)",
    "open": 20,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -292,10 +291,9 @@
     {
      "checked_at": "2026-12-19T13:29+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs",
-     "fail_streak": 62,
+     "fail_streak": 63,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     }
    ],
    "tracks": [
@@ -319,14 +317,16 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/campus/jobs",
      "fail_streak": 163,
      "kind": "workday",
-     "ok": false
+     "ok": false,
+     "skipped": true
     },
     {
      "checked_at": "2026-12-19T13:29+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs",
      "fail_streak": 24,
      "kind": "workday",
-     "ok": false
+     "ok": false,
+     "skipped": true
     }
    ],
    "tracks": [
@@ -349,7 +349,8 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs",
      "fail_streak": 204,
      "kind": "workday",
-     "ok": false
+     "ok": false,
+     "skipped": true
     }
    ],
    "tracks": [
@@ -363,13 +364,13 @@
    "domain": "hsbc.com",
    "focus": "mixed",
    "hq": "London / New York",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "HSBC",
    "open": 1,
    "sources": [
     {
      "changed_on": "2026-11-05",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "b1535a34a2a08213",
      "kind": "page",
@@ -395,15 +396,15 @@
    "domain": "bmo.com",
    "focus": "mixed",
    "hq": "Toronto / Chicago",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "BMO (incl. BMO Private Wealth)",
    "open": 0,
    "sources": [
     {
-     "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "changed_on": "2026-12-22",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
-     "hash": "6841a5af715deefe",
+     "hash": "68c676e661c73798",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -427,7 +428,7 @@
    "domain": "juliusbaer.com",
    "focus": "wealth",
    "hq": "Zurich",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Julius Baer",
    "open": 0,
    "sources": [
@@ -450,12 +451,12 @@
    "domain": "jefferies.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Jefferies (Private Wealth)",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -473,12 +474,12 @@
    "domain": "lazard.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Lazard (Lazard Wealth Management)",
    "open": 4,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -495,13 +496,13 @@
    "domain": "rothschildandco.com",
    "focus": "mixed",
    "hq": "Paris / New York",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Rothschild & Co (Wealth Mgmt)",
    "open": 6,
    "sources": [
     {
      "changed_on": "2026-11-09",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "06b60012b6c24fe0",
      "kind": "page",
@@ -530,13 +531,13 @@
    "domain": "evercore.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Evercore Wealth Management",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "0dea200907df2d4a",
      "kind": "page",
@@ -562,12 +563,12 @@
    "domain": "williamblair.com",
    "focus": "mixed",
    "hq": "Chicago, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "William Blair (Private Wealth)",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -584,7 +585,7 @@
    "domain": "pipersandler.com",
    "focus": "mixed",
    "hq": "Minneapolis, MN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Piper Sandler",
    "open": 0,
    "sources": [
@@ -607,7 +608,7 @@
    "domain": "northerntrust.com",
    "focus": "mixed",
    "hq": "Chicago, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Northern Trust",
    "open": 0,
    "sources": [
@@ -630,12 +631,12 @@
    "domain": "bny.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "BNY (incl. BNY Wealth)",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -652,7 +653,7 @@
    "domain": "bbh.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Brown Brothers Harriman",
    "open": 0,
    "sources": [
@@ -675,7 +676,7 @@
    "domain": "wilmingtontrust.com",
    "focus": "wealth",
    "hq": "Wilmington, DE",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Wilmington Trust",
    "open": 2,
    "sources": [
@@ -698,7 +699,7 @@
    "domain": "fiduciarytrust.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Fiduciary Trust International (Franklin)",
    "open": 0,
    "sources": [
@@ -721,13 +722,13 @@
    "domain": "bessemertrust.com",
    "focus": "wealth",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Bessemer Trust",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-02",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "644a3653a10af16f",
      "kind": "page",
@@ -756,13 +757,13 @@
    "domain": "glenmede.com",
    "focus": "wealth",
    "hq": "Philadelphia, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Glenmede",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-04",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "a80faf67018b0444",
      "kind": "page",
@@ -788,13 +789,13 @@
    "domain": "brownadvisory.com",
    "focus": "wealth",
    "hq": "Baltimore, MD",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Brown Advisory",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-10-27",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "818c23bc88f35d5c",
      "kind": "page",
@@ -822,7 +823,7 @@
    "domain": "firstcitizens.com",
    "focus": "mixed",
    "hq": "Raleigh, NC",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "First Citizens (Wealth)",
    "open": 0,
    "sources": [
@@ -830,7 +831,7 @@
      "changed_on": "2026-10-12",
      "checked_at": "2026-12-17T15:55+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='jobs.firstcitizens.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='jobs.firstcitizens.com', port=443): Read timed out. (read timeout=25)\"))",
-     "fail_streak": 230,
+     "fail_streak": 231,
      "hash": "06049d97cc4f6eab",
      "kind": "page",
      "ok": false,
@@ -854,12 +855,12 @@
    "domain": "pnc.com",
    "focus": "mixed",
    "hq": "Pittsburgh, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "PNC (PNC Private Bank)",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -877,12 +878,12 @@
    "domain": "truist.com",
    "focus": "mixed",
    "hq": "Charlotte, NC",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Truist (Truist Wealth)",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -900,7 +901,7 @@
    "domain": "usbank.com",
    "focus": "mixed",
    "hq": "Minneapolis, MN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "U.S. Bank (Private Wealth)",
    "open": 0,
    "sources": [
@@ -924,7 +925,7 @@
    "domain": "mtb.com",
    "focus": "mixed",
    "hq": "Buffalo, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "M&T Bank (Wealth)",
    "open": 4,
    "sources": [
@@ -955,13 +956,13 @@
    "domain": "citizensbank.com",
    "focus": "mixed",
    "hq": "Providence, RI",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Citizens (Private Wealth)",
    "open": 1,
    "sources": [
     {
      "changed_on": "2026-10-18",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "9467c3cb6a9379c3",
      "kind": "page",
@@ -997,7 +998,8 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fifththird.wd5.myworkdayjobs.com/wday/cxs/fifththird/53careers/jobs",
      "fail_streak": 15,
      "kind": "workday",
-     "ok": false
+     "ok": false,
+     "skipped": true
     }
    ],
    "tracks": [
@@ -1012,7 +1014,7 @@
    "domain": "key.com",
    "focus": "mixed",
    "hq": "Cleveland, OH",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "KeyBank",
    "open": 0,
    "sources": [
@@ -1036,7 +1038,7 @@
    "domain": "huntington.com",
    "focus": "mixed",
    "hq": "Columbus, OH",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Huntington (Private Bank)",
    "open": 1,
    "sources": [
@@ -1060,12 +1062,12 @@
    "domain": "regions.com",
    "focus": "mixed",
    "hq": "Birmingham, AL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Regions (Private Wealth)",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -1083,7 +1085,7 @@
    "domain": "associatedbank.com",
    "focus": "mixed",
    "hq": "Green Bay, WI",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Associated Bank (Private Wealth)",
    "open": 0,
    "sources": [
@@ -1130,13 +1132,13 @@
    "domain": "fultonbank.com",
    "focus": "mixed",
    "hq": "Lancaster, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Fulton Bank (Fulton Private Bank)",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "2eedd4254ed5fcaa",
      "kind": "page",
@@ -1163,13 +1165,13 @@
    "domain": "univest.net",
    "focus": "mixed",
    "hq": "Souderton, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Univest (Wealth)",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "a1fbebb49ab88887",
      "kind": "page",
@@ -1195,13 +1197,13 @@
    "domain": "wsfsbank.com",
    "focus": "mixed",
    "hq": "Wilmington, DE",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "WSFS / Bryn Mawr Trust",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-18",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "b313c5e5d841e2d4",
      "kind": "page",
@@ -1237,10 +1239,9 @@
     {
      "checked_at": "2026-12-21T18:05+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/targeted/jobs",
-     "fail_streak": 11,
+     "fail_streak": 12,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     },
     {
      "checked_at": "2026-12-20T05:31+00:00",
@@ -1269,7 +1270,7 @@
     {
      "checked_at": "2026-12-17T15:55+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='career-schwab.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='career-schwab.icims.com', port=443): Failed to resolve 'career-schwab.icims.com",
-     "fail_streak": 230,
+     "fail_streak": 231,
      "kind": "icims",
      "ok": false
     }
@@ -1285,13 +1286,13 @@
    "domain": "edwardjones.com",
    "focus": "wealth",
    "hq": "St. Louis, MO",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Edward Jones",
    "open": 1,
    "sources": [
     {
      "changed_on": "2026-12-20",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "97d439eb44e3ca92",
      "kind": "page",
@@ -1317,7 +1318,7 @@
    "domain": "raymondjames.com",
    "focus": "wealth",
    "hq": "St. Petersburg, FL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Raymond James",
    "open": 0,
    "sources": [
@@ -1347,7 +1348,7 @@
    "domain": "ameriprise.com",
    "focus": "wealth",
    "hq": "Minneapolis, MN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Ameriprise Financial",
    "open": 0,
    "sources": [
@@ -1370,7 +1371,7 @@
    "domain": "lpl.com",
    "focus": "wealth",
    "hq": "San Diego, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "LPL Financial",
    "open": 3,
    "sources": [
@@ -1407,7 +1408,7 @@
     {
      "checked_at": "2026-12-17T15:55+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-stifel.icims.com', port=443): Failed to resolve 'careers-stifel.icims.",
-     "fail_streak": 230,
+     "fail_streak": 231,
      "kind": "icims",
      "ok": false
     }
@@ -1430,10 +1431,9 @@
     {
      "checked_at": "2026-12-20T06:01+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://baird.wd1.myworkdayjobs.com/wday/cxs/baird/careers/jobs",
-     "fail_streak": 44,
+     "fail_streak": 45,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     }
    ],
    "tracks": [
@@ -1454,7 +1454,7 @@
     {
      "checked_at": "2026-12-17T15:55+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='careers-rcm.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-rcm.icims.com', port=443): Failed to resolve 'careers-rcm.icims.com' ([Er",
-     "fail_streak": 230,
+     "fail_streak": 231,
      "kind": "icims",
      "ok": false
     }
@@ -1470,13 +1470,13 @@
    "domain": "oppenheimer.com",
    "focus": "wealth",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Oppenheimer & Co.",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-10-22",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "4e097448fdfc6f38",
      "kind": "page",
@@ -1502,13 +1502,13 @@
    "domain": "janney.com",
    "focus": "wealth",
    "hq": "Philadelphia, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Janney Montgomery Scott",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-11-16",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "0c777a5a0655e82d",
      "kind": "page",
@@ -1534,7 +1534,7 @@
    "domain": "dadavidson.com",
    "focus": "wealth",
    "hq": "Great Falls, MT",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "D.A. Davidson",
    "open": 0,
    "sources": [
@@ -1542,7 +1542,7 @@
      "changed_on": "2026-11-12",
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dadavidson.com/careers",
-     "fail_streak": 1589,
+     "fail_streak": 1590,
      "hash": "35008f2bdec37641",
      "kind": "page",
      "ok": false,
@@ -1566,13 +1566,13 @@
    "domain": "stephens.com",
    "focus": "mixed",
    "hq": "Little Rock, AR",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Stephens",
    "open": 1,
    "sources": [
     {
      "changed_on": "2026-12-14",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "c22bb2ea411304ae",
      "kind": "page",
@@ -1598,13 +1598,13 @@
    "domain": "hilltopsecurities.com",
    "focus": "mixed",
    "hq": "Dallas, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Hilltop Securities",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "141ec77912857372",
      "kind": "page",
@@ -1630,7 +1630,7 @@
    "domain": "joincambridge.com",
    "focus": "wealth",
    "hq": "Fairfield, IA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Cambridge Investment Research",
    "open": 0,
    "sources": [
@@ -1653,7 +1653,7 @@
    "domain": "osaic.com",
    "focus": "wealth",
    "hq": "Phoenix, AZ",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Osaic",
    "open": 0,
    "sources": [
@@ -1676,12 +1676,12 @@
    "domain": "cetera.com",
    "focus": "wealth",
    "hq": "San Diego, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Cetera Financial Group",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -1698,7 +1698,7 @@
    "domain": "seic.com",
    "focus": "mixed",
    "hq": "Oaks, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "SEI",
    "open": 0,
    "sources": [
@@ -1721,13 +1721,13 @@
    "domain": "creativeplanning.com",
    "focus": "wealth",
    "hq": "Overland Park, KS",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Creative Planning",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "a1796e4274bdc7b2",
      "kind": "page",
@@ -1763,7 +1763,7 @@
     {
      "checked_at": "2026-12-17T15:55+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='careers-captrust.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-captrust.icims.com', port=443): Failed to resolve 'careers-captrust.",
-     "fail_streak": 230,
+     "fail_streak": 231,
      "kind": "icims",
      "ok": false
     }
@@ -1779,7 +1779,7 @@
    "domain": "ceritypartners.com",
    "focus": "wealth",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Cerity Partners",
    "open": 2,
    "sources": [
@@ -1802,12 +1802,12 @@
    "domain": "focusfinancialpartners.com",
    "focus": "wealth",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Focus Financial Partners",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -1824,13 +1824,13 @@
    "domain": "mariner.com",
    "focus": "wealth",
    "hq": "Overland Park, KS",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Mariner",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-08",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "5d4bfdcadd247b38",
      "kind": "page",
@@ -1856,13 +1856,13 @@
    "domain": "cressetcapital.com",
    "focus": "wealth",
    "hq": "Chicago, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Cresset",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-17",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "9fd1a478bf837470",
      "kind": "page",
@@ -1888,14 +1888,14 @@
    "domain": "hightoweradvisors.com",
    "focus": "wealth",
    "hq": "Chicago, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Hightower Advisors",
    "open": 1,
    "sources": [
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://hightoweradvisors.com/careers",
-     "fail_streak": 1745,
+     "fail_streak": 1746,
      "kind": "page",
      "ok": false,
      "url": "https://hightoweradvisors.com/careers/"
@@ -1918,13 +1918,13 @@
    "domain": "wealthenhancement.com",
    "focus": "wealth",
    "hq": "Minneapolis, MN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Wealth Enhancement Group",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-16",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "7caf281606def943",
      "kind": "page",
@@ -1950,15 +1950,15 @@
    "domain": "sanctuarywealth.com",
    "focus": "wealth",
    "hq": "St. Louis, MO",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Sanctuary Wealth",
    "open": 1,
    "sources": [
     {
-     "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "changed_on": "2026-12-22",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
-     "hash": "31f1e3e9fc7e6664",
+     "hash": "f55ec5ddf4175224",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -1982,13 +1982,13 @@
    "domain": "carsongroup.com",
    "focus": "wealth",
    "hq": "Omaha, NE",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Carson Group",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "9b49ccc41f28efe1",
      "kind": "page",
@@ -2014,7 +2014,7 @@
    "domain": "merceradvisors.com",
    "focus": "wealth",
    "hq": "Denver, CO",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Mercer Advisors",
    "open": 0,
    "sources": [
@@ -2022,7 +2022,7 @@
      "changed_on": "2026-12-18",
      "checked_at": "2026-12-21T20:05+00:00",
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.merceradvisors.com/careers/",
-     "fail_streak": 18,
+     "fail_streak": 19,
      "hash": "eb23bf66f40d25ff",
      "kind": "page",
      "ok": false,
@@ -2046,14 +2046,14 @@
    "domain": "edelmanfinancialengines.com",
    "focus": "wealth",
    "hq": "Boston, MA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Edelman Financial Engines",
    "open": 0,
    "sources": [
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.edelmanfinancialengines.com/careers/",
-     "fail_streak": 1714,
+     "fail_streak": 1715,
      "hash": "2de559024e793a16",
      "kind": "page",
      "ok": false,
@@ -2077,14 +2077,14 @@
    "domain": "fisherinvestments.com",
    "focus": "wealth",
    "hq": "Plano, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Fisher Investments",
    "open": 0,
    "sources": [
     {
      "checked_at": null,
      "error": "RetryError: HTTPSConnectionPool(host='www.fisherinvestments.com', port=443): Max retries exceeded with url: /en-us/careers (Caused by ResponseError('too many 429 error responses'))",
-     "fail_streak": 1656,
+     "fail_streak": 1657,
      "hash": "16e06dfbcded2d35",
      "kind": "page",
      "ok": false,
@@ -2108,14 +2108,14 @@
    "domain": "savantwealth.com",
    "focus": "wealth",
    "hq": "Rockford, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Savant Wealth Management",
    "open": 0,
    "sources": [
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.savantwealth.com/careers/",
-     "fail_streak": 1745,
+     "fail_streak": 1746,
      "kind": "page",
      "ok": false,
      "url": "https://www.savantwealth.com/careers/"
@@ -2138,13 +2138,13 @@
    "domain": "dynastyfinancial.com",
    "focus": "wealth",
    "hq": "St. Petersburg, FL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Dynasty Financial Partners",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "e3b0c44298fc1c14",
      "kind": "page",
@@ -2170,13 +2170,13 @@
    "domain": "silvercrestgroup.com",
    "focus": "wealth",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Silvercrest Asset Management",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-16",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "cc87a7adf8f8f924",
      "kind": "page",
@@ -2202,7 +2202,7 @@
    "domain": "northwesternmutual.com",
    "focus": "wealth",
    "hq": "Milwaukee, WI",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Northwestern Mutual",
    "open": 0,
    "sources": [
@@ -2215,7 +2215,7 @@
     },
     {
      "changed_on": "2026-12-11",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "5df3e7ed36867a56",
      "kind": "page",
@@ -2224,7 +2224,7 @@
      "url": "https://www.northwesternmutual.com/careers/"
     },
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "smartrecruiters",
      "ok": true
@@ -2248,12 +2248,12 @@
    "domain": "massmutual.com",
    "focus": "mixed",
    "hq": "Springfield, MA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "MassMutual",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -2271,7 +2271,7 @@
    "domain": "guardianlife.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Guardian Life",
    "open": 0,
    "sources": [
@@ -2294,7 +2294,7 @@
    "domain": "prudential.com",
    "focus": "mixed",
    "hq": "Newark, NJ",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Prudential Financial",
    "open": 0,
    "sources": [
@@ -2317,7 +2317,7 @@
    "domain": "thrivent.com",
    "focus": "mixed",
    "hq": "Minneapolis, MN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Thrivent",
    "open": 2,
    "sources": [
@@ -2340,7 +2340,7 @@
    "domain": "securian.com",
    "focus": "mixed",
    "hq": "St. Paul, MN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Securian Financial",
    "open": 0,
    "sources": [
@@ -2363,7 +2363,7 @@
    "domain": "nationwide.com",
    "focus": "mixed",
    "hq": "Columbus, OH",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Nationwide",
    "open": 0,
    "sources": [
@@ -2386,7 +2386,7 @@
    "domain": "usaa.com",
    "focus": "mixed",
    "hq": "San Antonio, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "USAA",
    "open": 0,
    "sources": [
@@ -2409,13 +2409,13 @@
    "domain": "newyorklife.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "New York Life",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-14",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "8e7fb2c00a7b3f75",
      "kind": "page",
@@ -2451,8 +2451,8 @@
     {
      "changed_on": "2026-10-12",
      "checked_at": "2026-12-17T15:55+00:00",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.principal.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.principal.com', port=443) at 0x7efeea8d25d0>, 'Connection to careers.principal.com timed out. (connect timeout=25)'))",
-     "fail_streak": 230,
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.principal.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.principal.com', port=443) at 0x7f381ae57560>, 'Connection to careers.principal.com timed out. (connect timeout=25)'))",
+     "fail_streak": 231,
      "hash": "acdc7df4c9f7f729",
      "kind": "page",
      "links": [
@@ -2479,13 +2479,13 @@
    "domain": "lincolnfinancial.com",
    "focus": "mixed",
    "hq": "Radnor, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Lincoln Financial",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-11-14",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "33dd53a57dfdc0e9",
      "kind": "page",
@@ -2516,7 +2516,7 @@
    "domain": "vanguard.com",
    "focus": "mixed",
    "hq": "Malvern, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Vanguard",
    "open": 0,
    "sources": [
@@ -2539,12 +2539,12 @@
    "domain": "blackrock.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "BlackRock",
    "open": 1,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -2562,7 +2562,7 @@
    "domain": "alliancebernstein.com",
    "focus": "mixed",
    "hq": "Nashville, TN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "AllianceBernstein (Bernstein Private Wealth)",
    "open": 3,
    "sources": [
@@ -2592,7 +2592,7 @@
    "domain": "troweprice.com",
    "focus": "mixed",
    "hq": "Baltimore, MD",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "T. Rowe Price",
    "open": 0,
    "sources": [
@@ -2615,7 +2615,7 @@
    "domain": "capitalgroup.com",
    "focus": "mixed",
    "hq": "Los Angeles, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Capital Group",
    "open": 0,
    "sources": [
@@ -2638,12 +2638,12 @@
    "domain": "franklintempleton.com",
    "focus": "mixed",
    "hq": "San Mateo, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Franklin Templeton",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -2660,7 +2660,7 @@
    "domain": "invesco.com",
    "focus": "mixed",
    "hq": "Atlanta, GA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Invesco",
    "open": 0,
    "sources": [
@@ -2691,7 +2691,7 @@
    "domain": "nb.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Neuberger Berman (Private Wealth)",
    "open": 0,
    "sources": [
@@ -2714,7 +2714,7 @@
    "domain": "dimensional.com",
    "focus": "mixed",
    "hq": "Austin, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Dimensional Fund Advisors",
    "open": 0,
    "sources": [
@@ -2737,7 +2737,7 @@
    "domain": "wellington.com",
    "focus": "mixed",
    "hq": "Boston, MA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Wellington Management",
    "open": 0,
    "sources": [
@@ -2760,12 +2760,12 @@
    "domain": "statestreet.com",
    "focus": "mixed",
    "hq": "Boston, MA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "State Street",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -2782,7 +2782,7 @@
    "domain": "tiaa.org",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "TIAA / Nuveen",
    "open": 0,
    "sources": [
@@ -2806,7 +2806,7 @@
    "domain": "pimco.com",
    "focus": "mixed",
    "hq": "Newport Beach, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "PIMCO",
    "open": 0,
    "sources": [
@@ -2829,7 +2829,7 @@
    "domain": "blackstone.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Blackstone",
    "open": 5,
    "sources": [
@@ -2853,7 +2853,7 @@
    "domain": "orion.com",
    "focus": "wealth",
    "hq": "Omaha, NE",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Orion",
    "open": 0,
    "sources": [
@@ -2876,12 +2876,12 @@
    "domain": "addepar.com",
    "focus": "wealth",
    "hq": "Mountain View, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Addepar",
    "open": 2,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -2898,12 +2898,12 @@
    "domain": "range.com",
    "focus": "wealth",
    "hq": "McLean, VA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Range",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "ashby",
      "ok": true
@@ -2920,13 +2920,13 @@
    "domain": "wealthfront.com",
    "focus": "wealth",
    "hq": "Palo Alto, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Wealthfront",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "71e19765ac0f5f64",
      "kind": "page",
@@ -2952,13 +2952,13 @@
    "domain": "betterment.com",
    "focus": "wealth",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Betterment",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-17",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "3d066f4f1086bda9",
      "kind": "page",
@@ -2984,13 +2984,13 @@
    "domain": "altruist.com",
    "focus": "wealth",
    "hq": "Los Angeles, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Altruist",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-11",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "cb65bd8396b6bd06",
      "kind": "page",
@@ -3016,7 +3016,7 @@
    "domain": "farther.com",
    "focus": "wealth",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Farther",
    "open": 0,
    "sources": [
@@ -3024,7 +3024,7 @@
      "changed_on": "2026-12-12",
      "checked_at": "2026-12-12T15:14+00:00",
      "error": "RetryError: HTTPSConnectionPool(host='www.farther.com', port=443): Max retries exceeded with url: /careers (Caused by ResponseError('too many 429 error responses'))",
-     "fail_streak": 469,
+     "fail_streak": 470,
      "hash": "a80f509799c6ad69",
      "kind": "page",
      "ok": false,
@@ -3048,13 +3048,13 @@
    "domain": "cbre.com",
    "focus": "real_estate",
    "hq": "Dallas, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "CBRE (incl. Trammell Crow Company)",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "20699276eda9f621",
      "kind": "page",
@@ -3111,10 +3111,9 @@
     {
      "checked_at": "2026-12-20T06:01+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/external/jobs",
-     "fail_streak": 48,
+     "fail_streak": 49,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     }
    ],
    "tracks": [
@@ -3128,7 +3127,7 @@
    "domain": "colliers.com",
    "focus": "real_estate",
    "hq": "Toronto / Seattle",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Colliers",
    "open": 8,
    "sources": [
@@ -3151,12 +3150,12 @@
    "domain": "nmrk.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Newmark",
    "open": 4,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -3173,20 +3172,20 @@
    "domain": "avisonyoung.com",
    "focus": "real_estate",
    "hq": "Toronto / Chicago",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Avison Young",
    "open": 0,
    "sources": [
     {
      "checked_at": "2026-12-17T15:25+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='canada-english-avisonyoung.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='canada-english-avisonyoung.icims.com', port=443): Failed to resolv",
-     "fail_streak": 231,
+     "fail_streak": 232,
      "kind": "icims",
      "ok": false
     },
     {
      "changed_on": "2026-12-16",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "b9c15214cfd6f08f",
      "kind": "page",
@@ -3212,15 +3211,15 @@
    "domain": "marcusmillichap.com",
    "focus": "real_estate",
    "hq": "Calabasas, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Marcus & Millichap",
    "open": 0,
    "sources": [
     {
-     "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "changed_on": "2026-12-22",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
-     "hash": "f9c8c821c97556d3",
+     "hash": "f47da16d5aa76f43",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -3244,13 +3243,13 @@
    "domain": "eastdilsecured.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Eastdil Secured",
    "open": 1,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "9976a2b742e99485",
      "kind": "page",
@@ -3276,13 +3275,13 @@
    "domain": "savills.com",
    "focus": "real_estate",
    "hq": "London / New York",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Savills",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "3636f6c5e8131ee9",
      "kind": "page",
@@ -3308,13 +3307,13 @@
    "domain": "kidder.com",
    "focus": "real_estate",
    "hq": "Seattle, WA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Kidder Mathews",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-11-02",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "5ab67224d3d6a9ae",
      "kind": "page",
@@ -3340,13 +3339,13 @@
    "domain": "lee-associates.com",
    "focus": "real_estate",
    "hq": "Los Angeles, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Lee & Associates",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "168f2e83705cc6aa",
      "kind": "page",
@@ -3372,15 +3371,15 @@
    "domain": "altusgroup.com",
    "focus": "real_estate",
    "hq": "Toronto / New York",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Altus Group (ARGUS)",
    "open": 0,
    "sources": [
     {
-     "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "changed_on": "2026-12-22",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
-     "hash": "292a267a08e2db19",
+     "hash": "1669b34cabf8a45c",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -3404,7 +3403,7 @@
    "domain": "costargroup.com",
    "focus": "real_estate",
    "hq": "Arlington, VA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "CoStar Group",
    "open": 0,
    "sources": [
@@ -3434,13 +3433,13 @@
    "domain": "trepp.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Trepp",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "1f7276d4addd58b7",
      "kind": "page",
@@ -3466,7 +3465,7 @@
    "domain": "walkerdunlop.com",
    "focus": "real_estate",
    "hq": "Bethesda, MD",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Walker & Dunlop",
    "open": 0,
    "sources": [
@@ -3489,13 +3488,13 @@
    "domain": "berkadia.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Berkadia",
    "open": 2,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "a687f2e22b99f2fc",
      "kind": "page",
@@ -3521,15 +3520,15 @@
    "domain": "greystone.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Greystone",
    "open": 0,
    "sources": [
     {
-     "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "changed_on": "2026-12-22",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
-     "hash": "1acbe555e7695bf7",
+     "hash": "6b7a9a824b4d3002",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -3553,13 +3552,13 @@
    "domain": "northmarq.com",
    "focus": "real_estate",
    "hq": "Minneapolis, MN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Northmarq",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-10-20",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "a7f714e53a57778a",
      "kind": "page",
@@ -3585,13 +3584,13 @@
    "domain": "trimont.com",
    "focus": "real_estate",
    "hq": "Atlanta, GA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Trimont",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "b1a24b6d745f2878",
      "kind": "page",
@@ -3617,13 +3616,13 @@
    "domain": "arbor.com",
    "focus": "real_estate",
    "hq": "Uniondale, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Arbor Realty Trust",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "cd39acec357da28b",
      "kind": "page",
@@ -3649,7 +3648,7 @@
    "domain": "fanniemae.com",
    "focus": "mixed",
    "hq": "Washington, DC",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Fannie Mae (Multifamily)",
    "open": 0,
    "sources": [
@@ -3672,12 +3671,12 @@
    "domain": "freddiemac.com",
    "focus": "mixed",
    "hq": "McLean, VA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Freddie Mac (Multifamily)",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -3694,12 +3693,12 @@
    "domain": "capitalone.com",
    "focus": "mixed",
    "hq": "McLean, VA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Capital One (Commercial Real Estate)",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "radancy",
      "ok": true
@@ -3716,12 +3715,12 @@
    "domain": "firstam.com",
    "focus": "mixed",
    "hq": "Santa Ana, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "First American",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "phenom",
      "ok": true
@@ -3738,7 +3737,7 @@
    "domain": "brookfield.com",
    "focus": "mixed",
    "hq": "New York / Toronto",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Brookfield",
    "open": 0,
    "sources": [
@@ -3761,7 +3760,7 @@
    "domain": "pgim.com",
    "focus": "mixed",
    "hq": "Newark, NJ",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "PGIM Real Estate",
    "open": 1,
    "sources": [
@@ -3784,7 +3783,7 @@
    "domain": "aresmgmt.com",
    "focus": "mixed",
    "hq": "Los Angeles / New York",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Ares Management (Real Estate)",
    "open": 0,
    "sources": [
@@ -3807,7 +3806,7 @@
    "domain": "apollo.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Apollo (Real Estate)",
    "open": 0,
    "sources": [
@@ -3830,13 +3829,13 @@
    "domain": "kkr.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "KKR (Real Estate)",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "38583131d0ad1dc6",
      "kind": "page",
@@ -3862,13 +3861,13 @@
    "domain": "starwoodcapital.com",
    "focus": "real_estate",
    "hq": "Miami Beach, FL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Starwood Capital Group",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "93bfd5c9ee7b05c8",
      "kind": "page",
@@ -3897,13 +3896,13 @@
    "domain": "clarionpartners.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Clarion Partners",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-15",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "64eec54601f31be9",
      "kind": "page",
@@ -3929,13 +3928,13 @@
    "domain": "heitman.com",
    "focus": "real_estate",
    "hq": "Chicago, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Heitman",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "9ec824d9e4504a10",
      "kind": "page",
@@ -3961,13 +3960,13 @@
    "domain": "harrisonst.com",
    "focus": "real_estate",
    "hq": "Chicago, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Harrison Street",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-08",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "4756563a0a91c59c",
      "kind": "page",
@@ -3993,13 +3992,13 @@
    "domain": "bridgeig.com",
    "focus": "real_estate",
    "hq": "Salt Lake City, UT",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Bridge Investment Group",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-11-17",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "1ec480001273eb3c",
      "kind": "page",
@@ -4025,13 +4024,13 @@
    "domain": "crowholdings.com",
    "focus": "real_estate",
    "hq": "Dallas, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Crow Holdings",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-09",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "6fd46920405041ba",
      "kind": "page",
@@ -4057,7 +4056,7 @@
    "domain": "linklogistics.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Link Logistics",
    "open": 0,
    "sources": [
@@ -4080,14 +4079,14 @@
    "domain": "hines.com",
    "focus": "real_estate",
    "hq": "Houston, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Hines",
    "open": 0,
    "sources": [
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.hines.com/careers",
-     "fail_streak": 1745,
+     "fail_streak": 1746,
      "kind": "page",
      "ok": false,
      "url": "https://www.hines.com/careers"
@@ -4110,14 +4109,14 @@
    "domain": "tishmanspeyer.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Tishman Speyer",
    "open": 0,
    "sources": [
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://tishmanspeyer.com/careers",
-     "fail_streak": 1745,
+     "fail_streak": 1746,
      "kind": "page",
      "ok": false,
      "url": "https://tishmanspeyer.com/careers"
@@ -4140,13 +4139,13 @@
    "domain": "related.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Related Companies",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "c1902c869c2e4d2d",
      "kind": "page",
@@ -4172,15 +4171,15 @@
    "domain": "lpc.com",
    "focus": "real_estate",
    "hq": "Dallas, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Lincoln Property Company",
    "open": 0,
    "sources": [
     {
-     "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "changed_on": "2026-12-22",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
-     "hash": "355e63a26f7c4a69",
+     "hash": "cee548f047beab10",
      "kind": "page",
      "links": [],
      "ok": true,
@@ -4204,13 +4203,13 @@
    "domain": "greystar.com",
    "focus": "real_estate",
    "hq": "Charleston, SC",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Greystar",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "e9bb6b110ad5b8fa",
      "kind": "page",
@@ -4239,12 +4238,12 @@
    "domain": "cortland.com",
    "focus": "real_estate",
    "hq": "Atlanta, GA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Cortland",
    "open": 1,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -4261,7 +4260,7 @@
    "domain": "gables.com",
    "focus": "real_estate",
    "hq": "Atlanta, GA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Gables Residential",
    "open": 0,
    "sources": [
@@ -4284,7 +4283,7 @@
    "domain": "ryancompanies.com",
    "focus": "real_estate",
    "hq": "Minneapolis, MN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Ryan Companies",
    "open": 7,
    "sources": [
@@ -4307,13 +4306,13 @@
    "domain": "jbgsmith.com",
    "focus": "real_estate",
    "hq": "Bethesda, MD",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "JBG SMITH",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "62b3c311584508bc",
      "kind": "page",
@@ -4339,12 +4338,12 @@
    "domain": "rxr.com",
    "focus": "real_estate",
    "hq": "Uniondale, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "RXR",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -4361,13 +4360,13 @@
    "domain": "morgan-properties.com",
    "focus": "real_estate",
    "hq": "King of Prussia, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Morgan Properties",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "b427a84a541ead9e",
      "kind": "page",
@@ -4393,7 +4392,7 @@
    "domain": "coniferllc.com",
    "focus": "real_estate",
    "hq": "Rochester, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Conifer Realty",
    "open": 0,
    "sources": [
@@ -4401,7 +4400,7 @@
      "changed_on": "2026-10-31",
      "checked_at": "2026-12-22T03:57+00:00",
      "error": "ConnectionError: HTTPSConnectionPool(host='www.coniferllc.com', port=443): Max retries exceeded with url: /careers/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-     "fail_streak": 1,
+     "fail_streak": 2,
      "hash": "3973e022e93220f9",
      "kind": "page",
      "ok": false,
@@ -4425,7 +4424,7 @@
    "domain": "invh.com",
    "focus": "real_estate",
    "hq": "Dallas, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Invitation Homes",
    "open": 1,
    "sources": [
@@ -4448,7 +4447,7 @@
    "domain": "lennar.com",
    "focus": "real_estate",
    "hq": "Miami, FL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Lennar",
    "open": 0,
    "sources": [
@@ -4478,10 +4477,9 @@
     {
      "checked_at": "2026-12-19T14:30+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pultegroup.wd1.myworkdayjobs.com/wday/cxs/pultegroup/PGI/jobs",
-     "fail_streak": 49,
+     "fail_streak": 50,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     }
    ],
    "tracks": [
@@ -4495,13 +4493,13 @@
    "domain": "drhorton.com",
    "focus": "real_estate",
    "hq": "Arlington, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "D.R. Horton",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "3794b5109d74bd08",
      "kind": "page",
@@ -4530,13 +4528,13 @@
    "domain": "prologis.com",
    "focus": "real_estate",
    "hq": "San Francisco, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Prologis",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-04",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "03446c82900b2f7c",
      "kind": "page",
@@ -4562,7 +4560,7 @@
    "domain": "simon.com",
    "focus": "real_estate",
    "hq": "Indianapolis, IN",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Simon Property Group",
    "open": 0,
    "sources": [
@@ -4585,12 +4583,12 @@
    "domain": "bxp.com",
    "focus": "real_estate",
    "hq": "Boston, MA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "BXP (Boston Properties)",
    "open": 1,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -4607,7 +4605,7 @@
    "domain": "realtyincome.com",
    "focus": "real_estate",
    "hq": "San Diego, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Realty Income",
    "open": 1,
    "sources": [
@@ -4630,12 +4628,12 @@
    "domain": "digitalrealty.com",
    "focus": "real_estate",
    "hq": "Austin, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Digital Realty",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "oracle",
      "ok": true
@@ -4652,7 +4650,7 @@
    "domain": "extraspace.com",
    "focus": "real_estate",
    "hq": "Salt Lake City, UT",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Extra Space Storage",
    "open": 0,
    "sources": [
@@ -4682,7 +4680,7 @@
     {
      "checked_at": "2026-12-19T16:00+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://essex.wd5.myworkdayjobs.com/wday/cxs/essex/essexcareers/jobs",
-     "fail_streak": 9,
+     "fail_streak": 10,
      "kind": "workday",
      "ok": false
     }
@@ -4698,12 +4696,12 @@
    "domain": "rexfordindustrial.com",
    "focus": "real_estate",
    "hq": "Los Angeles, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Rexford Industrial",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "greenhouse",
      "ok": true
@@ -4720,12 +4718,12 @@
    "domain": "hudsonpacificproperties.com",
    "focus": "real_estate",
    "hq": "Los Angeles, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Hudson Pacific Properties",
    "open": 7,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "ashby",
      "ok": true
@@ -4742,14 +4740,14 @@
    "domain": "eqr.com",
    "focus": "real_estate",
    "hq": "Chicago, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Equity Residential",
    "open": 0,
    "sources": [
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.equityapartments.com/careers",
-     "fail_streak": 1745,
+     "fail_streak": 1746,
      "kind": "page",
      "ok": false,
      "url": "https://www.equityapartments.com/careers"
@@ -4772,14 +4770,14 @@
    "domain": "avalonbay.com",
    "focus": "real_estate",
    "hq": "Arlington, VA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "AvalonBay",
    "open": 0,
    "sources": [
     {
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://jobs.vivmarkresidential.com/",
-     "fail_streak": 1745,
+     "fail_streak": 1746,
      "kind": "page",
      "ok": false,
      "url": "https://jobs.avalonbay.com/"
@@ -4802,13 +4800,13 @@
    "domain": "vno.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Vornado Realty Trust",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "a866d2e502e8b5da",
      "kind": "page",
@@ -4834,13 +4832,13 @@
    "domain": "slgreen.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "SL Green",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "4ed8dcaf2fb4dbea",
      "kind": "page",
@@ -4866,13 +4864,13 @@
    "domain": "kimcorealty.com",
    "focus": "real_estate",
    "hq": "Jericho, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Kimco Realty",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "ce1dad5fa6207afa",
      "kind": "page",
@@ -4898,7 +4896,7 @@
    "domain": "brixmor.com",
    "focus": "real_estate",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Brixmor Property Group",
    "open": 0,
    "sources": [
@@ -4906,7 +4904,7 @@
      "changed_on": "2026-11-05",
      "checked_at": null,
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.brixmor.com/careers",
-     "fail_streak": 1604,
+     "fail_streak": 1605,
      "hash": "4464396dbc99c744",
      "kind": "page",
      "ok": false,
@@ -4930,13 +4928,13 @@
    "domain": "federalrealty.com",
    "focus": "real_estate",
    "hq": "North Bethesda, MD",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Federal Realty",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-18",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "f371cda5dd9aa780",
      "kind": "page",
@@ -4962,13 +4960,13 @@
    "domain": "brandywinerealty.com",
    "focus": "real_estate",
    "hq": "Philadelphia, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Brandywine Realty Trust",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-11-09",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "c947dc09613ef55b",
      "kind": "page",
@@ -4994,13 +4992,13 @@
    "domain": "welltower.com",
    "focus": "real_estate",
    "hq": "Toledo, OH",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Welltower",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "1a02c0ce4ac71c16",
      "kind": "page",
@@ -5026,13 +5024,13 @@
    "domain": "ventasreit.com",
    "focus": "real_estate",
    "hq": "Chicago, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Ventas",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-11-18",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "58b0515850a35257",
      "kind": "page",
@@ -5058,12 +5056,12 @@
    "domain": "publicstorage.com",
    "focus": "real_estate",
    "hq": "Glendale, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Public Storage",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "smartrecruiters",
      "ok": true
@@ -5080,7 +5078,7 @@
    "domain": "americancentury.com",
    "focus": "mixed",
    "hq": "Kansas City, MO",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "American Century Investments",
    "open": 0,
    "sources": [
@@ -5110,10 +5108,9 @@
     {
      "checked_at": "2026-12-19T15:29+00:00",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://godirect.wd5.myworkdayjobs.com/wday/cxs/godirect/voya_jobs/jobs",
-     "fail_streak": 39,
+     "fail_streak": 40,
      "kind": "workday",
-     "ok": false,
-     "skipped": true
+     "ok": false
     }
    ],
    "tracks": [
@@ -5127,7 +5124,7 @@
    "domain": "corebridgefinancial.com",
    "focus": "mixed",
    "hq": "Houston, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Corebridge Financial",
    "open": 0,
    "sources": [
@@ -5174,7 +5171,7 @@
    "domain": "countryfinancial.com",
    "focus": "mixed",
    "hq": "Bloomington, IL",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "COUNTRY Financial",
    "open": 0,
    "sources": [
@@ -5197,7 +5194,7 @@
    "domain": "firsteagle.com",
    "focus": "mixed",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "First Eagle Investments",
    "open": 0,
    "sources": [
@@ -5220,12 +5217,12 @@
    "domain": "wealth.com",
    "focus": "wealth",
    "hq": "Los Angeles, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Wealth.com",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "ashby",
      "ok": true
@@ -5242,13 +5239,13 @@
    "domain": "pennmutual.com",
    "focus": "mixed",
    "hq": "Malvern, PA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Penn Mutual",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-13",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "4550af910fe32e66",
      "kind": "page",
@@ -5276,13 +5273,13 @@
    "domain": "kestrafinancial.com",
    "focus": "wealth",
    "hq": "Austin, TX",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Kestra Financial",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-16",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "e766fb1808fa4227",
      "kind": "page",
@@ -5308,13 +5305,13 @@
    "domain": "aspiriant.com",
    "focus": "wealth",
    "hq": "Los Angeles, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Aspiriant",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "8c26a915b40a8c98",
      "kind": "page",
@@ -5340,13 +5337,13 @@
    "domain": "pathstone.com",
    "focus": "wealth",
    "hq": "Englewood, NJ",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Pathstone",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-11",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "b89931d84d273be3",
      "kind": "page",
@@ -5372,13 +5369,13 @@
    "domain": "wealthspire.com",
    "focus": "wealth",
    "hq": "New York, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Wealthspire Advisors",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-11-06",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "4ec41d3212bce4b2",
      "kind": "page",
@@ -5404,13 +5401,13 @@
    "domain": "beaconpointe.com",
    "focus": "wealth",
    "hq": "Newport Beach, CA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Beacon Pointe Advisors",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-15",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "c6e83c035a7205c3",
      "kind": "page",
@@ -5436,13 +5433,13 @@
    "domain": "buckinghamstrategicwealth.com",
    "focus": "wealth",
    "hq": "St. Louis, MO",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Buckingham Strategic Wealth",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "f6763a03d8db9afe",
      "kind": "page",
@@ -5468,12 +5465,12 @@
    "domain": "monetagroup.com",
    "focus": "wealth",
    "hq": "St. Louis, MO",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Moneta",
    "open": 0,
    "sources": [
     {
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "kind": "smartrecruiters",
      "ok": true
@@ -5490,13 +5487,13 @@
    "domain": "homrichberg.com",
    "focus": "wealth",
    "hq": "Atlanta, GA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Homrich Berg",
    "open": 1,
    "sources": [
     {
      "changed_on": "2026-12-14",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "6426bf53d4af4c11",
      "kind": "page",
@@ -5524,13 +5521,13 @@
    "domain": "sequoia-financial.com",
    "focus": "wealth",
    "hq": "Akron, OH",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Sequoia Financial Group",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-11-13",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "699acc8dd3fdd64a",
      "kind": "page",
@@ -5556,13 +5553,13 @@
    "domain": "bleakley.com",
    "focus": "wealth",
    "hq": "Fairfield, NJ",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Bleakley Financial Group",
    "open": 0,
    "sources": [
     {
      "changed_on": "2026-12-20",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "22f0e3a786349994",
      "kind": "page",
@@ -5588,13 +5585,13 @@
    "domain": "cnbank.com",
    "focus": "mixed",
    "hq": "Canandaigua, NY",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Canandaigua National Bank (Wealth)",
    "open": 0,
    "sources": [
     {
      "changed_on": null,
-     "checked_at": "2026-12-22T04:36+00:00",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
      "hash": "bd31b5effb3cdb4c",
      "kind": "page",
@@ -5620,15 +5617,15 @@
    "domain": "synovus.com",
    "focus": "mixed",
    "hq": "Columbus, GA",
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "name": "Synovus (Wealth)",
    "open": 0,
    "sources": [
     {
-     "changed_on": "2026-12-21",
-     "checked_at": "2026-12-22T04:36+00:00",
+     "changed_on": "2026-12-22",
+     "checked_at": "2026-12-22T05:06+00:00",
      "fail_streak": 0,
-     "hash": "f768e4374528570f",
+     "hash": "905f9a8e09dce1cb",
      "kind": "page",
      "links": [],
      "ok": true,
