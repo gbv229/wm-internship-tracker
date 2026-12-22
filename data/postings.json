@@ -2723,48 +2723,6 @@
    "deadline": null,
    "deadline_evidence": null,
    "detail_at": "2026-12-20",
-   "first_seen": "2026-12-06",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Cushman & Wakefield|eic intern",
-   "group_title": "EIC Intern",
-   "hide": null,
-   "id": "wd:cw:R344233-1",
-   "last_seen": "2026-12-20",
-   "level": "Undergraduate",
-   "location": "Indianapolis, Indiana, USA",
-   "misses": 1,
-   "pay": "$17–$20/hr",
-   "posted": "2026-12-05",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "IN"
-   ],
-   "status": "open",
-   "title": "EIC Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Indianapolis-Indiana-USA/EIC-Intern_R344233-1",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Cushman & Wakefield",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-20",
    "first_seen": "2026-10-08",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -3280,48 +3238,6 @@
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Toronto-Ontario-Canada/EIC-Research-Intern_R345827",
    "v": 11,
    "weeks": 12,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Cushman & Wakefield",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-18",
-   "first_seen": "2026-12-18",
-   "function": "Real Estate (general)",
-   "gpa": "3.0+",
-   "group": "Cushman & Wakefield|eic spring intern",
-   "group_title": "EIC Spring Intern",
-   "hide": null,
-   "id": "wd:cw:R346054",
-   "last_seen": "2026-12-20",
-   "level": "Undergraduate",
-   "location": "Dallas, Texas, USA",
-   "misses": 1,
-   "pay": "$21–$25/hr",
-   "posted": "2026-12-18",
-   "region": "US",
-   "regions": [
-    "Southwest"
-   ],
-   "season": "Spring 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "TX"
-   ],
-   "status": "open",
-   "title": "EIC Spring Intern, Dallas",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Dallas-Texas-USA/EIC-Spring-Intern--Dallas_R346054",
-   "v": 11,
-   "weeks": null,
    "work_mode": null
   },
   {
@@ -5896,132 +5812,6 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Diego-CA/Leasing-Summer-2027-Internship---San-Diego--CA_REQ540050",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-18",
-   "first_seen": "2026-10-09",
-   "function": "Leasing / Brokerage",
-   "gpa": null,
-   "group": "JLL|leasing summer 2027 internship",
-   "group_title": "Leasing Summer 2027 Internship",
-   "hide": null,
-   "id": "wd:jll:REQ540027",
-   "last_seen": "2026-12-19",
-   "level": "Undergraduate",
-   "location": "San Francisco, CA",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-18",
-   "region": "US",
-   "regions": [
-    "West"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "CA"
-   ],
-   "status": "open",
-   "title": "Leasing Summer 2027 Internship - San Francisco, CA",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Leasing-Summer-2027-Internship---San-Francisco--CA_REQ540027",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-17",
-   "first_seen": "2026-10-09",
-   "function": "Leasing / Brokerage",
-   "gpa": null,
-   "group": "JLL|leasing summer 2027 internship walnut creek",
-   "group_title": "Leasing Summer 2027 Internship - Walnut Creek",
-   "hide": null,
-   "id": "wd:jll:REQ540030",
-   "last_seen": "2026-12-19",
-   "level": "Undergraduate",
-   "location": "Walnut Creek, CA",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-17",
-   "region": "US",
-   "regions": [
-    "West"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "CA"
-   ],
-   "status": "open",
-   "title": "Leasing Summer 2027 Internship - Walnut Creek, CA",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Walnut-Creek-CA/Leasing-Summer-2027-Internship---Walnut-Creek--CA_REQ540030",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-18",
-   "first_seen": "2026-10-20",
-   "function": "Asset / Property Management",
-   "gpa": null,
-   "group": "JLL|operations summer 2027 internship cambridge",
-   "group_title": "Operations Summer 2027 Internship – Cambridge",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:jll:REQ541934",
-   "last_seen": "2026-12-19",
-   "level": "Undergraduate",
-   "location": "Cambridge, MA",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-18",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "MA"
-   ],
-   "status": "open",
-   "title": "Operations Summer 2027 Internship – Cambridge, MA",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Cambridge-MA/Operations-Summer-2027-Internship---Cambridge--MA_REQ541934",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -18239,6 +18029,49 @@
   {
    "class_evidence": null,
    "classes": [],
+   "closed_on": "2026-12-22",
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-20",
+   "first_seen": "2026-12-06",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Cushman & Wakefield|eic intern",
+   "group_title": "EIC Intern",
+   "hide": null,
+   "id": "wd:cw:R344233-1",
+   "last_seen": "2026-12-20",
+   "level": "Undergraduate",
+   "location": "Indianapolis, Indiana, USA",
+   "misses": 2,
+   "pay": "$17–$20/hr",
+   "posted": "2026-12-05",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "IN"
+   ],
+   "status": "closed",
+   "title": "EIC Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Indianapolis-Indiana-USA/EIC-Intern_R344233-1",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "closed_on": "2026-12-18",
    "company": "Cushman & Wakefield",
    "company_type": "CRE Services & Brokerage",
@@ -19187,6 +19020,49 @@
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Saint-Louis-Missouri-USA/EIC-Operations-Intern_R333466",
    "v": 9,
    "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-22",
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "function": "Real Estate (general)",
+   "gpa": "3.0+",
+   "group": "Cushman & Wakefield|eic spring intern",
+   "group_title": "EIC Spring Intern",
+   "hide": null,
+   "id": "wd:cw:R346054",
+   "last_seen": "2026-12-20",
+   "level": "Undergraduate",
+   "location": "Dallas, Texas, USA",
+   "misses": 2,
+   "pay": "$21–$25/hr",
+   "posted": "2026-12-18",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Spring 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "EIC Spring Intern, Dallas",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Dallas-Texas-USA/EIC-Spring-Intern--Dallas_R346054",
+   "v": 11,
+   "weeks": null,
    "work_mode": null
   },
   {
@@ -30080,6 +29956,49 @@
   {
    "class_evidence": null,
    "classes": [],
+   "closed_on": "2026-12-22",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-10-09",
+   "function": "Leasing / Brokerage",
+   "gpa": null,
+   "group": "JLL|leasing summer 2027 internship",
+   "group_title": "Leasing Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ540027",
+   "last_seen": "2026-12-19",
+   "level": "Undergraduate",
+   "location": "San Francisco, CA",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-18",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "CA"
+   ],
+   "status": "closed",
+   "title": "Leasing Summer 2027 Internship - San Francisco, CA",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Leasing-Summer-2027-Internship---San-Francisco--CA_REQ540027",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "closed_on": "2026-12-08",
    "company": "JLL",
    "company_type": "CRE Services & Brokerage",
@@ -30116,6 +30035,49 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Seattle-WA/Leasing-Summer-2027-Internship---Seattle--WA_REQ540037",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-22",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-17",
+   "first_seen": "2026-10-09",
+   "function": "Leasing / Brokerage",
+   "gpa": null,
+   "group": "JLL|leasing summer 2027 internship walnut creek",
+   "group_title": "Leasing Summer 2027 Internship - Walnut Creek",
+   "hide": null,
+   "id": "wd:jll:REQ540030",
+   "last_seen": "2026-12-19",
+   "level": "Undergraduate",
+   "location": "Walnut Creek, CA",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-17",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "CA"
+   ],
+   "status": "closed",
+   "title": "Leasing Summer 2027 Internship - Walnut Creek, CA",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Walnut-Creek-CA/Leasing-Summer-2027-Internship---Walnut-Creek--CA_REQ540030",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -30247,6 +30209,49 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Austin-TX/Office-Leasing-Summer-2027-Internship---Austin--Texas_REQ539563",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-22",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-18",
+   "first_seen": "2026-10-20",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "JLL|operations summer 2027 internship cambridge",
+   "group_title": "Operations Summer 2027 Internship – Cambridge",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:jll:REQ541934",
+   "last_seen": "2026-12-19",
+   "level": "Undergraduate",
+   "location": "Cambridge, MA",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-18",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "MA"
+   ],
+   "status": "closed",
+   "title": "Operations Summer 2027 Internship – Cambridge, MA",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Cambridge-MA/Operations-Summer-2027-Internship---Cambridge--MA_REQ541934",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
