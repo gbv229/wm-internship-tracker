@@ -917,52 +917,6 @@
    "group": "Baird|internship private wealth management",
    "group_title": "Internship – Private Wealth Management",
    "hide": null,
-   "id": "wd:baird:R20261220",
-   "last_seen": "2026-12-23",
-   "level": "Undergraduate",
-   "location": "UT-Salt Lake City",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-23",
-   "region": "",
-   "regions": [
-    "West"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "UT"
-   ],
-   "status": "open",
-   "title": "Internship – Private Wealth Management (Salt Lake City, UT Summer 2027)",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://baird.wd1.myworkdayjobs.com/careers/job/UT-Salt-Lake-City/Internship---Private-Wealth-Management--Salt-Lake-City--UT-Summer-2027-_R20261220",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "- Anticipated graduation date of December 2027 or later",
-   "classes": [
-    2028,
-    2029,
-    2030
-   ],
-   "company": "Baird",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-23",
-   "first_seen": "2026-10-26",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Baird|internship private wealth management",
-   "group_title": "Internship – Private Wealth Management",
-   "hide": null,
    "id": "wd:baird:R20261218-1",
    "last_seen": "2026-12-24",
    "level": "Undergraduate",
@@ -10167,46 +10121,6 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-23",
-   "first_seen": "2026-11-19",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000192909",
-   "last_seen": "2026-12-24",
-   "level": "Undergraduate",
-   "location": "MONTRÉAL, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-12-21",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-24",
    "first_seen": "2026-11-24",
    "function": "Advisory / Client Service",
@@ -10279,6 +10193,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-23",
+   "first_seen": "2026-11-19",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000192909",
+   "last_seen": "2026-12-24",
+   "level": "Undergraduate",
+   "location": "MONTRÉAL, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-21",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -13235,6 +13189,53 @@
     "wealth"
    ],
    "url": "https://baird.wd1.myworkdayjobs.com/careers/job/PA-Canonsburg/Internship---Private-Wealth-Management--Pittsburgh-South-Hills--PA-Summer-2027-_R20261019-1",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Anticipated graduation date of December 2027 or later",
+   "classes": [
+    2028,
+    2029,
+    2030
+   ],
+   "closed_on": "2026-12-24",
+   "company": "Baird",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-23",
+   "first_seen": "2026-10-26",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Baird|internship private wealth management",
+   "group_title": "Internship – Private Wealth Management",
+   "hide": null,
+   "id": "wd:baird:R20261220",
+   "last_seen": "2026-12-23",
+   "level": "Undergraduate",
+   "location": "UT-Salt Lake City",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-23",
+   "region": "",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "UT"
+   ],
+   "status": "closed",
+   "title": "Internship – Private Wealth Management (Salt Lake City, UT Summer 2027)",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://baird.wd1.myworkdayjobs.com/careers/job/UT-Salt-Lake-City/Internship---Private-Wealth-Management--Salt-Lake-City--UT-Summer-2027-_R20261220",
    "v": 11,
    "weeks": null,
    "work_mode": null
