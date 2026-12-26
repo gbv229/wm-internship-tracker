@@ -4303,46 +4303,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Greystar",
-   "company_type": "Developer & Operator",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-25",
-   "first_seen": "2026-11-20",
-   "function": "Asset / Property Management",
-   "gpa": null,
-   "group": "Greystar|intern property management diemen",
-   "group_title": "Intern - Property Management Diemen",
-   "hide": "Outside the US",
-   "id": "br:1807bcdc8db816",
-   "last_seen": "2026-12-25",
-   "level": "Undergraduate",
-   "location": "",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-20",
-   "region": "International",
-   "regions": [
-    "International"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "browser",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Intern - Property Management Diemen, Netherlands",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jobs.greystar.com/job/diemen/intern-property-management/35302/103429120224",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": "Expected to graduate between November 2027 and July 2028",
    "classes": [
     2028
@@ -11298,7 +11258,7 @@
    "company_type": "Private Bank & Trust",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-17",
+   "detail_at": null,
    "first_seen": "2026-11-06",
    "function": "Wealth Management",
    "gpa": null,
@@ -11306,12 +11266,12 @@
    "group_title": "GCM Intern",
    "hide": "Outside the US",
    "id": "wd:mtb:R91264",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-25",
    "level": "Undergraduate",
    "location": "Dublin, Ireland",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-17",
+   "posted": "2026-11-25",
    "region": "International",
    "regions": [
     "International"
@@ -11338,7 +11298,7 @@
    "company_type": "Private Bank & Trust",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-17",
+   "detail_at": null,
    "first_seen": "2026-11-06",
    "function": "Wealth Management",
    "gpa": null,
@@ -11346,12 +11306,12 @@
    "group_title": "GCM Intern",
    "hide": "Outside the US",
    "id": "wd:mtb:R91263",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-25",
    "level": "Undergraduate",
    "location": "Dublin, Ireland",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-17",
+   "posted": "2026-11-25",
    "region": "International",
    "regions": [
     "International"
@@ -24845,6 +24805,47 @@
    "v": 11,
    "weeks": 10,
    "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-25",
+   "company": "Greystar",
+   "company_type": "Developer & Operator",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-25",
+   "first_seen": "2026-11-20",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "Greystar|intern property management diemen",
+   "group_title": "Intern - Property Management Diemen",
+   "hide": "Outside the US",
+   "id": "br:1807bcdc8db816",
+   "last_seen": "2026-12-25",
+   "level": "Undergraduate",
+   "location": "",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-20",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "browser",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "Intern - Property Management Diemen, Netherlands",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jobs.greystar.com/job/diemen/intern-property-management/35302/103429120224",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
   },
   {
    "class_evidence": null,
