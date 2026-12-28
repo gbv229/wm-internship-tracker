@@ -3321,7 +3321,7 @@
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-25",
+   "detail_at": "2026-12-28",
    "first_seen": "2026-10-28",
    "function": "Investments",
    "gpa": null,
@@ -3329,13 +3329,13 @@
    "group_title": "Intern, Investor Center",
    "hide": null,
    "id": "wd:fmr:2135876",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "level": "Undergraduate",
    "location": "Boston, MA",
    "misses": 0,
    "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
    "pay": "$20–$32/hr",
-   "posted": "2026-11-25",
+   "posted": "2026-11-28",
    "region": "US",
    "regions": [
     "Northeast"
@@ -3368,7 +3368,54 @@
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-25",
+   "detail_at": null,
+   "first_seen": "2026-10-28",
+   "function": "Investments",
+   "gpa": null,
+   "group": "Fidelity Investments|intern investor center northern new england",
+   "group_title": "Intern, Investor Center - Northern New England",
+   "hide": null,
+   "id": "wd:fmr:2118153",
+   "last_seen": "2026-12-28",
+   "level": "Undergraduate",
+   "location": "152 Endicott Street, Danvers MA",
+   "misses": 0,
+   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
+   "pay": null,
+   "posted": "2026-11-28",
+   "region": "",
+   "regions": [
+    "Northeast"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MA"
+   ],
+   "status": "open",
+   "title": "Intern, Investor Center - Northern New England",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/152-Endicott-Street-Danvers-MA/Intern--Investor-Center---Northern-New-England_2118153",
+   "v": 11,
+   "verified": "2026-10-28",
+   "verified_source": "Posting text, checked by hand 2026-10-28",
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
+   "classes": [
+    2028
+   ],
+   "company": "Fidelity Investments",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": null,
    "first_seen": "2026-10-28",
    "function": "Investments",
    "gpa": null,
@@ -3376,13 +3423,13 @@
    "group_title": "Intern, Investor Center - Winter Park",
    "hide": null,
    "id": "wd:fmr:2135952-1",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "level": "Undergraduate",
    "location": "900 North Orlando Ave, Winter Park FL",
    "misses": 0,
    "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
    "pay": null,
-   "posted": "2026-11-25",
+   "posted": "2026-11-28",
    "region": "",
    "regions": [
     "Southeast"
@@ -3403,8 +3450,8 @@
    "v": 11,
    "verified": "2026-10-28",
    "verified_source": "Posting text, checked by hand 2026-10-28",
-   "weeks": 10,
-   "work_mode": "On-site"
+   "weeks": null,
+   "work_mode": null
   },
   {
    "class_evidence": null,
@@ -20469,54 +20516,6 @@
    "verified_source": "Posting text, checked by hand 2026-10-28",
    "weeks": 10,
    "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
-   "classes": [
-    2028
-   ],
-   "closed_on": "2026-12-27",
-   "company": "Fidelity Investments",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-25",
-   "first_seen": "2026-10-28",
-   "function": "Investments",
-   "gpa": null,
-   "group": "Fidelity Investments|intern investor center northern new england",
-   "group_title": "Intern, Investor Center - Northern New England",
-   "hide": null,
-   "id": "wd:fmr:2118153",
-   "last_seen": "2026-12-27",
-   "level": "Undergraduate",
-   "location": "152 Endicott Street, Danvers MA",
-   "misses": 0,
-   "note": "10-week summer internship (June 7 – Aug 13, 2027) for students in their junior year.",
-   "pay": "$20–$32/hr",
-   "posted": "2026-11-25",
-   "region": "",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2025",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MA"
-   ],
-   "status": "closed",
-   "title": "Intern, Investor Center - Northern New England",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/152-Endicott-Street-Danvers-MA/Intern--Investor-Center---Northern-New-England_2118153",
-   "v": 11,
-   "verified": "2026-10-28",
-   "verified_source": "Posting text, checked by hand 2026-10-28",
-   "weeks": 10,
-   "work_mode": "Remote"
   },
   {
    "class_evidence": "Confirmed by hand (Posting text, checked by hand 2026-10-28).",
