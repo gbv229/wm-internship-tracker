@@ -4774,47 +4774,45 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Rising senior pursuing their Bachelor's or master's degree in finance, Real Estate, Economics, Mathematics, or a related field",
-   "classes": [
-    2028
-   ],
+   "class_evidence": null,
+   "classes": [],
    "company": "Invitation Homes",
    "company_type": "Developer & Operator",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "function": "Asset / Property Management",
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "function": "Development / Construction",
    "gpa": null,
-   "group": "Invitation Homes|intern asset management",
-   "group_title": "Intern, Asset Management",
+   "group": "Invitation Homes|intern real estate development",
+   "group_title": "Intern, Real Estate Development",
    "hide": null,
-   "id": "wd:invitationhomes:R6140",
-   "last_seen": "2026-12-20",
+   "id": "wd:invitationhomes:R6064",
+   "last_seen": "2026-12-29",
    "level": "Undergraduate",
-   "location": "Dallas, TX- HQ",
-   "misses": 1,
+   "location": "Atlanta - ResiBuilt",
+   "misses": 0,
    "pay": "$18–$31/hr",
-   "posted": "2026-12-18",
+   "posted": "2026-12-24",
    "region": "US",
    "regions": [
-    "Southwest"
+    "Southeast"
    ],
-   "season": "Summer 2027",
-   "season_inferred": true,
+   "season": null,
+   "season_inferred": false,
    "source": "workday",
    "sponsorship": null,
    "states": [
-    "TX"
+    "GA"
    ],
    "status": "open",
-   "title": "Intern, Asset Management",
+   "title": "Intern, Real Estate Development",
    "tracks": [
     "real_estate"
    ],
-   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Intern--Asset-Management_R6140",
+   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Atlanta---ResiBuilt/Intern--Real-Estate-Development_R6064",
    "v": 11,
-   "weeks": 10,
+   "weeks": null,
    "work_mode": null
   },
   {
@@ -10107,6 +10105,46 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-11-19",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000192909",
+   "last_seen": "2026-12-29",
+   "level": "Undergraduate",
+   "location": "MONTRÉAL, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-21",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
    "detail_at": "2026-12-27",
    "first_seen": "2026-11-24",
    "function": "Advisory / Client Service",
@@ -10179,46 +10217,6 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-29",
-   "first_seen": "2026-11-19",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000192909",
-   "last_seen": "2026-12-29",
-   "level": "Undergraduate",
-   "location": "MONTRÉAL, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-12-21",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -25821,6 +25819,51 @@
    "v": 11,
    "verified": "2026-10-28",
    "verified_source": "Posting text, checked by hand 2026-10-28",
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Rising senior pursuing their Bachelor's or master's degree in finance, Real Estate, Economics, Mathematics, or a related field",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-29",
+   "company": "Invitation Homes",
+   "company_type": "Developer & Operator",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "Invitation Homes|intern asset management",
+   "group_title": "Intern, Asset Management",
+   "hide": null,
+   "id": "wd:invitationhomes:R6140",
+   "last_seen": "2026-12-20",
+   "level": "Undergraduate",
+   "location": "Dallas, TX- HQ",
+   "misses": 2,
+   "pay": "$18–$31/hr",
+   "posted": "2026-12-18",
+   "region": "US",
+   "regions": [
+    "Southwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "TX"
+   ],
+   "status": "closed",
+   "title": "Intern, Asset Management",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Intern--Asset-Management_R6140",
+   "v": 11,
    "weeks": 10,
    "work_mode": null
   },
