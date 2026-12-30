@@ -5403,7 +5403,7 @@
    "last_seen": "2026-12-29",
    "level": "Undergraduate",
    "location": "Andover, MA",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-28",
    "region": "US",
@@ -5468,6 +5468,51 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Facilities-Management-Summer-2027-Internship---Brooklyn--NY_REQ555035",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Actively pursuing a bachelor’s degree with 2-3 years completed.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "JLL|facilities management summer 2027 internship",
+   "group_title": "Facilities Management Summer 2027 Internship",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:jll:REQ555038",
+   "last_seen": "2026-12-29",
+   "level": "Undergraduate",
+   "location": "New York, NY",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-30",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "NY"
+   ],
+   "status": "open",
+   "title": "Facilities Management Summer 2027 Internship - Jersey City, NJ",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Facilities-Management-Summer-2027-Internship---Jersey-City--NJ_REQ555038",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -5604,6 +5649,51 @@
    "work_mode": "On-site"
   },
   {
+   "class_evidence": "- Actively pursuing a bachelor’s degree, with 2 to 3 years completed majoring in EHS, Business, Sustainability, Construction Management or related field is desired.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "JLL|integrated account services administrator hsse summer 2027 internship",
+   "group_title": "Integrated Account Services Administrator – HSSE Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ556123",
+   "last_seen": "2026-12-29",
+   "level": "Undergraduate",
+   "location": "New York, NY",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-30",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "NY"
+   ],
+   "status": "open",
+   "title": "Integrated Account Services (IAS) Administrator – HSSE Summer 2027 Internship - New York, NY",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Integrated-Account-Services--IAS--Administrator---HSSE-Summer-2027-Internship---New-York--NY_REQ556123",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
    "class_evidence": null,
    "classes": [],
    "company": "JLL",
@@ -5621,7 +5711,7 @@
    "last_seen": "2026-12-29",
    "level": "Undergraduate",
    "location": "Mumbai, MH",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-12-29",
    "region": "International",
@@ -5703,7 +5793,7 @@
    "last_seen": "2026-12-29",
    "level": "Undergraduate",
    "location": "Sacramento, CA",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-28",
    "region": "US",
@@ -5900,6 +5990,51 @@
     "real_estate"
    ],
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/JERSEY-CITY-NJ/PDS-Summer-2027-Internship---New-Jersey--NJ_REQ549749",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- Actively pursuing a bachelor's degree, with 2-3 years completed, majoring in Business or Engineering.",
+   "classes": [
+    2028,
+    2029
+   ],
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "JLL|pds summer 2027 internship",
+   "group_title": "PDS Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ555044",
+   "last_seen": "2026-12-29",
+   "level": "Undergraduate",
+   "location": "New York, NY",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-30",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "NY"
+   ],
+   "status": "open",
+   "title": "PDS Summer 2027 Internship - New York, NY",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/PDS-Summer-2027-Internship---New-York--NY_REQ555044",
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
@@ -6105,7 +6240,7 @@
    "last_seen": "2026-12-29",
    "level": "Undergraduate",
    "location": "Chicago, IL",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-28",
    "region": "US",
@@ -6281,7 +6416,7 @@
    "last_seen": "2026-12-29",
    "level": "Undergraduate",
    "location": "San Francisco, CA",
-   "misses": 0,
+   "misses": 1,
    "pay": null,
    "posted": "2026-11-28",
    "region": "US",
