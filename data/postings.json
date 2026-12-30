@@ -1212,9 +1212,9 @@
    "classes": [],
    "company": "Blackstone",
    "company_type": "Asset Manager",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": null,
+   "deadline": "2026-10-30",
+   "deadline_evidence": "- Applications will close on Friday 30 October 2026",
+   "detail_at": "2026-12-30",
    "first_seen": "2026-10-08",
    "function": "Wealth Management",
    "gpa": null,
@@ -1244,7 +1244,7 @@
    ],
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183",
    "v": 11,
-   "weeks": null,
+   "weeks": 10,
    "work_mode": null
   },
   {
@@ -1292,9 +1292,9 @@
    "classes": [],
    "company": "Blackstone",
    "company_type": "Asset Manager",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": null,
+   "deadline": "2026-10-20",
+   "deadline_evidence": "- Applications will close on Friday 3 0 October 202 6",
+   "detail_at": "2026-12-30",
    "first_seen": "2026-10-08",
    "function": "Capital Markets / Investment Sales",
    "gpa": null,
@@ -1324,7 +1324,7 @@
    ],
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Partners-Summer-Analyst---Acquisitions--Asset-Management--Capital-Markets-and-Core---London-_43155",
    "v": 11,
-   "weeks": null,
+   "weeks": 10,
    "work_mode": null
   },
   {
@@ -1368,13 +1368,13 @@
    "work_mode": null
   },
   {
-   "class_evidence": null,
+   "class_evidence": "- Anticipated graduation date: Fall 2027- Spring 2028",
    "classes": [],
    "company": "Blackstone",
    "company_type": "Asset Manager",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-30",
    "first_seen": "2026-12-01",
    "function": "Acquisitions / Investments",
    "gpa": null,
@@ -1386,7 +1386,7 @@
    "level": "Graduate/MBA",
    "location": "New York",
    "misses": 0,
-   "pay": null,
+   "pay": "$77–$77/hr (≈ $160k–$160k/yr)",
    "posted": "2026-12-01",
    "region": "US",
    "regions": [
@@ -1406,17 +1406,19 @@
    ],
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Summer-Associate---Real-Estate-Portfolio-Management--Insights---Reporting-_46577",
    "v": 11,
-   "weeks": null,
+   "weeks": 10,
    "work_mode": null
   },
   {
-   "class_evidence": null,
-   "classes": [],
+   "class_evidence": "- Anticipated graduation date: December 2028-May 2029",
+   "classes": [
+    2029
+   ],
    "company": "Blackstone",
    "company_type": "Asset Manager",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-30",
    "first_seen": "2026-12-30",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -1428,7 +1430,7 @@
    "level": "Undergraduate",
    "location": "New York",
    "misses": 0,
-   "pay": null,
+   "pay": "$53–$53/hr (≈ $110k–$110k/yr)",
    "posted": "2026-12-30",
    "region": "US",
    "regions": [
@@ -1448,17 +1450,19 @@
    ],
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Real-Estate-Core--Summer-Analyst_46952",
    "v": 11,
-   "weeks": null,
+   "weeks": 10,
    "work_mode": null
   },
   {
-   "class_evidence": null,
-   "classes": [],
+   "class_evidence": "- Anticipated graduation date: December 2028-May 2029",
+   "classes": [
+    2029
+   ],
    "company": "Blackstone",
    "company_type": "Asset Manager",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-30",
    "first_seen": "2026-12-30",
    "function": "Capital Markets / Investment Sales",
    "gpa": null,
@@ -1470,7 +1474,7 @@
    "level": "Undergraduate",
    "location": "New York",
    "misses": 0,
-   "pay": null,
+   "pay": "$53–$53/hr (≈ $110k–$110k/yr)",
    "posted": "2026-12-30",
    "region": "US",
    "regions": [
@@ -1490,17 +1494,20 @@
    ],
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst_46886",
    "v": 11,
-   "weeks": null,
+   "weeks": 10,
    "work_mode": null
   },
   {
-   "class_evidence": null,
-   "classes": [],
+   "class_evidence": "- Anticipated graduation date: Fall 2028 – Spring 2029",
+   "classes": [
+    2028,
+    2029
+   ],
    "company": "Blackstone",
    "company_type": "Asset Manager",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": null,
+   "detail_at": "2026-12-30",
    "first_seen": "2026-12-30",
    "function": "Real Estate (general)",
    "gpa": null,
@@ -1512,7 +1519,7 @@
    "level": "Undergraduate",
    "location": "New York",
    "misses": 0,
-   "pay": null,
+   "pay": "$53–$53/hr (≈ $110k–$110k/yr)",
    "posted": "2026-12-30",
    "region": "US",
    "regions": [
@@ -1532,7 +1539,7 @@
    ],
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Real-Estate-ICS-Summer-Analyst_46770",
    "v": 11,
-   "weeks": null,
+   "weeks": 10,
    "work_mode": null
   },
   {
@@ -4916,7 +4923,7 @@
    "group_title": "Intern, Real Estate Development",
    "hide": null,
    "id": "wd:invitationhomes:R6064",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "level": "Undergraduate",
    "location": "Atlanta - ResiBuilt",
    "misses": 0,
@@ -11171,7 +11178,7 @@
    "company_type": "Insurance & Planning",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-22",
+   "detail_at": "2026-12-30",
    "first_seen": "2026-12-03",
    "function": "Advisory / Client Service",
    "gpa": null,
@@ -11179,12 +11186,12 @@
    "group_title": "Financial Planning Intern",
    "hide": null,
    "id": "wd:godirect:JR0033478",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-30",
    "level": "Undergraduate",
    "location": "CT-Windsor, One Orange Way",
    "misses": 0,
    "pay": "$23–$27/hr",
-   "posted": "2026-12-02",
+   "posted": "2026-12-28",
    "region": "",
    "regions": [
     "Northeast"
