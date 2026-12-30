@@ -10168,46 +10168,6 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-29",
-   "first_seen": "2026-11-19",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000192909",
-   "last_seen": "2026-12-29",
-   "level": "Undergraduate",
-   "location": "MONTRÉAL, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-12-21",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-27",
    "first_seen": "2026-11-24",
    "function": "Advisory / Client Service",
@@ -10280,6 +10240,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-11-19",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000192909",
+   "last_seen": "2026-12-29",
+   "level": "Undergraduate",
+   "location": "MONTRÉAL, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-21",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -10608,48 +10608,6 @@
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Ryan Companies",
-   "company_type": "Developer & Operator",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-27",
-   "first_seen": "2026-10-26",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Ryan Companies|human resource intern",
-   "group_title": "Human Resource Intern",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:ryancompanies:R-101938",
-   "last_seen": "2026-12-27",
-   "level": "Undergraduate",
-   "location": "Minneapolis",
-   "misses": 1,
-   "pay": "$20–$25/hr",
-   "posted": "2026-11-27",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MN"
-   ],
-   "status": "open",
-   "title": "Human Resource Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Minneapolis/Human-Resource-Intern_R-101938",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
   },
   {
    "class_evidence": null,
@@ -38620,6 +38578,49 @@
    "url": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/2027-uk-wealth-management-summer-analyst-programme/",
    "v": 11,
    "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-29",
+   "company": "Ryan Companies",
+   "company_type": "Developer & Operator",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-27",
+   "first_seen": "2026-10-26",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Ryan Companies|human resource intern",
+   "group_title": "Human Resource Intern",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:ryancompanies:R-101938",
+   "last_seen": "2026-12-27",
+   "level": "Undergraduate",
+   "location": "Minneapolis",
+   "misses": 2,
+   "pay": "$20–$25/hr",
+   "posted": "2026-11-27",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MN"
+   ],
+   "status": "closed",
+   "title": "Human Resource Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Minneapolis/Human-Resource-Intern_R-101938",
+   "v": 11,
+   "weeks": null,
    "work_mode": null
   },
   {
