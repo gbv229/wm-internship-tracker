@@ -2592,46 +2592,6 @@
    "work_mode": null
   },
   {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Cushman & Wakefield",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-27",
-   "first_seen": "2026-12-17",
-   "function": "Capital Markets / Investment Sales",
-   "gpa": null,
-   "group": "Cushman & Wakefield|eic capital markets intern",
-   "group_title": "EIC Capital Markets Intern",
-   "hide": "Outside the US",
-   "id": "wd:cw:R347742",
-   "last_seen": "2026-12-29",
-   "level": "Undergraduate",
-   "location": "Toronto, Ontario, Canada",
-   "misses": 1,
-   "pay": "$20–$23/hr",
-   "posted": "2026-12-17",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "EIC Capital Markets Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Toronto-Ontario-Canada/EIC-Capital-Markets-Intern_R347742",
-   "v": 11,
-   "weeks": 16,
-   "work_mode": null
-  },
-  {
    "class_evidence": "Cushman & Wakefield’s Chicago Associate Broker Summer Internship is a paid, eight-week program that gives rising college seniors hands-on experience in commercial real estate brokerage.",
    "classes": [
     2027
@@ -5907,48 +5867,6 @@
    "work_mode": "On-site"
   },
   {
-   "class_evidence": null,
-   "classes": [],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-28",
-   "first_seen": "2026-11-20",
-   "function": "Asset / Property Management",
-   "gpa": null,
-   "group": "JLL|operations summer 2027 internship lansing",
-   "group_title": "Operations Summer 2027 Internship – Lansing",
-   "hide": "Not a wealth / real estate role",
-   "id": "wd:jll:REQ541731",
-   "last_seen": "2026-12-30",
-   "level": "Undergraduate",
-   "location": "Lansing, MI",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-28",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "MI"
-   ],
-   "status": "open",
-   "title": "Operations Summer 2027 Internship – Lansing, MI (Remote)",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Lansing-MI/Operations-Summer-2027-Internship---Lansing--MI--Remote-_REQ541731",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "Remote"
-  },
-  {
    "class_evidence": "- Pursuing a bachelor's degree, with 2-3 years completed, in Architecture, Construction Management, Business, or Engineering",
    "classes": [
     2028,
@@ -6262,48 +6180,6 @@
    "v": 11,
    "weeks": null,
    "work_mode": "On-site"
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "JLL",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-29",
-   "first_seen": "2026-11-25",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "JLL|program management office vehicle washing program summer 2027 internship",
-   "group_title": "Program Management Office - Vehicle Washing Program Summer 2027 Internship",
-   "hide": null,
-   "id": "wd:jll:REQ546152-1",
-   "last_seen": "2026-12-30",
-   "level": "Undergraduate",
-   "location": "Charlotte, NC",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-29",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "NC"
-   ],
-   "status": "open",
-   "title": "Program Management Office - Vehicle Washing Program Summer 2027 Internship - Remote",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Charlotte-NC/Program-Management-Office---Vehicle-Washing-Program-Summer-2027-Internship---Remote_REQ546152-1",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": "Remote"
   },
   {
    "class_evidence": "• Actively pursuing a bachelor’s degree, with 2-3 years completed majoring in any field",
@@ -10098,46 +9974,6 @@
    "company_type": "Global Bank",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-29",
-   "first_seen": "2026-11-19",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
-   "group_title": "Financial Planner Relationship Intern",
-   "hide": "Outside the US",
-   "id": "ph:rbc:R-0000192909",
-   "last_seen": "2026-12-30",
-   "level": "Undergraduate",
-   "location": "MONTRÉAL, Quebec, Canada",
-   "misses": 0,
-   "pay": null,
-   "posted": "2026-12-21",
-   "region": "Canada",
-   "regions": [
-    "Canada"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "phenom",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "Financial Planner Relationship Intern",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-30",
    "first_seen": "2026-11-24",
    "function": "Advisory / Client Service",
@@ -10210,6 +10046,46 @@
     "wealth"
    ],
    "url": "https://jobs.rbc.com/ca/en/job/R-0000193426",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "company": "RBC (incl. RBC Wealth Mgmt & City National)",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-11-19",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "RBC (incl. RBC Wealth Mgmt & City National)|financial planner relationship intern",
+   "group_title": "Financial Planner Relationship Intern",
+   "hide": "Outside the US",
+   "id": "ph:rbc:R-0000192909",
+   "last_seen": "2026-12-30",
+   "level": "Undergraduate",
+   "location": "MONTRÉAL, Quebec, Canada",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-21",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Financial Planner Relationship Intern",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://jobs.rbc.com/ca/en/job/R-0000192909",
    "v": 11,
    "weeks": null,
    "work_mode": null
@@ -17789,6 +17665,47 @@
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Los-Angeles-California-USA/EIC-CM-Investment-Sales-Intern_R346041",
    "v": 11,
    "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-30",
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-27",
+   "first_seen": "2026-12-17",
+   "function": "Capital Markets / Investment Sales",
+   "gpa": null,
+   "group": "Cushman & Wakefield|eic capital markets intern",
+   "group_title": "EIC Capital Markets Intern",
+   "hide": "Outside the US",
+   "id": "wd:cw:R347742",
+   "last_seen": "2026-12-29",
+   "level": "Undergraduate",
+   "location": "Toronto, Ontario, Canada",
+   "misses": 2,
+   "pay": "$20–$23/hr",
+   "posted": "2026-12-17",
+   "region": "Canada",
+   "regions": [
+    "Canada"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "EIC Capital Markets Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Toronto-Ontario-Canada/EIC-Capital-Markets-Intern_R347742",
+   "v": 11,
+   "weeks": 16,
    "work_mode": null
   },
   {
@@ -30866,6 +30783,49 @@
    "work_mode": "On-site"
   },
   {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-30",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-28",
+   "first_seen": "2026-11-20",
+   "function": "Asset / Property Management",
+   "gpa": null,
+   "group": "JLL|operations summer 2027 internship lansing",
+   "group_title": "Operations Summer 2027 Internship – Lansing",
+   "hide": "Not a wealth / real estate role",
+   "id": "wd:jll:REQ541731",
+   "last_seen": "2026-12-30",
+   "level": "Undergraduate",
+   "location": "Lansing, MI",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-28",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "MI"
+   ],
+   "status": "closed",
+   "title": "Operations Summer 2027 Internship – Lansing, MI (Remote)",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Lansing-MI/Operations-Summer-2027-Internship---Lansing--MI--Remote-_REQ541731",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "Remote"
+  },
+  {
    "class_evidence": "- Pursuing a bachelor's degree, with 2-3 years completed, in Architecture, Construction Management, Business, or Engineering",
    "classes": [
     2028,
@@ -31001,6 +30961,49 @@
    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Performance-Management-Summer-2027-Internship--Chicago--IL_REQ546148",
    "v": 11,
    "weeks": null,
+   "work_mode": "Remote"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-30",
+   "company": "JLL",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-11-25",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "JLL|program management office vehicle washing program summer 2027 internship",
+   "group_title": "Program Management Office - Vehicle Washing Program Summer 2027 Internship",
+   "hide": null,
+   "id": "wd:jll:REQ546152-1",
+   "last_seen": "2026-12-30",
+   "level": "Undergraduate",
+   "location": "Charlotte, NC",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-29",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "NC"
+   ],
+   "status": "closed",
+   "title": "Program Management Office - Vehicle Washing Program Summer 2027 Internship - Remote",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Charlotte-NC/Program-Management-Office---Vehicle-Washing-Program-Summer-2027-Internship---Remote_REQ546152-1",
+   "v": 11,
+   "weeks": 10,
    "work_mode": "Remote"
   },
   {
