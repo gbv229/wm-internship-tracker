@@ -1587,273 +1587,13 @@
    "work_mode": null
   },
   {
-   "class_evidence": "- Pursuing a bachelor’s or graduate degree, with an expected graduation date between December 2027 and June 2028",
-   "classes": [
-    2028
-   ],
-   "company": "CIBC Private Wealth",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-12-01",
-   "function": "Investments",
-   "gpa": null,
-   "group": "CIBC Private Wealth|2027 summer intern private wealth management multi manager investment platform boston",
-   "group_title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform  Boston",
-   "hide": null,
-   "id": "wd:cibc:2620143",
-   "last_seen": "2026-12-12",
-   "level": "Undergraduate",
-   "location": "Boston, MA",
-   "misses": 1,
-   "pay": "$27/hr",
-   "posted": "2026-12-01",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MA"
-   ],
-   "status": "open",
-   "title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "- Pursuing a bachelor’s or graduate degree, with an expected graduation date between December 2027 and June 2028",
-   "classes": [
-    2028
-   ],
-   "company": "CIBC Private Wealth",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-12-01",
-   "function": "Investments",
-   "gpa": null,
-   "group": "CIBC Private Wealth|2027 summer intern private wealth management multi manager investment platform boston",
-   "group_title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform  Boston",
-   "hide": null,
-   "id": "wd:cibc:2620143-1",
-   "last_seen": "2026-12-12",
-   "level": "Undergraduate",
-   "location": "Boston, MA",
-   "misses": 1,
-   "pay": "$27/hr",
-   "posted": "2026-12-01",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MA"
-   ],
-   "status": "open",
-   "title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143-1",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "CIBC Private Wealth",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-12-01",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "CIBC Private Wealth|2027 summer intern private wealth management client services boston",
-   "group_title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
-   "hide": null,
-   "id": "wd:cibc:2620153",
-   "last_seen": "2026-12-12",
-   "level": "Undergraduate",
-   "location": "Boston, MA",
-   "misses": 1,
-   "pay": "$27/hr",
-   "posted": "2026-12-01",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MA"
-   ],
-   "status": "open",
-   "title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Client-Services-Boston_2620153",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "CIBC Private Wealth",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-12-01",
-   "function": "Advisory / Client Service",
-   "gpa": null,
-   "group": "CIBC Private Wealth|2027 summer intern private wealth management client services boston",
-   "group_title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
-   "hide": null,
-   "id": "wd:cibc:2620153-1",
-   "last_seen": "2026-12-12",
-   "level": "Undergraduate",
-   "location": "Boston, MA",
-   "misses": 1,
-   "pay": "$27/hr",
-   "posted": "2026-12-01",
-   "region": "US",
-   "regions": [
-    "Northeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "MA"
-   ],
-   "status": "open",
-   "title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Client-Services-Boston_2620153-1",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "- University or college student majoring in Business Administration, Economics, Finance, or a related field with an expected graduation date between December 2027 and June 2028",
-   "classes": [
-    2028
-   ],
-   "company": "CIBC Private Wealth",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-11-03",
-   "function": "Wealth Management",
-   "gpa": "3.0+",
-   "group": "CIBC Private Wealth|2027 summer intern private wealth management atlanta",
-   "group_title": "2027 Summer Intern Private Wealth Management Atlanta",
-   "hide": null,
-   "id": "wd:cibc:2620157",
-   "last_seen": "2026-12-12",
-   "level": "Undergraduate",
-   "location": "Atlanta, GA",
-   "misses": 1,
-   "pay": "$25/hr",
-   "posted": "2026-12-09",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "GA"
-   ],
-   "status": "open",
-   "title": "2027 Summer Intern Private Wealth Management Atlanta",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Atlanta-GA/XMLNAME-2027-Summer-Intern-Private-Wealth-Management-Atlanta_2620157",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": "On-site"
-  },
-  {
-   "class_evidence": "- University or college student majoring in Business Administration, Economics, Finance, or a related field with an expected graduation date between December 2027 and June 2028",
-   "classes": [
-    2028
-   ],
-   "company": "CIBC Private Wealth",
-   "company_type": "Global Bank",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-12",
-   "first_seen": "2026-11-03",
-   "function": "Wealth Management",
-   "gpa": "3.0+",
-   "group": "CIBC Private Wealth|2027 summer intern private wealth management atlanta",
-   "group_title": "2027 Summer Intern Private Wealth Management Atlanta",
-   "hide": null,
-   "id": "wd:cibc:2620157-1",
-   "last_seen": "2026-12-12",
-   "level": "Undergraduate",
-   "location": "Atlanta, GA",
-   "misses": 1,
-   "pay": "$25/hr",
-   "posted": "2026-12-09",
-   "region": "US",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "GA"
-   ],
-   "status": "open",
-   "title": "2027 Summer Intern Private Wealth Management Atlanta",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Atlanta-GA/XMLNAME-2027-Summer-Intern-Private-Wealth-Management-Atlanta_2620157-1",
-   "v": 11,
-   "weeks": 10,
-   "work_mode": "On-site"
-  },
-  {
    "class_evidence": null,
    "classes": [],
    "company": "Cerity Partners",
    "company_type": "Independent RIA",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-28",
+   "detail_at": "2026-12-31",
    "first_seen": "2026-11-10",
    "function": "Wealth Management",
    "gpa": "3.2+",
@@ -1861,12 +1601,12 @@
    "group_title": "Summer 2027 Wealth Management Intern",
    "hide": null,
    "id": "wd:ceritypartners:R956",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "level": "Undergraduate",
    "location": "Grand Rapids, MI",
    "misses": 0,
    "pay": null,
-   "posted": "2026-11-28",
+   "posted": "2026-12-01",
    "region": "US",
    "regions": [
     "Midwest"
@@ -1895,7 +1635,7 @@
    "company_type": "Independent RIA",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-28",
+   "detail_at": "2026-12-31",
    "first_seen": "2026-12-15",
    "function": "Wealth Management",
    "gpa": "3.2+",
@@ -1903,7 +1643,7 @@
    "group_title": "Summer 2027 Wealth Management Internship",
    "hide": null,
    "id": "wd:ceritypartners:R1097-1",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "level": "Undergraduate",
    "location": "Raleigh, NC",
    "misses": 0,
@@ -4803,7 +4543,7 @@
    "group_title": "Intern, Real Estate Development",
    "hide": null,
    "id": "wd:invitationhomes:R6064",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "level": "Undergraduate",
    "location": "Atlanta - ResiBuilt",
    "misses": 0,
@@ -11047,7 +10787,7 @@
    "group_title": "Financial Planning Intern",
    "hide": null,
    "id": "wd:godirect:JR0033478",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "level": "Undergraduate",
    "location": "CT-Windsor, One Orange Way",
    "misses": 0,
@@ -14138,6 +13878,96 @@
    "work_mode": null
   },
   {
+   "class_evidence": "- Pursuing a bachelor’s or graduate degree, with an expected graduation date between December 2027 and June 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-31",
+   "company": "CIBC Private Wealth",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-12-01",
+   "function": "Investments",
+   "gpa": null,
+   "group": "CIBC Private Wealth|2027 summer intern private wealth management multi manager investment platform boston",
+   "group_title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform  Boston",
+   "hide": null,
+   "id": "wd:cibc:2620143",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "Boston, MA",
+   "misses": 2,
+   "pay": "$27/hr",
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MA"
+   ],
+   "status": "closed",
+   "title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Pursuing a bachelor’s or graduate degree, with an expected graduation date between December 2027 and June 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-31",
+   "company": "CIBC Private Wealth",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-12-01",
+   "function": "Investments",
+   "gpa": null,
+   "group": "CIBC Private Wealth|2027 summer intern private wealth management multi manager investment platform boston",
+   "group_title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform  Boston",
+   "hide": null,
+   "id": "wd:cibc:2620143-1",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "Boston, MA",
+   "misses": 2,
+   "pay": "$27/hr",
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MA"
+   ],
+   "status": "closed",
+   "title": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143-1",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
    "class_evidence": "• Pursuing a bachelor’s degree, with an expected graduation date between December 2027 and June 2028",
    "classes": [
     2028
@@ -14223,6 +14053,182 @@
     "wealth"
    ],
    "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Chicago_2620150-1",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-31",
+   "company": "CIBC Private Wealth",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-12-01",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "CIBC Private Wealth|2027 summer intern private wealth management client services boston",
+   "group_title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
+   "hide": null,
+   "id": "wd:cibc:2620153",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "Boston, MA",
+   "misses": 2,
+   "pay": "$27/hr",
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MA"
+   ],
+   "status": "closed",
+   "title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Client-Services-Boston_2620153",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
+   "closed_on": "2026-12-31",
+   "company": "CIBC Private Wealth",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-12-01",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "CIBC Private Wealth|2027 summer intern private wealth management client services boston",
+   "group_title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
+   "hide": null,
+   "id": "wd:cibc:2620153-1",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "Boston, MA",
+   "misses": 2,
+   "pay": "$27/hr",
+   "posted": "2026-12-01",
+   "region": "US",
+   "regions": [
+    "Northeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "MA"
+   ],
+   "status": "closed",
+   "title": "2027 Summer Intern  Private Wealth Management Client Services Boston",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Client-Services-Boston_2620153-1",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- University or college student majoring in Business Administration, Economics, Finance, or a related field with an expected graduation date between December 2027 and June 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-31",
+   "company": "CIBC Private Wealth",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-11-03",
+   "function": "Wealth Management",
+   "gpa": "3.0+",
+   "group": "CIBC Private Wealth|2027 summer intern private wealth management atlanta",
+   "group_title": "2027 Summer Intern Private Wealth Management Atlanta",
+   "hide": null,
+   "id": "wd:cibc:2620157",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "Atlanta, GA",
+   "misses": 2,
+   "pay": "$25/hr",
+   "posted": "2026-12-09",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "GA"
+   ],
+   "status": "closed",
+   "title": "2027 Summer Intern Private Wealth Management Atlanta",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Atlanta-GA/XMLNAME-2027-Summer-Intern-Private-Wealth-Management-Atlanta_2620157",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "- University or college student majoring in Business Administration, Economics, Finance, or a related field with an expected graduation date between December 2027 and June 2028",
+   "classes": [
+    2028
+   ],
+   "closed_on": "2026-12-31",
+   "company": "CIBC Private Wealth",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-12",
+   "first_seen": "2026-11-03",
+   "function": "Wealth Management",
+   "gpa": "3.0+",
+   "group": "CIBC Private Wealth|2027 summer intern private wealth management atlanta",
+   "group_title": "2027 Summer Intern Private Wealth Management Atlanta",
+   "hide": null,
+   "id": "wd:cibc:2620157-1",
+   "last_seen": "2026-12-12",
+   "level": "Undergraduate",
+   "location": "Atlanta, GA",
+   "misses": 2,
+   "pay": "$25/hr",
+   "posted": "2026-12-09",
+   "region": "US",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "GA"
+   ],
+   "status": "closed",
+   "title": "2027 Summer Intern Private Wealth Management Atlanta",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Atlanta-GA/XMLNAME-2027-Summer-Intern-Private-Wealth-Management-Atlanta_2620157-1",
    "v": 11,
    "weeks": 10,
    "work_mode": "On-site"
