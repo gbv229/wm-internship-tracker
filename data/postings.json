@@ -2799,46 +2799,6 @@
    "company_type": "CRE Services & Brokerage",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-31",
-   "first_seen": "2026-12-28",
-   "function": "Development / Construction",
-   "gpa": null,
-   "group": "Cushman & Wakefield|eic intern development commercial advisory",
-   "group_title": "EIC Intern - Development & Commercial Advisory",
-   "hide": "Outside the US",
-   "id": "wd:cw:R342374",
-   "last_seen": "2026-12-31",
-   "level": "Undergraduate",
-   "location": "CW Site - SGP - Singapore - 88 Market Street #47-01",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-12-29",
-   "region": "International",
-   "regions": [
-    "International"
-   ],
-   "season": null,
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [],
-   "status": "open",
-   "title": "EIC Intern - Development & Commercial Advisory, Singapore",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://cw.wd1.myworkdayjobs.com/external/job/CW-Site---SGP---Singapore---88-Market-Street-47-01/EIC-Intern---Development---Commercial-Advisory--Singapore_R342374",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": null,
-   "classes": [],
-   "company": "Cushman & Wakefield",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2026-12-30",
    "first_seen": "2026-10-12",
    "function": "Asset / Property Management",
@@ -3150,52 +3110,6 @@
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Toronto-Ontario-Canada/EIC-Research-Intern_R345827",
    "v": 11,
    "weeks": 12,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "- Rising Junior or Senior with a focus in Business, Computer Science or other related studies",
-   "classes": [
-    2028,
-    2029
-   ],
-   "company": "Cushman & Wakefield",
-   "company_type": "CRE Services & Brokerage",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-30",
-   "first_seen": "2026-12-06",
-   "function": "Real Estate (general)",
-   "gpa": null,
-   "group": "Cushman & Wakefield|eic transformation intern",
-   "group_title": "EIC Transformation Intern",
-   "hide": null,
-   "id": "wd:cw:R344357",
-   "last_seen": "2026-12-31",
-   "level": "Undergraduate",
-   "location": "Saint Louis, Missouri, USA; Chicago, Illinois, USA",
-   "misses": 1,
-   "pay": "$19–$22/hr",
-   "posted": "2026-12-05",
-   "region": "US",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "source": "workday",
-   "sponsorship": "No sponsorship",
-   "states": [
-    "IL",
-    "MO"
-   ],
-   "status": "open",
-   "title": "EIC Transformation Intern",
-   "tracks": [
-    "real_estate"
-   ],
-   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Saint-Louis-Missouri-USA/Transformation-Intern-Summer_R344357",
-   "v": 11,
-   "weeks": null,
    "work_mode": null
   },
   {
@@ -18985,6 +18899,47 @@
   {
    "class_evidence": null,
    "classes": [],
+   "closed_on": "2026-12-31",
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-31",
+   "first_seen": "2026-12-28",
+   "function": "Development / Construction",
+   "gpa": null,
+   "group": "Cushman & Wakefield|eic intern development commercial advisory",
+   "group_title": "EIC Intern - Development & Commercial Advisory",
+   "hide": "Outside the US",
+   "id": "wd:cw:R342374",
+   "last_seen": "2026-12-31",
+   "level": "Undergraduate",
+   "location": "CW Site - SGP - Singapore - 88 Market Street #47-01",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-12-29",
+   "region": "International",
+   "regions": [
+    "International"
+   ],
+   "season": null,
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [],
+   "status": "closed",
+   "title": "EIC Intern - Development & Commercial Advisory, Singapore",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/CW-Site---SGP---Singapore---88-Market-Street-47-01/EIC-Intern---Development---Commercial-Advisory--Singapore_R342374",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": null,
+   "classes": [],
    "closed_on": "2026-10-09",
    "company": "Cushman & Wakefield",
    "company_type": "CRE Services & Brokerage",
@@ -19408,6 +19363,53 @@
    "url": "https://cw.wd1.myworkdayjobs.com/external/job/East-Rutherford-New-Jersey-USA/EIC-Summer-Intern_R336971",
    "v": 6,
    "weeks": 8,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Rising Junior or Senior with a focus in Business, Computer Science or other related studies",
+   "classes": [
+    2028,
+    2029
+   ],
+   "closed_on": "2026-12-31",
+   "company": "Cushman & Wakefield",
+   "company_type": "CRE Services & Brokerage",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-30",
+   "first_seen": "2026-12-06",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Cushman & Wakefield|eic transformation intern",
+   "group_title": "EIC Transformation Intern",
+   "hide": null,
+   "id": "wd:cw:R344357",
+   "last_seen": "2026-12-31",
+   "level": "Undergraduate",
+   "location": "Saint Louis, Missouri, USA; Chicago, Illinois, USA",
+   "misses": 2,
+   "pay": "$19–$22/hr",
+   "posted": "2026-12-05",
+   "region": "US",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "source": "workday",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "IL",
+    "MO"
+   ],
+   "status": "closed",
+   "title": "EIC Transformation Intern",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://cw.wd1.myworkdayjobs.com/external/job/Saint-Louis-Missouri-USA/Transformation-Intern-Summer_R344357",
+   "v": 11,
+   "weeks": null,
    "work_mode": null
   },
   {
