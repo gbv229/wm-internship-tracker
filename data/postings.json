@@ -10903,6 +10903,53 @@
    "work_mode": null
   },
   {
+   "class_evidence": "- Working towards the completion of a Bachelor’s degree in Business, Finance, Economics, Accounting, Statistics, Mathematics, other business, analytical, computer science, or data related field, any relevant degree, or advanced degree at an accredited…",
+   "classes": [
+    2029
+   ],
+   "company": "Truist (Truist Wealth)",
+   "company_type": "Regional Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "function": "Acquisitions / Investments",
+   "gpa": null,
+   "group": "Truist (Truist Wealth)|2028 investment banking summer analyst industry coverage real estate investment banking",
+   "group_title": "2028 Investment Banking Summer Analyst – Industry Coverage & Real Estate Investment Banking",
+   "hide": "Not a wealth / real estate role",
+   "id": "ph:truist:R0123139",
+   "last_seen": "2026-12-31",
+   "level": "Undergraduate",
+   "location": "Atlanta, Georgia, USA; Charlotte, North Carolina, USA; New York, New York, USA",
+   "misses": 0,
+   "pay": null,
+   "posted": "2027-01-01",
+   "region": "US",
+   "regions": [
+    "Northeast",
+    "Southeast"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "phenom",
+   "sponsorship": "No sponsorship",
+   "states": [
+    "GA",
+    "NC",
+    "NY"
+   ],
+   "status": "open",
+   "title": "2028 Investment Banking Summer Analyst – Industry Coverage & Real Estate Investment Banking (Internship)",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://careers.truist.com/us/en/job/R0123139",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
    "class_evidence": null,
    "classes": [],
    "company": "UBS",
