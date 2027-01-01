@@ -1090,6 +1090,174 @@
    "work_mode": "Hybrid"
   },
   {
+   "class_evidence": "- Bachelor's or Bachelor's direct to Master's degree program with a graduation date between November 2028 and August 2029",
+   "classes": [
+    2029
+   ],
+   "company": "Bank of America / Merrill",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "function": "Investments",
+   "gpa": null,
+   "group": "Bank of America / Merrill|wealth management summer analyst program chief investment office investment solutions group and merrill home office 2028",
+   "group_title": "Wealth Management Summer Analyst Program - Chief Investment Office, Investment Solutions Group, and Merrill Home Office 2028",
+   "hide": null,
+   "id": "oleeo:bofa:15353",
+   "last_seen": "2026-12-31",
+   "level": "Undergraduate",
+   "location": "United States of America",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-31",
+   "region": "US",
+   "regions": [
+    "US"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oleeo",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Wealth Management Summer Analyst Program - Chief Investment Office, Investment Solutions Group, and Merrill Home Office 2028",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15353-Wealth-Management-Summer-Analyst-Program-Chief-Investment-Office-Investment-Solutions-Group-and-Merrill-Home-Office-2028/en-GB",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": "On-site"
+  },
+  {
+   "class_evidence": "• Students must be pursuing a Bachelors or Bachelors direct to Masters degree from an accredited college or university with a graduation timeframe between November 2028 and August 2029",
+   "classes": [
+    2029
+   ],
+   "company": "Bank of America / Merrill",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "Bank of America / Merrill|wealth management summer analyst program private bank 2028",
+   "group_title": "Wealth Management Summer Analyst Program - Private Bank 2028",
+   "hide": null,
+   "id": "oleeo:bofa:15348",
+   "last_seen": "2026-12-31",
+   "level": "Undergraduate",
+   "location": "United States of America",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-31",
+   "region": "US",
+   "regions": [
+    "US"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oleeo",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Wealth Management Summer Analyst Program - Private Bank 2028",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15348-Wealth-Management-Summer-Analyst-Program-Private-Bank-2028/en-GB",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Candidates are required to be pursuing a bachelor’s degree or a bachelor’s direct to master’s degree from an accredited college or university with a graduation time frame between November 2028 and August 2029",
+   "classes": [
+    2029
+   ],
+   "company": "Bank of America / Merrill",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "Bank of America / Merrill|wealth management summer analyst program merrill wealth management adp client associate 2028",
+   "group_title": "Wealth Management Summer Analyst Program – Merrill Wealth Management – ADP Client Associate 2028",
+   "hide": null,
+   "id": "oleeo:bofa:15375",
+   "last_seen": "2026-12-31",
+   "level": "Undergraduate",
+   "location": "United States of America",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-31",
+   "region": "US",
+   "regions": [
+    "US"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oleeo",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Wealth Management Summer Analyst Program – Merrill Wealth Management – ADP Client Associate 2028",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15375-Wealth-Management-Summer-Analyst-Program-Merrill-Wealth-Management-ADP-Client-Associate-2028/en-GB",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Candidates are required to be pursuing a bachelor’s degree or a bachelor’s direct to master’s degree from an accredited college or university with a graduation time frame between November 2028 and August 2029",
+   "classes": [
+    2029
+   ],
+   "company": "Bank of America / Merrill",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "function": "Advisory / Client Service",
+   "gpa": null,
+   "group": "Bank of America / Merrill|wealth management summer analyst program merrill wealth management client associate 2028",
+   "group_title": "Wealth Management Summer Analyst Program – Merrill Wealth Management – Client Associate 2028",
+   "hide": null,
+   "id": "oleeo:bofa:15362",
+   "last_seen": "2026-12-31",
+   "level": "Undergraduate",
+   "location": "United States of America",
+   "misses": 0,
+   "pay": null,
+   "posted": "2026-12-31",
+   "region": "US",
+   "regions": [
+    "US"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "oleeo",
+   "sponsorship": null,
+   "states": [],
+   "status": "open",
+   "title": "Wealth Management Summer Analyst Program – Merrill Wealth Management – Client Associate 2028",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15362-Wealth-Management-Summer-Analyst-Program-Merrill-Wealth-Management-Client-Associate-2028/en-GB",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
    "class_evidence": null,
    "classes": [],
    "company": "Berkadia",
