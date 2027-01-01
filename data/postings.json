@@ -404,52 +404,6 @@
    "company_type": "Brokerage & Platform",
    "deadline": null,
    "deadline_evidence": null,
-   "detail_at": "2026-12-29",
-   "first_seen": "2026-10-08",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Baird|internship private wealth management",
-   "group_title": "Internship – Private Wealth Management",
-   "hide": null,
-   "id": "wd:baird:R20261103-1",
-   "last_seen": "2026-12-31",
-   "level": "Undergraduate",
-   "location": "KY-Bowling Green",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-29",
-   "region": "",
-   "regions": [
-    "Southeast"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "KY"
-   ],
-   "status": "open",
-   "title": "Internship – Private Wealth Management (Bowling Green, KY Summer 2027)",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://baird.wd1.myworkdayjobs.com/careers/job/KY-Bowling-Green/Internship---Private-Wealth-Management--Bowling-Green--KY-Summer-2027-_R20261103-1",
-   "v": 11,
-   "weeks": null,
-   "work_mode": null
-  },
-  {
-   "class_evidence": "- Anticipated graduation date of December 2027 or later",
-   "classes": [
-    2028,
-    2029,
-    2030
-   ],
-   "company": "Baird",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
    "detail_at": "2027-01-01",
    "first_seen": "2026-10-08",
    "function": "Wealth Management",
@@ -530,52 +484,6 @@
    "v": 11,
    "weeks": null,
    "work_mode": null
-  },
-  {
-   "class_evidence": "- Anticipated graduation date of December 2027 or later",
-   "classes": [
-    2028,
-    2029,
-    2030
-   ],
-   "company": "Baird",
-   "company_type": "Brokerage & Platform",
-   "deadline": null,
-   "deadline_evidence": null,
-   "detail_at": "2026-12-29",
-   "first_seen": "2026-10-08",
-   "function": "Wealth Management",
-   "gpa": null,
-   "group": "Baird|internship private wealth management",
-   "group_title": "Internship – Private Wealth Management",
-   "hide": null,
-   "id": "wd:baird:R20261116",
-   "last_seen": "2026-12-31",
-   "level": "Undergraduate",
-   "location": "IN-Columbus",
-   "misses": 1,
-   "pay": null,
-   "posted": "2026-11-29",
-   "region": "",
-   "regions": [
-    "Midwest"
-   ],
-   "season": "Summer 2027",
-   "season_inferred": false,
-   "source": "workday",
-   "sponsorship": null,
-   "states": [
-    "IN"
-   ],
-   "status": "open",
-   "title": "Internship – Private Wealth Management (Columbus, IN Summer 2027)",
-   "tracks": [
-    "wealth"
-   ],
-   "url": "https://baird.wd1.myworkdayjobs.com/careers/job/IN-Columbus/Internship---Private-Wealth-Management--Columbus--IN-Summer-2027-_R20261116",
-   "v": 11,
-   "weeks": null,
-   "work_mode": "On-site"
   },
   {
    "class_evidence": "- Anticipated graduation date of December 2027 or later",
@@ -14779,6 +14687,53 @@
   {
    "class_evidence": "- Anticipated graduation date of December 2027 or later",
    "classes": [
+    2028,
+    2029,
+    2030
+   ],
+   "closed_on": "2027-01-01",
+   "company": "Baird",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-10-08",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Baird|internship private wealth management",
+   "group_title": "Internship – Private Wealth Management",
+   "hide": null,
+   "id": "wd:baird:R20261103-1",
+   "last_seen": "2026-12-31",
+   "level": "Undergraduate",
+   "location": "KY-Bowling Green",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-29",
+   "region": "",
+   "regions": [
+    "Southeast"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "KY"
+   ],
+   "status": "closed",
+   "title": "Internship – Private Wealth Management (Bowling Green, KY Summer 2027)",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://baird.wd1.myworkdayjobs.com/careers/job/KY-Bowling-Green/Internship---Private-Wealth-Management--Bowling-Green--KY-Summer-2027-_R20261103-1",
+   "v": 11,
+   "weeks": null,
+   "work_mode": null
+  },
+  {
+   "class_evidence": "- Anticipated graduation date of December 2027 or later",
+   "classes": [
     2028
    ],
    "closed_on": "2026-10-26",
@@ -14865,6 +14820,53 @@
    "v": 5,
    "weeks": null,
    "work_mode": null
+  },
+  {
+   "class_evidence": "- Anticipated graduation date of December 2027 or later",
+   "classes": [
+    2028,
+    2029,
+    2030
+   ],
+   "closed_on": "2027-01-01",
+   "company": "Baird",
+   "company_type": "Brokerage & Platform",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2026-12-29",
+   "first_seen": "2026-10-08",
+   "function": "Wealth Management",
+   "gpa": null,
+   "group": "Baird|internship private wealth management",
+   "group_title": "Internship – Private Wealth Management",
+   "hide": null,
+   "id": "wd:baird:R20261116",
+   "last_seen": "2026-12-31",
+   "level": "Undergraduate",
+   "location": "IN-Columbus",
+   "misses": 2,
+   "pay": null,
+   "posted": "2026-11-29",
+   "region": "",
+   "regions": [
+    "Midwest"
+   ],
+   "season": "Summer 2027",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "IN"
+   ],
+   "status": "closed",
+   "title": "Internship – Private Wealth Management (Columbus, IN Summer 2027)",
+   "tracks": [
+    "wealth"
+   ],
+   "url": "https://baird.wd1.myworkdayjobs.com/careers/job/IN-Columbus/Internship---Private-Wealth-Management--Columbus--IN-Summer-2027-_R20261116",
+   "v": 11,
+   "weeks": null,
+   "work_mode": "On-site"
   },
   {
    "class_evidence": "- Anticipated graduation date of December 2027 or later",
