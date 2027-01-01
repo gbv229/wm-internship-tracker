@@ -13558,6 +13558,50 @@
    "work_mode": null
   },
   {
+   "class_evidence": "Bachelor’s degree with expected graduation between December 2028 and June 2029",
+   "classes": [
+    2029
+   ],
+   "company": "Wells Fargo",
+   "company_type": "Global Bank",
+   "deadline": null,
+   "deadline_evidence": null,
+   "detail_at": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "function": "Real Estate (general)",
+   "gpa": null,
+   "group": "Wells Fargo|2028 commercial real estate summer analyst program ca early careers",
+   "group_title": "2028 Commercial Real Estate Summer Analyst Program CA - Early Careers",
+   "hide": null,
+   "id": "wd:wf:R-591027",
+   "last_seen": "2027-01-01",
+   "level": "Undergraduate",
+   "location": "SAN FRANCISCO, CA; IRVINE, CA; LOS ANGELES, CA",
+   "misses": 0,
+   "pay": "$48–$53/hr",
+   "posted": "2027-01-01",
+   "region": "US",
+   "regions": [
+    "West"
+   ],
+   "season": "Summer 2028",
+   "season_inferred": false,
+   "source": "workday",
+   "sponsorship": null,
+   "states": [
+    "CA"
+   ],
+   "status": "open",
+   "title": "2028 Commercial Real Estate Summer Analyst Program CA - Early Careers",
+   "tracks": [
+    "real_estate"
+   ],
+   "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Commercial-Real-Estate-Summer-Analyst-Program-CA---Early-Careers_R-591027",
+   "v": 11,
+   "weeks": 10,
+   "work_mode": null
+  },
+  {
    "class_evidence": null,
    "classes": [],
    "company": "Wilmington Trust",
